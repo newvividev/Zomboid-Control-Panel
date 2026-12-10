@@ -1,0 +1,14 @@
+{
+  "failedToImport": "นำเข้าเทมเพลตไม่สำเร็จ",
+  "toastImportedTitle": "แม่แบบนำเข้า",
+  "toastImportedDesc": "\"{{name}}\" was added to your templates.",
+  "notValidJson": "That file is not valid JSON.",
+  "title": "แม่แบบการนำเข้า",
+  "description": "Paste a .pztemplate.json file's contents, or pick a file below.",
+  "chooseFile": "เลือกไฟล์",
+  "pastePlaceholder": "วางเทมเพลต JSON ที่นี่",
+  "importFailedTitle": "Import Failed",
+  "cancel": "ยกเลิก",
+  "import": "นำเข้า",
+  "failedToReadFile": "ไม่สามารถอ่านไฟล์นั้นได้"
+}

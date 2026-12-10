@@ -1,0 +1,39 @@
+{
+  "pageHeader": {
+    "title": "Vorlagen",
+    "description": "Regelwerke, die du auf jeden Server anwenden kannst; ein Konfig-Schnappschuss stellt nur die Dateien eines Servers wieder her.",
+    "snapshotsLink": "Konfig-Schnappschüsse findest du in der Serverkonfiguration",
+    "import": "Importieren",
+    "saveCurrentConfig": "Aktuelle Konfiguration speichern"
+  },
+  "loading": "Vorlagen werden geladen",
+  "emptyState": {
+    "loadErrorTitle": "Vorlagen konnten nicht geladen werden",
+    "retry": "Erneut versuchen",
+    "noTemplatesTitle": "Noch keine Vorlagen",
+    "noTemplatesDesc": "Speichere deine aktuelle Serverkonfiguration als Vorlage oder importiere eine aus einer Datei."
+  },
+  "hiddenSection": {
+    "toggle": "Ausgeblendete Vorlagen ({{n}})",
+    "description": "Aus der Liste oben ausgeblendet, aber nicht gelöscht. Stelle eine wieder her, um sie zurückzuholen.",
+    "restoreButton": "Wiederherstellen",
+    "restoreAria": "{{name}} wiederherstellen"
+  },
+  "toasts": {
+    "exportFailedTitle": "Export fehlgeschlagen",
+    "exportFailedFallback": "Vorlage konnte nicht exportiert werden",
+    "deleteTemplateTitle": "Vorlage löschen",
+    "deleteTemplateDesc": "„{{name}}“ löschen? Das kann nicht rückgängig gemacht werden.",
+    "hideBuiltinTemplateTitle": "Integrierte Vorlage ausblenden",
+    "hideBuiltinTemplateDesc": "„{{name}}“ aus deiner Liste ausblenden? Sie ist integriert, es wird nichts gelöscht -- du kannst sie später im Bereich für ausgeblendete Vorlagen wiederherstellen.",
+    "hideBuiltinTemplateConfirm": "Ausblenden",
+    "templateDeletedTitle": "Vorlage gelöscht",
+    "templateHiddenTitle": "Vorlage ausgeblendet",
+    "templateRestoredTitle": "Vorlage wiederhergestellt",
+    "restoreFailedTitle": "Wiederherstellung fehlgeschlagen",
+    "restoreFailedFallback": "Vorlage konnte nicht wiederhergestellt werden",
+    "deleteFailedTitle": "Löschen fehlgeschlagen",
+    "deleteFailedFallback": "Vorlage konnte nicht gelöscht werden",
+    "loadFailedFallback": "Vorlagen konnten nicht geladen werden."
+  }
+}

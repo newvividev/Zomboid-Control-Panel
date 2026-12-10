@@ -1,0 +1,39 @@
+{
+  "pageHeader": {
+    "title": "Templates",
+    "description": "ชุดกฎที่คุณสามารถนำไปใช้กับเซิร์ฟเวอร์ใดก็ได้ สแน็ปช็อตการกำหนดค่าจะกู้คืนไฟล์ของเซิร์ฟเวอร์เดียวเท่านั้น",
+    "snapshotsLink": "กำหนดค่าสแน็ปช็อตสดในการกำหนดค่าเซิร์ฟเวอร์",
+    "import": "นำเข้า",
+    "saveCurrentConfig": "บันทึกการกำหนดค่าปัจจุบัน"
+  },
+  "loading": "กำลังโหลดเทมเพลต",
+  "emptyState": {
+    "loadErrorTitle": "ไม่สามารถโหลดเทมเพลตได้",
+    "retry": "พยายามใหม่",
+    "noTemplatesTitle": "ยังไม่มีเทมเพลต",
+    "noTemplatesDesc": "บันทึกการกำหนดค่าเซิร์ฟเวอร์ปัจจุบันของคุณเป็นเทมเพลต หรือนำเข้าจากไฟล์"
+  },
+  "hiddenSection": {
+    "toggle": "บิวท์อินที่ซ่อนอยู่ ({{n}})",
+    "description": "ซ่อนจากรายการด้านบนแต่ไม่ได้ลบ คืนหนึ่งเพื่อนำมันกลับมา",
+    "restoreButton": "กู้คืน",
+    "restoreAria": "คืนค่า {{name}}"
+  },
+  "toasts": {
+    "exportFailedTitle": "ส่งออกล้มเหลว",
+    "exportFailedFallback": "ล้มเหลวในการส่งออกเทมเพลต",
+    "deleteTemplateTitle": "ลบแม่แบบ",
+    "deleteTemplateDesc": "Delete \"{{name}}\"? This can't be undone.",
+    "hideBuiltinTemplateTitle": "ซ่อนเทมเพลตในตัว",
+    "hideBuiltinTemplateDesc": "Hide \"{{name}}\" from your list? It's built-in, so nothing is deleted -- you can restore it later from the hidden templates section.",
+    "hideBuiltinTemplateConfirm": "ซ่อน",
+    "templateDeletedTitle": "แม่แบบถูกลบ",
+    "templateHiddenTitle": "แม่แบบซ่อน",
+    "templateRestoredTitle": "แม่แบบคืนค่า",
+    "restoreFailedTitle": "กู้คืนล้มเหลว",
+    "restoreFailedFallback": "ล้มเหลวในการกู้คืนเทมเพลต",
+    "deleteFailedTitle": "ลบล้มเหลว",
+    "deleteFailedFallback": "ลบเทมเพลตไม่สำเร็จ",
+    "loadFailedFallback": "ไม่สามารถโหลดเทมเพลตได้"
+  }
+}

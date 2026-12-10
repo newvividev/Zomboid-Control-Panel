@@ -1,0 +1,13 @@
+{
+  "writesBlockedTitle": "แผงเขียนถูกบล็อก",
+  "writesBlockedMessage": "การจัดเก็บการเขียนล้มเหลว",
+  "saveVolumeCriticalTitle": "บันทึกปริมาณวิกฤต",
+  "saveVolumeWarningTitle": "บันทึกคำเตือนปริมาณ",
+  "usedPercent": "{{percent}}% ใช้",
+  "diagnostics": "การวินิจฉัย",
+  "dismiss": "ปิด",
+  "dismissAria": "ปิดคำเตือนการจัดเก็บ",
+  "plainHttpTitle": "เปิดให้อินเทอร์เน็ตผ่าน HTTP",
+  "plainHttpMessage": "Logins and sessions cross the network unencrypted. Put the panel behind an HTTPS reverse proxy (set TRUST_PROXY and HTTPS=true), or use a VPN or SSH tunnel, and close port 3001 in the firewall.",
+  "plainHttpDismissAria": "ยกเลิกการเตือนHTTPคำเตือน"
+}

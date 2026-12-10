@@ -1,0 +1,175 @@
+{
+  "title": "เจอปัญหา",
+  "description": "ข้อผิดพลาดจากบันทึกล่าสุดของเซิร์ฟเวอร์และจากแผงควบคุม แต่ละรายการจะทำอะไรกับมัน",
+  "rescan": "สแกนอีกครั้ง",
+  "scanning": "การสแกน…",
+  "scanDone": "สแกนเสร็จแล้ว",
+  "scanDoneCount": "พบปัญหา: {{n}}",
+  "scanFailed": "ไม่สามารถสแกนหาปัญหาได้: {{message}}",
+  "scanFailedFallback": "แผงไม่รับสาย",
+  "scannedAt": "สแกนแล้ว {{time}}",
+  "times": "เห็น {{n}}×",
+  "lastSeen": "ล่าสุด {{time}}",
+  "lastSeenLog": "บันทึกของ {{time}}",
+  "modLine": "Mod: {{mod}}",
+  "workshopLine": "รายการเวิร์กชอป",
+  "showLines": "แสดงบรรทัดบันทึก ({{n}})",
+  "hideLines": "ซ่อนท่อนซุง",
+  "fixedNote": "แก้ไขแล้ว รายการนี้ออกจากบันทึกหลังจากการเริ่มต้นครั้งต่อไปของเซิร์ฟเวอร์",
+  "noPermission": "บทบาทของคุณอาจเห็นปัญหานี้ แต่ไม่สามารถใช้การแก้ไขได้",
+  "partialLog": "บันทึกยาว: จุดเริ่มต้นและจุดสิ้นสุดถูกอ่าน",
+  "undo": "แก้",
+  "undoneToast": "คาราคาซัง",
+  "severity": {
+    "critical": "วิกฤต",
+    "warning": "คำเตือน",
+    "info": "ข้อมูล"
+  },
+  "category": {
+    "mods": "ม็อด",
+    "server": "เซิร์ฟเวอร์",
+    "network": "เครือ",
+    "panel": "แผ่นกระดาน"
+  },
+  "empty": {
+    "title": "ไม่พบปัญหา",
+    "checked": "ตรวจสอบแล้ว {{lines}} เส้นของ {{file}} (เขียน {{time}}), {{panel}} {{mods}}ติดตั้งม็อด",
+    "noLog": "The server's log wasn't found in its data folder, so only the panel's own errors were checked ({{panel}})."
+  },
+  "kinds": {
+    "luaError": {
+      "title": "ข้อผิดพลาด Lua ใน{{mod}}",
+      "titleVanilla": "ข้อผิดพลาด Lua ในสคริปต์ของเกม",
+      "why": "สคริปต์ล้มเหลว สคริปต์ที่เหลือจะหยุด ดังนั้นส่วนหนึ่งของ mod จึงไม่ทำงาน การปิดใช้งาน mod จะหยุดข้อผิดพลาด ผู้เขียนสามารถแก้ไขได้"
+    },
+    "luaFileError": {
+      "title": "โหลดไฟล์ LUA ไม่ได้",
+      "why": "เกมพบข้อผิดพลาดใน {{file}} และข้ามไป ซึ่งมักจะเป็นม็อดที่สร้างขึ้นสำหรับเวอร์ชันเกมอื่น"
+    },
+    "modRequiredMissing": {
+      "title": "ต้องการ mod {{mod}} หายไป",
+      "why": "A mod needs \"{{mod}}\", but no installed Workshop item ships it, so the mod that needs it is skipped."
+    },
+    "modInfoMissing": {
+      "title": "โฟลเดอร์ mod ไม่มี mod.info",
+      "why": "The game can't read this mod: its download is incomplete, or it isn't made for Build 42."
+    },
+    "workshopDownload": {
+      "title": "รายการเวิร์กชอป {{id}} ไม่ได้ดาวน์โหลด",
+      "why": "เซิร์ฟเวอร์ไม่สามารถดาวน์โหลดได้ (ลบ ส่วนตัว หรือถูกปฏิเสธโดย Steam) และหยุดขณะเริ่ม"
+    },
+    "workshopOutdated": {
+      "title": "อัปเดต mod เวิร์กชอปแล้ว",
+      "why": "เซิร์ฟเวอร์ยังคงใช้งานเวอร์ชันเก่าอยู่ ผู้เล่นจะได้รับอันใหม่และไม่สามารถเข้าร่วมได้ (\"เวอร์ชันรายการเวิร์กชอปแตกต่างจากเซิร์ฟเวอร์\") จนกว่าเซิร์ฟเวอร์จะรีสตาร์ต"
+    },
+    "steamUnreachable": {
+      "title": "เซิร์ฟเวอร์เข้าถึง Steam ไม่ได้",
+      "why": "มันหยุดในขณะที่สตาร์ท ตรวจสอบเครือข่าย ไฟร์วอลล์ หรือพร็อกซีของเครื่องนี้ จากนั้นเริ่มใหม่อีกครั้ง"
+    },
+    "steamOff": {
+      "title": "เซิร์ฟเวอร์ทำงานโดยไม่มี Steam",
+      "why": "It started without Steam, so none of its {{n}} Workshop items load. Turn off \"No Steam\" in the server's settings."
+    },
+    "portInUse": {
+      "title": "เปิดพอร์ตเกมไม่ได้",
+      "why": "Port {{port}} couldn't be opened (code {{code}}). Another program, often a second copy of this server, is using it. Stop it or choose another port."
+    },
+    "rconPortInUse": {
+      "title": "RCONพอร์ต {{port}} ใช้งานแล้ว",
+      "why": "RCON ใช้งานไม่ได้ ดังนั้นแผงควบคุมจึงไม่สามารถส่งคำสั่งไปยังเซิร์ฟเวอร์ได้ เลือกพอร์ตอื่นRCON"
+    },
+    "rconAuth": {
+      "title": "RCON รหัสผ่านถูกปฏิเสธ",
+      "why": "A connection to RCON used the wrong password. If it was the panel, give the server the same RCON password here as in its .ini file."
+    },
+    "outOfMemory": {
+      "title": "เซิร์ฟเวอร์หมดหน่วยความจำ",
+      "why": "Java ran out of memory ({{detail}}). The server freezes or stops. Give it more memory.",
+      "whyPlain": "จาวาหมดหน่วยความจำ เซิร์ฟเวอร์ค้างหรือหยุด ให้มันมีความทรงจำมากขึ้น"
+    },
+    "chunkLoad": {
+      "title": "โหลดแผนที่ไม่ได้",
+      "why": "Some chunks couldn't be read ({{chunks}}). They may be damaged; Map Cleanup can reset them."
+    },
+    "startupCrash": {
+      "title": "เซิร์ฟเวอร์ขัดข้องขณะสตาร์ท",
+      "why": "มันหยุดก่อน \"เซิร์ฟเวอร์เริ่มทำงาน\" บรรทัดสุดท้ายของบันทึกด้านล่าง บอกว่าทำไม"
+    },
+    "javaException": {
+      "title": "ข้อผิดพลาดของเกม: {{exception}}",
+      "why": "เกมรายงานข้อผิดพลาดที่ไม่คาดคิด หากยังคงกลับมา บรรทัดบันทึกของมันจะช่วยค้นหาสาเหตุ"
+    },
+    "other": {
+      "title": "ข้อผิดพลาดที่บันทึกไว้",
+      "why": "เกมบันทึกข้อผิดพลาดนี้ หลายคนไม่มีอันตราย ดูมันถ้าบางอย่างไม่ได้ผล"
+    },
+    "panelBridge": {
+      "title": "PanelBridgeข้อผิดพลาด",
+      "why": "PanelBridge, the panel's in-game helper, reported an error. Some live features may not work."
+    },
+    "panelError": {
+      "title": "ข้อผิดพลาดของแผง ({{source}})",
+      "why": "แผงเองรายงานข้อผิดพลาดนี้"
+    },
+    "processScanFailing": {
+      "title": "Windowsการตรวจจับกระบวนการล้มเหลว",
+      "why": "The panel's check for the server process failed {{n}} times recently, usually because this PC is slow or antivirus software scans each PowerShell check. The panel now waits longer for it, and Start and restarts also accept the RCON port closing plus the game log's shutdown lines as proof the server stopped. If it still can't tell, Start asks you to confirm."
+    }
+  },
+  "fix": {
+    "disableMod": "Disable {{mod}}",
+    "modsHealthFix": "ใช้การแก้ไขตรวจสุขภาพ",
+    "raiseMemory": "เพิ่มหน่วยความจำสูงสุด: {{current}} GB → {{next}} GB",
+    "restartServer": "รีสตาร์ตเซิร์ฟเวอร์",
+    "startServer": "เริ่มเซิร์ฟเวอร์",
+    "open": "เปิด",
+    "openModsHealth": "เปิด mods ›ตรวจสุขภาพ",
+    "openMods": "เปิด mods",
+    "openServers": "เปิดเซิร์ฟเวอร์",
+    "openBridge": "เปิด PanelBridge การตั้งค่า",
+    "openChunks": "เปิดแผนที่ล้าง",
+    "openLogs": "เปิดบันทึก",
+    "openConsole": "เปิดคอนโซล"
+  },
+  "confirm": {
+    "title": "แน่ใจหรือ?",
+    "disableMod": "{{mod}} is removed from Mods=. From the next restart, its items and buildings may vanish from the world. Undo puts it back.",
+    "healthFix": "This changes the mod list: {{label}}. Undo puts it back.",
+    "restart": "เซิร์ฟเวอร์รีสตาร์ตตอนนี้และผู้เล่นถูกตัดการเชื่อมต่อ",
+    "start": "เซิร์ฟเวอร์เริ่มต้นด้วยการตั้งค่าปัจจุบัน"
+  },
+  "toast": {
+    "applied": "แก้ไขที่ใช้",
+    "modDisabled": "{{mod}} disabled",
+    "nextRestart": "จะมีผลเมื่อรีสตาร์ตครั้งต่อไปของเซิร์ฟเวอร์",
+    "memory": "หน่วยความจำสูงสุดตั้งไว้ที่ {{next}} GB",
+    "nextStart": "จะมีผลในการเริ่มต้นครั้งต่อไปของเซิร์ฟเวอร์",
+    "healthGone": "การตรวจสอบสุขภาพของ mods ไม่มีอะไรเหลือให้แก้ไข",
+    "restarting": "รีสตาร์ตที่ร้องขอ",
+    "starting": "เริ่มร้องขอ",
+    "fixFailed": "ไม่สามารถใช้การแก้ไข: {{message}}"
+  },
+  "fixAll": {
+    "button": "แก้ไขปัญหาความปลอดภัยทั้งหมด",
+    "title": "แก้ไขปัญหาความปลอดภัยทั้งหมด",
+    "description": "การแก้ไขเหล่านี้จะเปลี่ยนเฉพาะสิ่งที่อยู่ในรายการ ไม่มีอะไรรีสตาร์ต และเลิกทำทุกอย่างกลับคืนมา",
+    "reason": "Fixes \"{{title}}\" in the mod list.",
+    "memoryReason": "Fixes \"{{title}}\". Takes effect at the next start.",
+    "needsDecision": "{{n}} มีปัญหาเพิ่มเติม ต้องการการตัดสินใจของคุณ: ใช้ปุ่มของตัวเอง",
+    "nothing": "ไม่มีปัญหาที่นี่มีการแก้ไขอัตโนมัติที่ปลอดภัย ใช้ปุ่มในแต่ละปัญหา",
+    "apply": "สมัคร {{n}} แก้ไข",
+    "cancel": "ยกเลิก",
+    "close": "ปิด",
+    "snapshotStep": "การรักษารายการ mod สำหรับเลิกทำ",
+    "running": "แก้ไข {{current}}ของ {{total}}: {{label}}",
+    "undoing": "เลิกทำ…",
+    "doneTitle": "แก้ไข",
+    "doneDesc": "Applied: {{applied}}. Already solved: {{skipped}}. They take effect at the server's next start.",
+    "failedTitle": "หยุดที่: {{label}}",
+    "failedDesc": "{{message}}. การแก้ไขก่อนที่จะใช้อยู่ ({{applied}}); เลิกทำทำให้พวกเขากลับมา",
+    "failedFallback": "แผงไม่รับสาย",
+    "undoneTitle": "คาราคาซัง",
+    "undoneDesc": "ทุกอย่างที่เปลี่ยนนี้กลับมาเหมือนเดิม",
+    "undoFailed": "ไม่สามารถเลิกทำ: {{message}}"
+  }
+}

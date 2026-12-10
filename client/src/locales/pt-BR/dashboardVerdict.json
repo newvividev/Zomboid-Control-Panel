@@ -1,0 +1,13 @@
+{
+  "noUpdateYet": "ainda sem dados",
+  "verdictAria": "Situação do servidor",
+  "workListAria": "Seções do servidor",
+  "updatedJustNow": "recarregado agora mesmo",
+  "updatedSecondsAgo": "recarregado há {{count}}s",
+  "updatedMinutesAgo": "recarregado há {{count}} min",
+  "updatedHoursAgo": "recarregado há {{count}} h",
+  "staleLink": "dados possivelmente defasados, {{label}}",
+  "andMore_one": "e mais {{count}}",
+  "andMore_other": "e mais {{count}}",
+  "andMore_many": "e mais {{count}}"
+}

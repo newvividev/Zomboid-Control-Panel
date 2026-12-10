@@ -1,0 +1,14 @@
+{
+  "builtin": "ในตัว",
+  "custom": "ความอุดหนุน",
+  "settingsOverridden_one": "{{count}}การตั้งค่าแทนที่",
+  "settingsOverridden_other": "{{count}}การตั้งค่าถูกแทนที่",
+  "modsCount_one": "{{count}} mod",
+  "modsCount_other": "{{count}} mods",
+  "preview": "ดูตัวอย่างและใช้",
+  "previewOnly": "ดูก่อนการแสดงภาพยนตร์",
+  "exportTitle": "แม่แบบการส่งออก",
+  "deleteTitle": "ลบแม่แบบ",
+  "hideTitle": "ซ่อนเทมเพลต",
+  "actionsAria": "การดำเนินการสำหรับ {{name}}"
+}

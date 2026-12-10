@@ -1,0 +1,8 @@
+{
+  "copyWorkshopIdAria": "Copy Workshop ID {{id}}",
+  "copyWorkshopIdTooltip": "Copy รหัสการประชุมเชิงปฏิบัติการ",
+  "openWorkshopPageForAria": "เปิดหน้าเวิร์กช็อปสำหรับ{{label}}",
+  "openWorkshopPageHint": "เปิดหน้าเวิร์กช็อป",
+  "openOnSteamAria": "เปิด {{label}} บน Steam Workshop",
+  "openWorkshopPageTitle": "เปิดหน้าSteam Workshop"
+}

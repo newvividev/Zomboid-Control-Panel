@@ -1,0 +1,21 @@
+{
+  "failedToReadConfig": "ล้มเหลวในการอ่านการกำหนดค่าเซิร์ฟเวอร์ปัจจุบัน",
+  "failedToSave": "ล้มเหลวในการบันทึกเทมเพลต",
+  "toastSavedTitle": "แม่แบบที่บันทึกไว้",
+  "toastSavedDesc": "\"{{name}}\" is ready to reuse.",
+  "title": "บันทึกการกำหนดค่าปัจจุบันเป็นเทมเพลต",
+  "description": "บันทึกการตั้งค่าปัจจุบันของเซิร์ฟเวอร์ server.ini และแซนด์บ็อกซ์",
+  "nameLabel": "ชื่อ",
+  "namePlaceholder": "ชุดกฎของฉัน",
+  "descriptionLabel": "รายละเอียด",
+  "tagsLabel": "แท็ก (คั่นด้วยเครื่องหมายจุลภาค)",
+  "tagsPlaceholder": "ฮาร์ดคอร์, PVP",
+  "sandboxSettingCount_one": "{{count}}การตั้งค่าแซนด์บ็อกซ์",
+  "sandboxSettingCount_other": "{{count}} การตั้งค่าแซนด์บ็อกซ์",
+  "iniKeyCount_one": "{{count}} server.iniคีย์",
+  "iniKeyCount_other": "{{count}} server.ini คีย์",
+  "willSave": "จะประหยัด{{sandbox}}และ {{ini}}. การตั้งค่าข้อมูลประจำตัวและการเชื่อมต่อ (ชื่อ พอร์ต รหัสผ่าน) จะไม่รวมอยู่ด้วย",
+  "errorTitle": "ไม่สามารถบันทึกแม่แบบ",
+  "cancel": "ยกเลิก",
+  "saveTemplate": "บันทึกเทมเพลต"
+}

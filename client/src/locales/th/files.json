@@ -1,0 +1,384 @@
+{
+  "page": {
+    "title": "ไฟล์เซิร์ฟเวอร์",
+    "description": "เรียกดูและเปลี่ยนไฟล์ในการติดตั้งเกมของแต่ละเซิร์ฟเวอร์และ Zomboid โฟลเดอร์",
+    "serverPicker": "เซิร์ฟเวอร์",
+    "activeBadge": "คล่องแคล่ว",
+    "refresh": "รีเฟรช",
+    "copyPath": "คัดลอกเส้นทางเต็ม",
+    "pathCopied": "คัดลอกเส้นทาง",
+    "sftpConnected": "เชื่อมต่อผ่าน SFTP ถึง {{host}}:{{port}} AS {{user}}"
+  },
+  "roots": {
+    "heading": "โฟลเดอร์",
+    "labels": {
+      "install": "โฟลเดอร์ติดตั้งเกม",
+      "launch": "โฟลเดอร์เปิด",
+      "data": "โฟลเดอร์zomboid",
+      "config": "โฟลเดอร์การตั้งค่าเซิร์ฟเวอร์"
+    },
+    "backend": {
+      "local": "คอมพิวเตอร์เครื่องนี้",
+      "docker": "Dockerเมาท์",
+      "sftp": "SFTP"
+    },
+    "space": "{{free}} ฟรี {{total}}",
+    "readOnly": "อ่านอย่างเดียว",
+    "readOnlyReasons": {
+      "mount": "โฟลเดอร์นี้ติดตั้งแบบอ่านอย่างเดียว",
+      "permissions": "บัญชีของคณะกรรมการไม่สามารถเขียนที่นี่"
+    },
+    "unavailable": {
+      "missing": "โฟลเดอร์นี้ไม่มีอยู่ ตรวจสอบเส้นทางในเซิร์ฟเวอร์",
+      "notConfigured": "ไม่มีการตั้งค่าโฟลเดอร์สำหรับเซิร์ฟเวอร์นี้ เพิ่มในเซิร์ฟเวอร์",
+      "notMounted": "The panel's container can't see this folder. Mount it in your Docker setup, then restart the panel.",
+      "remoteNotActive": "Switch to this server to browse its files over SFTP.",
+      "remoteNotConfigured": "Add this server's SFTP login and Server folder in Settings › PanelBridge first.",
+      "remoteInstallNotSet": "ตั้งค่าโฟลเดอร์ติดตั้งเกมระยะไกลเพื่อเรียกดู",
+      "tooBroad": "นี่คือรูทไดรฟ์ โฟลเดอร์ระบบ หรือโฮมโฟลเดอร์ ดังนั้นตัวจัดการไฟล์จะไม่เปิดขึ้น ชี้เซิร์ฟเวอร์ไปที่โฟลเดอร์ของตัวเองในเซิร์ฟเวอร์",
+      "overlapsPanel": "ซึ่งอยู่ในโฟลเดอร์ของแผงเอง ดังนั้นตัวจัดการไฟล์จะไม่เปิดขึ้น",
+      "unreadable": "แผงไม่สามารถอ่านโฟลเดอร์นี้ได้ ({{detail}})",
+      "sftpUnreachable": "แผงควบคุมไม่สามารถเข้าถึงเซิร์ฟเวอร์นี้เกิน SFTP"
+    },
+    "warnings": {
+      "noInstallMarker": "โฟลเดอร์นี้ดูไม่เหมือนการติดตั้งเซิร์ฟเวอร์ Project Zomboid",
+      "containerOnly": "โฟลเดอร์นี้อยู่ในคอนเทนเนอร์ของแผง ไม่ได้ติดตั้งจากคอมพิวเตอร์ของคุณ การเปลี่ยนแปลงที่นี่จะหายไปเมื่อมีการสร้างคอนเทนเนอร์ขึ้นใหม่",
+      "remoteFilesystemRoot": "This reaches everything the SFTP login can reach."
+    },
+    "bookmarks": {
+      "heading": "ทางลัด",
+      "serverSettings": "การตั้งค่าเซิร์ฟเวอร์",
+      "worldSave": "ประหยัดโลก",
+      "playerDb": "ฐานข้อมูลผู้เล่น",
+      "logs": "บันทึก",
+      "localMods": "mods ในเครื่อง",
+      "java": "ไฟล์ Java",
+      "gameLua": "ไฟล์เกม Lua",
+      "workshop": "ดาวน์โหลดเวิร์กชอป"
+    },
+    "setRemoteFolders": "ตั้งค่าโฟลเดอร์ระยะไกล",
+    "trash_one": "ถังขยะ ({{count}})",
+    "trash_other": "ถังขยะ ({{count}})"
+  },
+  "serverState": {
+    "running": {
+      "title": "เซิร์ฟเวอร์กำลังทำงาน",
+      "body": "การเปลี่ยนแปลงไฟล์ที่เปิดมีผลหลังจากรีสตาร์ต และแทนที่ไฟล์ที่ใช้งานอยู่อาจทำให้มันพังได้ ไฟล์บันทึกโลกจะถูกล็อคจนกว่าจะหยุด"
+    },
+    "unknown": {
+      "title": "ไม่สามารถบอกได้ว่าเซิร์ฟเวอร์กำลังทำงานอยู่หรือไม่",
+      "body": "หยุดเซิร์ฟเวอร์ก่อนเปลี่ยนไฟล์บันทึกหรือเกมโลก หรือยืนยันการเปลี่ยนแปลงแต่ละครั้ง"
+    },
+    "remoteUnknown": "แผงควบคุมไม่ทราบว่าเซิร์ฟเวอร์ระยะไกลนี้กำลังทำงานอยู่หรือไม่",
+    "checkAgain": "ตรวจสอบอีกครั้ง"
+  },
+  "list": {
+    "columns": {
+      "name": "ชื่อ",
+      "size": "ขนาด",
+      "modified": "แก้ไข",
+      "actions": "การปฏิบัติ"
+    },
+    "selectAll": "เลือกทั้งหมด",
+    "selectItem": "เลือก{{name}}",
+    "parent": "ขึ้นหนึ่งโฟลเดอร์",
+    "filterPlaceholder": "กรองโฟลเดอร์นี้",
+    "clearFilter": "ล้างตัวกรอง",
+    "sortLabel": "เรียงตาม",
+    "sortName": "ชื่อ",
+    "sortSize": "ขนาด",
+    "sortModified": "แก้ไข",
+    "sortAsc": "จากน้อยไปมาก",
+    "sortDesc": "การลงมา",
+    "sortLimited": "This folder has {{count}} items, so it can only be sorted by name.",
+    "loadMore": "โหลดเพิ่มเติม",
+    "showing": "กำลังแสดง {{shown}} ของ {{total}}",
+    "truncated": "โฟลเดอร์นี้มีรายการมากกว่ารายการแผง ใช้การค้นหาเพื่อค้นหา",
+    "types": {
+      "dir": "โฟลเดอร์",
+      "file": "ไฟล์",
+      "link": "ลิงค์",
+      "other": "ไฟล์พิเศษ"
+    },
+    "linkOutside": "ลิงก์นี้ไปยังที่ใดที่หนึ่งนอกโฟลเดอร์นี้ ดังนั้นจึงไม่สามารถเปิดได้ที่นี่",
+    "linkBroken": "ลิงค์นี้ชี้ไปที่ไม่มีอะไร",
+    "unsupportedName": "This name can't be handled safely here. Rename it over SFTP or SSH.",
+    "selected_one": "{{count}}เลือกแล้ว",
+    "selected_other": "{{count}}เลือกแล้ว",
+    "empty": {
+      "title": "โฟลเดอร์นี้ว่างเปล่า",
+      "description": "อัปโหลดไฟล์หรือสร้างไฟล์"
+    },
+    "noMatches": {
+      "title": "ไม่มีอะไรตรงกับ “{{query}}”"
+    },
+    "breadcrumbLabel": "เส้นทางโฟลเดอร์",
+    "breadcrumbMore": "โฟลเดอร์เพิ่มเติม"
+  },
+  "search": {
+    "placeholder": "ค้นหาชื่อในโฟลเดอร์นี้และด้านล่าง",
+    "button": "ค้นหา",
+    "results_one": "{{count}} ผลลัพธ์",
+    "results_other": "{{count}} ผลลัพธ์",
+    "truncated": "การค้นหาหยุดลง เร็ว แคบลงเพื่อดูทุกอย่าง",
+    "none": "ไม่มีชื่อตรงกัน"
+  },
+  "protected": {
+    "badge": "ป้องกัน",
+    "areas": {
+      "panelData": "ข้อมูลของแผงควบคุมที่ซ่อนไว้เพื่อให้บัญชีและรหัสผ่านปลอดภัย",
+      "panelLogs": "บันทึกของแผง รวมถึงประวัติของตัวจัดการไฟล์เอง",
+      "panelProgram": "ไฟล์โปรแกรมของแผง",
+      "panelSecret": "ใบรับรองแผงหรือความลับ",
+      "credentials": "ปุ่มเข้าสู่ระบบสำหรับคอมพิวเตอร์เครื่องนี้หรือ Steam",
+      "panelBackups": "สำรองโลก ดาวน์โหลด กู้คืน หรือลบในหน้าสำรองข้อมูลโลก",
+      "bridgeIo": "PanelBridge's command folder. Only the panel and the game write here.",
+      "bridgeManaged": "PanelBridge's own file. Change how it's installed in Settings › PanelBridge.",
+      "launchScripts": "แผงจะเขียนสคริปต์เริ่มต้นนี้ใหม่ก่อนเริ่มทุกครั้ง เปลี่ยนหน่วยความจำ พอร์ต และรหัสผ่านในเซิร์ฟเวอร์"
+    },
+    "containsProtected": "โฟลเดอร์นี้เก็บบางสิ่งที่แผงป้องกันไว้ ดังนั้นจึงไม่สามารถย้าย เปลี่ยนชื่อ หรือลบโดยรวมได้",
+    "openBackups": "เปิดโลกสำรอง",
+    "openBridgeSettings": "เปิด PanelBridge การตั้งค่า"
+  },
+  "actions": {
+    "open": "เปิด",
+    "edit": "แก้ไข",
+    "view": "ดู",
+    "download": "ดาวน์โหลด",
+    "downloadZip": "ดาวน์โหลดเป็น.zip",
+    "upload": "อัปโหลด",
+    "uploadFiles": "อัพโหลดไฟล์",
+    "uploadFolder": "อัปโหลดโฟลเดอร์",
+    "newFile": "ไฟล์ใหม่",
+    "newFolder": "โฟลเดอร์ใหม่",
+    "rename": "เปลี่ยนชื่อ",
+    "move": "ย้าย",
+    "duplicate": "ซ้ำ",
+    "delete": "ลบ",
+    "deletePermanently": "ลบถาวร",
+    "restore": "กู้คืน",
+    "emptyTrash": "ถังขยะเปล่า",
+    "more": "การดำเนินการเพิ่มเติมสำหรับ {{name}}",
+    "cancel": "ยกเลิก",
+    "create": "สร้าง",
+    "save": "บันทึก",
+    "close": "ปิด",
+    "reload": "โหลดใหม่",
+    "copyMyText": "คัดลอกข้อความของฉัน",
+    "saveAnyway": "บันทึกต่อไป",
+    "retry": "ลองอีกครั้ง",
+    "clearSelection": "ล้าง",
+    "replaceByUpload": "แทนที่ด้วยการอัปโหลด"
+  },
+  "dialogs": {
+    "newFile": {
+      "title": "ไฟล์ใหม่",
+      "nameLabel": "ชื่อไฟล์"
+    },
+    "newFolder": {
+      "title": "โฟลเดอร์ใหม่",
+      "nameLabel": "ชื่อโฟลเดอร์"
+    },
+    "rename": {
+      "title": "เปลี่ยนชื่อ{{name}}",
+      "nameLabel": "ชื่อใหม่"
+    },
+    "move": {
+      "title_one": "ย้าย {{count}} สินค้า",
+      "title_other": "ย้าย{{count}}",
+      "destLabel": "ย้ายเข้า",
+      "hint": "รายการสามารถย้ายภายในโฟลเดอร์นี้เท่านั้น"
+    },
+    "duplicate": {
+      "title": "Duplicate {{name}}",
+      "nameLabel": "ชื่อสำเนา",
+      "defaultName": "{{base}} (คัดลอก){{ext}}"
+    },
+    "restoreAs": {
+      "title": "กู้คืนภายใต้ชื่ออื่น",
+      "description": "Something named {{name}} is already there.",
+      "nameLabel": "คืนสภาพเป็น"
+    },
+    "details": {
+      "title": "{{name}}",
+      "binary": "ไฟล์นี้ไม่ใช่ข้อความ ดังนั้นจึงไม่สามารถแก้ไขได้ที่นี่",
+      "size": "ขนาด",
+      "modified": "แก้ไข"
+    }
+  },
+  "nameRules": {
+    "empty": "ป้อนชื่อ",
+    "tooLong": "ชื่อนั้นยาวเกินไป",
+    "dotSegment": "“” และ “..” ไม่สามารถใช้เป็นชื่อได้",
+    "control": "ชื่อต้องไม่มีอักขระควบคุม",
+    "backslash": "ชื่อไม่สามารถมีแบ็กสแลชได้",
+    "colon": "ชื่อไม่สามารถมีเครื่องหมายทวิภาคได้",
+    "windowsReserved": "ชื่อไม่สามารถมี < > \" | ? หรือ *.",
+    "reservedDeviceName": "Windowsขอสงวนชื่อนี้",
+    "trailingDotOrSpace": "ชื่อไม่สามารถลงท้ายด้วยจุดหรือช่องว่าง",
+    "leadingSpace": "ชื่อไม่สามารถขึ้นต้นด้วยช่องว่างได้",
+    "bidiControl": "ชื่อต้องไม่มีอักขระบอกทิศทางแบบข้อความที่มองไม่เห็น",
+    "reservedPanelName": "แผงใช้ชื่อนี้เอง",
+    "slash": "ชื่อไม่สามารถมีเครื่องหมายทับได้"
+  },
+  "confirm": {
+    "title": "แน่ใจหรือ?",
+    "delete_one": "ย้าย {{count}} item ({{files}}, {{size}}) จาก {{folder}} ถังขยะ? เซิร์ฟเวอร์อาจหยุดทำงานหากต้องการ คุณสามารถกู้คืนจากถังขยะได้เป็นเวลา 7 วัน ถังขยะไม่มีพื้นที่ว่างในดิสก์จนกว่าจะว่างเปล่า",
+    "delete_other": "ย้าย {{count}} รายการ ({{files}}, {{size}}) จาก {{folder}} ถังขยะ? เซิร์ฟเวอร์อาจหยุดทำงานหากต้องการ คุณสามารถกู้คืนจากถังขยะได้เป็นเวลา 7 วัน ถังขยะไม่มีพื้นที่ว่างในดิสก์จนกว่าจะว่างเปล่า",
+    "deleteOne": "ย้าย {{name}} ({{size}}) จาก {{folder}} เป็นถังขยะ? เซิร์ฟเวอร์อาจหยุดทำงานหากต้องการ คุณสามารถกู้คืนจากถังขยะได้เป็นเวลา 7 วัน ถังขยะไม่มีพื้นที่ว่างในดิสก์จนกว่าจะว่างเปล่า",
+    "deletePermanent_one": "Permanently delete {{count}} item ({{files}} files, {{size}})? This can't be undone.",
+    "deletePermanent_other": "Permanently delete {{count}} items ({{files}} files, {{size}})? This can't be undone.",
+    "deletePermanentOne": "ลบถาวร {{name}} ({{size}})? นี้ไม่สามารถยกเลิกได้",
+    "trashUnavailable": "สิ่งเหล่านี้ไม่สามารถลงถังขยะได้ ดังนั้นการลบทิ้งจึงเป็นแบบถาวร",
+    "typeName": "พิมพ์ {{value}} เพื่อยืนยัน",
+    "emptyTrash_one": "ลบถาวร {{count}} จากถังขยะ? นี้ไม่สามารถยกเลิกได้",
+    "emptyTrash_other": "ลบ {{count}}รายการจากถังขยะ? นี้ไม่สามารถยกเลิกได้",
+    "changeTitle": "ยืนยันการเปลี่ยนแปลงนี้",
+    "tokens": {
+      "serverRunning": "เซิร์ฟเวอร์กำลังทำงานอยู่ จะไม่เห็นการเปลี่ยนแปลงนี้จนกว่าจะรีสตาร์ต และแทนที่ไฟล์ที่ใช้อาจทำให้ขัดข้องได้",
+      "serverStateUnknown": "แผงไม่สามารถยืนยันได้ว่าเซิร์ฟเวอร์หยุดทำงาน ดำเนินการต่อเมื่อคุณรู้ว่ามันเป็น",
+      "overwrite": "{{names}} already exists. The current version will be moved to Trash.",
+      "executable": "{{names}} ทำงานเป็นรหัสเมื่อเซิร์ฟเวอร์เริ่มทำงาน อัปโหลดไฟล์ที่คุณไว้วางใจเท่านั้น",
+      "permanent": "สิ่งนี้จะลบไฟล์ให้ดี"
+    },
+    "continue": "ดำเนินการต่อ",
+    "mixedEol": "ไฟล์นี้ผสมรูปแบบการลงท้ายบรรทัด การบันทึกจะใช้รูปแบบเดียวสำหรับทั้งไฟล์",
+    "discardTitle": "ยกเลิกการเปลี่ยนแปลงของคุณเป็น {{name}}?",
+    "discardConfirm": "ทิ้ง",
+    "saveAnywayTitle": "แทนที่เวอร์ชันที่ใหม่กว่าบนดิสก์?",
+    "saveAnywayBody": "ข้อความของคุณแทนที่สิ่งที่อยู่ในดิสก์ในขณะนี้ เวอร์ชันบนดิสก์ไปที่ถังขยะ"
+  },
+  "editor": {
+    "readOnly": "อ่านอย่างเดียว",
+    "tailView": "Showing the last {{size}} of this file.",
+    "unsaved": "การเปลี่ยนแปลงที่ยังไม่ได้บันทึก",
+    "saved": "Saved",
+    "previousVersion": "รุ่นก่อนหน้าอยู่ในถังขยะ",
+    "wrap": "ตัดเส้น",
+    "escHint": "กด Esc จากนั้นแท็บ เพื่อออกจากตัวแก้ไข",
+    "editWithForm": "แก้ไขด้วยแบบฟอร์มในการกำหนดค่าเซิร์ฟเวอร์",
+    "lineCount_one": "{{count}} สาย",
+    "lineCount_other": "{{count}}สาย",
+    "bom": "บอม",
+    "conflict": {
+      "title": "This file changed on disk",
+      "description": "Someone or something changed it after you opened it. Reload to see the new version, copy your text first, or save yours anyway."
+    },
+    "versions": {
+      "title": "Previous versions",
+      "empty": "No earlier versions in Trash.",
+      "by": "by {{username}}",
+      "loaded": "Loaded the version from {{when}}. Save to restore it."
+    },
+    "hints": {
+      "restartToApply": "The server reads this file when it starts. Restart it to apply your change.",
+      "panelRewritesKeys": "The panel rewrites RCONPassword and RCONPort in this file before every start. Change them in Servers instead.",
+      "luaChecksum": "Changing game Lua files makes them differ from players' copies. With DoLuaChecksum=true, players won't be able to join.",
+      "steamUpdateOverwrites": "Steam updates and file verification replace game files changed here.",
+      "bridgeWorkshopEntries": "Keep ZCPB in Mods= and its item in WorkshopItems=. The panel puts them back at the next start.",
+      "secretsMasked": "Passwords in this file are hidden. Leave the ••• values as they are to keep them; type a new value to change one."
+    }
+  },
+  "upload": {
+    "dropHere": "Drop files or folders to upload into {{folder}}",
+    "tooMany": "Upload at most {{limit}} files at once.",
+    "queueTitle": "Uploads",
+    "waiting": "Waiting",
+    "uploading": "กำลังอัปโหลด {{percent}}%",
+    "done": "Uploaded",
+    "failed": "ล้มเหลว",
+    "cancelled": "Cancelled",
+    "skipped": "Skipped",
+    "paused": "Paused by the rate limit, resuming in {{seconds}} s",
+    "allDone": "All uploads finished.",
+    "existsTitle_one": "{{count}} file already exists in {{folder}}",
+    "existsTitle_other": "{{count}} files already exist in {{folder}}",
+    "existsBody": "Replaced files go to Trash.",
+    "replaceAll": "เปลี่ยนทั้งหมด",
+    "skipExisting": "ข้ามที่มีอยู่"
+  },
+  "download": {
+    "large": "ดาวน์โหลดขนาดใหญ่ เปิดแท็บนี้ไว้จนกว่าจะเสร็จสิ้น",
+    "interrupted": "การดาวน์โหลดถูกขัดจังหวะ ลองอีกครั้ง",
+    "preparingZip": "เตรียม .zip…",
+    "masked": "รหัสผ่านในไฟล์ .ini ถูกซ่อนอยู่ในการดาวน์โหลด",
+    "zipTooMany": "Pick at most {{limit}} items for one .zip.",
+    "zipTooSlow": "การตรวจสอบสิ่งที่จะซิปใช้เวลานานเกินไป เลือกโฟลเดอร์น้อยลงหรือดาวน์โหลดทีละโฟลเดอร์"
+  },
+  "trash": {
+    "title": "ขยะ",
+    "description": "ไฟล์ที่ถูกลบ แทนที่ และเวอร์ชันก่อนหน้าจะอยู่ที่นี่เป็นเวลา 7 วัน จากนั้นแผงควบคุมจะลบออก พวกเขายังคงใช้พื้นที่ดิสก์จนกว่าจะถึงตอนนั้น",
+    "columns": {
+      "originalPath": "ที่ตั้งเดิม",
+      "deletedBy": "โดย",
+      "deletedAt": "เมื่อ",
+      "size": "ขนาด",
+      "reason": "ทำไม"
+    },
+    "reasons": {
+      "deleted": "ลบ",
+      "edited": "รุ่นก่อนหน้า",
+      "replaced": "ถูกแทนที่ด้วยการอัพโหลด"
+    },
+    "expires": "ลบออกเมื่อ {{date}}",
+    "empty": "ถังขยะว่างเปล่า",
+    "restored": "คืนค่าเป็น {{path}}",
+    "undoToast_one": "Moved {{count}} item to Trash.",
+    "undoToast_other": "ย้าย {{count}} สินค้าลงถังขยะ",
+    "undo": "แก้"
+  },
+  "jobs": {
+    "deleting": "การลบ… {{done}} ของ {{total}}",
+    "deletingUnknown": "กำลังลบ… {{done}}",
+    "done": "ถูกลบ",
+    "failed": "การลบหยุด: {{error}}"
+  },
+  "remote": {
+    "title": "โฟลเดอร์ระยะไกล",
+    "description": "โฟลเดอร์บนเซิร์ฟเวอร์ระยะไกลที่ตัวจัดการไฟล์สามารถเปิดได้ SFTP",
+    "installLabel": "โฟลเดอร์ติดตั้งเกม",
+    "installHelp": "The folder that holds ProjectZomboid64.json or start-server.sh, for example /home/pz/pzserver.",
+    "dataLabel": "โฟลเดอร์zomboid",
+    "dataHelp": "เว้นว่างไว้ใช้ {{derived}}.",
+    "rootWarning": "“/” gives access to everything the SFTP login can reach.",
+    "save": "บันทึก",
+    "needsBridgeSetup": "เฉพาะผู้ที่สามารถตั้งค่าได้ PanelBridge สามารถเปลี่ยนโฟลเดอร์เหล่านี้ได้"
+  },
+  "history": {
+    "title": "การเปลี่ยนแปลงไฟล์ล่าสุด",
+    "empty": "ยังไม่มีการเปลี่ยนแปลงไฟล์",
+    "entry": "{{username}} · {{op}} · {{path}}",
+    "ops": {
+      "create": "ที่สร้าง",
+      "write": "Saved",
+      "mkdir": "โฟลเดอร์ใหม่",
+      "rename": "เปลี่ยนชื่อ",
+      "move": "ย้าย",
+      "copy": "ซ้ำ",
+      "upload": "Uploaded",
+      "delete_trash": "ย้ายไปถังขยะ",
+      "delete_permanent": "ถูกลบอย่างถาวร",
+      "trash_restore": "คืนจากถังขยะ",
+      "trash_purge": "ถูกลบออกจากถังขยะ",
+      "trash_expire": "ล้างถังขยะ ดาวน์โหลด",
+      "download": "ดาวน์โหลด",
+      "zip": "ดาวน์โหลดเป็น .zip",
+      "remoteRoots_set": "เปลี่ยนโฟลเดอร์รีโมท",
+      "denied": "ปฏิเสธ"
+    }
+  },
+  "access": {
+    "denied": "บทบาทของคุณไม่มีไฟล์จัดการเซิร์ฟเวอร์ ถามผู้ดูแลระบบ",
+    "authDisabled": "ตัวจัดการไฟล์ทำงานได้เฉพาะในขณะที่ล็อกอินแผงควบคุมเปิดอยู่",
+    "authDisabledHow": "Logins are off because the panel's db.json (in its data folder) has the setting authEnabled: false. Remove that setting, restart the panel, then sign in."
+  },
+  "shortcuts": {
+    "title": "แป้นพิมพ์ลัด",
+    "open": "ใส่: เปิด",
+    "parent": "Backspace:ขึ้นหนึ่งโฟลเดอร์",
+    "delete": "ลบ: ย้ายไปที่ถังขยะ",
+    "rename": "F2: เปลี่ยนชื่อ",
+    "selectAll": "Ctrl+A: เลือกทั้งหมด",
+    "save": "Ctrl+S: บันทึก (บรรณาธิการ)"
+  }
+}

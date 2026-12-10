@@ -1,0 +1,230 @@
+{
+  "__pendingPluralForms": [
+    "activeServer.playersOnline_few",
+    "activeServer.playersOnline_many",
+    "activeServer.playersOnline_two",
+    "activeServer.playersOnline_zero",
+    "modBadge.updatesAvailable_few",
+    "modBadge.updatesAvailable_many",
+    "modBadge.updatesAvailable_two",
+    "modBadge.updatesAvailable_zero"
+  ],
+  "skipToContent": "تخطي إلى المحتوى",
+  "notFound": {
+    "title": "الصفحة غير موجودة",
+    "description": "الصفحة التي طلبتها غير موجودة أو لم تعد متاحة في هذا الإصدار من اللوحة.",
+    "goDashboard": "الانتقال إلى لوحة المعلومات",
+    "openServers": "فتح الخوادم"
+  },
+  "brand": {
+    "title": "Project Zomboid",
+    "subtitle": "لوحة التحكم",
+    "shortTitle": "Zomboid",
+    "shortSubtitle": "لوحة التحكم",
+    "documentTitle": "Zomboid Control Panel"
+  },
+  "nav": {
+    "ariaLabel": "التنقل الرئيسي",
+    "sidebarAriaLabel": "الشريط الجانبي",
+    "dashboard": "لوحة المعلومات",
+    "sections": {
+      "server": "الخادم",
+      "world": "العالم",
+      "players": "اللاعبون",
+      "panel": "اللوحة"
+    },
+    "items": {
+      "serverConsole": "وحدة التحكم",
+      "onlinePlayers": "اللاعبون",
+      "inGameChat": "الدردشة",
+      "eventsWeather": "الأحداث والطقس",
+      "worldMap": "خريطة العالم",
+      "serverConfiguration": "التهيئة",
+      "serverFiles": "الملفات",
+      "modManager": "المودات",
+      "templates": "القوالب",
+      "scheduledTasks": "المُجدوِل",
+      "worldBackups": "النسخ الاحتياطية",
+      "mapCleanup": "تنظيف الخريطة",
+      "myServers": "الخوادم",
+      "serverSetup": "إضافة خادم",
+      "browsePublic": "الخوادم العامة",
+      "discord": "Discord",
+      "panelSettings": "الإعدادات",
+      "debugLogs": "التشخيص",
+      "leaderboard": "لوحة المتصدرين"
+    },
+    "notAvailableRemote": "غير متاح للخوادم البعيدة (RCON فقط)",
+    "localBadge": "محلي",
+    "requiresServer": "أضف خادمًا أولًا — تحتاج هذه الصفحة إلى خادم لتعمل عليه",
+    "noServerBanner": {
+      "title": "لا يوجد خادم بعد",
+      "description": "يُفتح معظم أقسام اللوحة بمجرد إضافة خادم.",
+      "cta": "أضف خادمًا"
+    }
+  },
+  "mobileMenu": {
+    "open": "فتح القائمة",
+    "close": "إغلاق القائمة"
+  },
+  "activeServer": {
+    "label": "الخادم النشط",
+    "none": "لم يتم اختيار خادم",
+    "remoteBadge": "بعيد",
+    "remoteBadgeFull": "عن بُعد",
+    "remoteTitle": "خادم بعيد (RCON فقط)",
+    "activeBadge": "نشط",
+    "addServer": "إضافة خادم…",
+    "manageServers": "إدارة الخوادم",
+    "playersOnline_one": "{{count}} لاعب متصل",
+    "playersOnline_other": "لاعبون متصلون: {{count}}",
+    "statusRunning": "الخادم قيد التشغيل",
+    "statusStopped": "الخادم متوقف",
+    "statusTransitioning": "الخادم قيد البدء أو الإيقاف",
+    "statusUnresponsive": "تم تشغيل الخادم لكنه لا يستجيب",
+    "statusUnknown": "حالة الخادم غير معروفة",
+    "playersOnline_zero": "لاعبون متصلون: {{count}}",
+    "playersOnline_two": "لاعبون متصلون: {{count}}",
+    "playersOnline_few": "لاعبون متصلون: {{count}}",
+    "playersOnline_many": "لاعبون متصلون: {{count}}"
+  },
+  "modBadge": {
+    "updatesAvailable_one": "{{count}} تحديث مود متاح",
+    "updatesAvailable_other": "تحديثات مودات متاحة: {{count}}",
+    "updatesAvailable_zero": "تحديثات مودات متاحة: {{count}}",
+    "updatesAvailable_two": "تحديثات مودات متاحة: {{count}}",
+    "updatesAvailable_few": "تحديثات مودات متاحة: {{count}}",
+    "updatesAvailable_many": "تحديثات مودات متاحة: {{count}}"
+  },
+  "panelUpdateBadge": {
+    "titleWithVersion": "يتوفر تحديث للوحة: v{{version}}",
+    "titleNoVersion": "يتوفر تحديث للوحة",
+    "titleWithVersionOpenSettings": "يتوفر تحديث للوحة: v{{version}}. افتح الإعدادات.",
+    "titleNoVersionOpenSettings": "يتوفر تحديث للوحة. افتح الإعدادات.",
+    "update": "تحديث"
+  },
+  "footer": {
+    "signOut": "تسجيل الخروج",
+    "opensInNewTab": "(يُفتح في تبويب جديد)",
+    "supportMeKofi": "ادعمني على Ko-fi",
+    "githubRepo": "مستودع GitHub (يفتح في تبويب جديد)",
+    "keyboardShortcuts": "اختصارات لوحة المفاتيح",
+    "keyboardShortcutsTitle": "اختصارات لوحة المفاتيح (?)",
+    "expandSidebar": "توسيع الشريط الجانبي",
+    "collapseSidebar": "طي الشريط الجانبي"
+  },
+  "serverListErrors": {
+    "listUnavailableTitle": "قائمة الخوادم غير متاحة",
+    "listUnavailableDesc": "تعذّر على اللوحة تحميل ملفات تعريف الخوادم.",
+    "refreshFailedTitle": "فشل تحديث الخادم",
+    "refreshFailedDesc": "تعذّر تحديث قائمة الخوادم النشطة.",
+    "switchFailedTitle": "فشل التبديل",
+    "switchFailedDesc": "تعذّر جعل {{name}} الخادم النشط."
+  },
+  "updateBanner": {
+    "label": "تحديث الخادم",
+    "newBuildOn": "إصدار جديد على الفرع <b>{{branch}}</b>",
+    "dismiss": "تجاهل",
+    "updateServer": "حدِّث الخادم"
+  },
+  "panelStatus": {
+    "checking": "جارٍ الوصول إلى خدمة اللوحة",
+    "online": "خدمة اللوحة متصلة",
+    "unreachable": "خدمة اللوحة غير قابلة للوصول"
+  },
+  "languageSwitcher": {
+    "label": "اللغة"
+  },
+  "authSession": {
+    "signOutFailedTitle": "لم يصل طلب تسجيل الخروج إلى اللوحة",
+    "signOutFailedDescription": "ما زلت مسجَّل الدخول في هذا المتصفح. تحقّق من الاتصال باللوحة ثم أعد المحاولة.",
+    "statusCheckFailedTitle": "تعذّر التحقق من تسجيل الدخول",
+    "statusCheckFailedDescription": "لم تستجب اللوحة، أو وكيل أمامها، لفحص تسجيل الدخول. انتظر قليلًا ثم أعد المحاولة.",
+    "retry": "إعادة المحاولة"
+  },
+  "connection": {
+    "reconnectedTitle": "تمت إعادة الاتصال",
+    "reconnectedDescription": "تمت استعادة الاتصال بالخادم",
+    "lostTitle": "انقطع الاتصال",
+    "lostDescription": "تعذّرت إعادة الاتصال تلقائيًا. ستُعاد المحاولة عندما تصبح علامة التبويب هذه ظاهرة أو تعود الشبكة — أو استخدم «إعادة المحاولة الآن» في مؤشر حالة الاتصال.",
+    "serverClosed": "أغلق الخادم الاتصال",
+    "error": "خطأ في الاتصال",
+    "reconnectFailed": "فشلت إعادة الاتصال بعد عدة محاولات"
+  },
+  "confirmDialog": {
+    "defaultTitle": "هل أنت متأكد؟",
+    "confirm": "تأكيد",
+    "cancel": "إلغاء"
+  },
+  "pageSkeleton": {
+    "defaultTitle": "جارٍ تحميل الصفحة",
+    "defaultDescription": "جارٍ تجهيز بيانات اللوحة وعناصر التحكم.",
+    "labels": {
+      "dashboard": "جارٍ تحميل لوحة المعلومات",
+      "named": "جارٍ تحميل {{title}}",
+      "list": "جارٍ تحميل صفحة القائمة",
+      "console": "جارٍ تحميل صفحة وحدة التحكم",
+      "form": "جارٍ تحميل صفحة النموذج",
+      "map": "جارٍ تحميل صفحة الخريطة",
+      "page": "جارٍ تحميل الصفحة"
+    }
+  },
+  "buildGate": {
+    "checking": "جارٍ التحقق من توافق اللوحة",
+    "eyebrow": "الاسترداد بعد التحديث مطلوب",
+    "title": "إصدارا الواجهة الأمامية والخلفية غير متطابقين",
+    "description": "توقفت اللوحة قبل تهيئة المصادقة والاتصالات الحية. أعد التشغيل باستخدام Start.bat ليُكمل المحدِّث الحزمة غير المكتملة أو يتراجع عنها.",
+    "frontend": "الواجهة الأمامية",
+    "backend": "الواجهة الخلفية",
+    "unknown": "غير معروف",
+    "checkAgain": "تحقق مرة أخرى"
+  },
+  "serverHeader": {
+    "more": "إجراءات أخرى لـ {{name}}"
+  },
+  "subNav": {
+    "unsaved": "تغييرات غير محفوظة"
+  },
+  "toolbar": {
+    "clearSearch": "مسح البحث"
+  },
+  "stepper": {
+    "ariaLabel": "التقدم",
+    "position": "الخطوة {{current}} من {{total}}",
+    "status": {
+      "done": "مكتملة",
+      "current": "الخطوة الحالية",
+      "upcoming": "لم تبدأ بعد",
+      "locked": "مقفلة"
+    }
+  },
+  "pageAlerts": {
+    "dismiss": "إخفاء",
+    "showMore": "عرض المزيد ({{count}})",
+    "showFewer": "عرض أقل"
+  },
+  "saveBar": {
+    "unsaved": "تغييرات غير محفوظة",
+    "changeCount": "تغييرات غير محفوظة: {{count}}",
+    "saving": "جارٍ الحفظ…",
+    "discard": "تجاهل التغييرات",
+    "save": "حفظ التغييرات"
+  },
+  "unsavedChanges": {
+    "title": "المغادرة دون حفظ؟",
+    "description": "في هذه الصفحة تغييرات لم تُحفظ بعد. إذا غادرت الآن فستضيع.",
+    "leave": "تجاهل ومغادرة",
+    "stay": "متابعة التعديل"
+  },
+  "search": {
+    "label": "البحث في الصفحات والأقسام",
+    "placeholder": "بحث…"
+  },
+  "routes": {
+    "dashboardDescription": "حالة الخادم المباشرة واللاعبون وما يحتاج إلى انتباهك بعد ذلك."
+  },
+  "pageHeader": {
+    "breadcrumb": "مسار التنقل"
+  },
+  "lifecycleBusy": { "title": "انتظر لحظة", "waitingForRcon": "{{server}} قيد التشغيل: بانتظار استجابة RCON.", "withServer": "{{operation}} لـ {{server}} قيد التنفيذ.", "noServer": "{{operation}} قيد التنفيذ.", "operations": {"start":"التشغيل","stop":"الإيقاف","forceStop":"الإيقاف القسري","restart":"إعادة التشغيل","update":"التحديث","restore":"استعادة النسخة الاحتياطية","wipe":"المسح","delete":"حذف الملفات","template":"تطبيق القالب","profile":"تغيير الخادم","autoStart":"التشغيل التلقائي","bridge":"تبديل طريقة تسليم PanelBridge","docker":"إجراء Docker","other":"عملية خادم أخرى"} }
+}

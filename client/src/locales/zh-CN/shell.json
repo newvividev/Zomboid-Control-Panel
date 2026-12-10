@@ -1,0 +1,212 @@
+{
+  "skipToContent": "跳至主内容",
+  "notFound": {
+    "title": "未找到页面",
+    "description": "你请求的页面不存在，或在此版本的面板中已不再提供。",
+    "goDashboard": "前往仪表盘",
+    "openServers": "打开服务器列表"
+  },
+  "brand": {
+    "title": "Project Zomboid",
+    "subtitle": "控制面板",
+    "shortTitle": "Zomboid",
+    "shortSubtitle": "控制面板",
+    "documentTitle": "Zomboid Control Panel"
+  },
+  "nav": {
+    "ariaLabel": "主导航",
+    "sidebarAriaLabel": "侧边栏",
+    "dashboard": "仪表盘",
+    "sections": {
+      "server": "服务器",
+      "world": "世界",
+      "players": "玩家",
+      "panel": "面板"
+    },
+    "items": {
+      "serverConsole": "控制台",
+      "onlinePlayers": "玩家",
+      "inGameChat": "聊天",
+      "eventsWeather": "事件与天气",
+      "worldMap": "世界地图",
+      "serverConfiguration": "配置",
+      "serverFiles": "文件",
+      "modManager": "模组",
+      "templates": "模板",
+      "scheduledTasks": "计划任务",
+      "worldBackups": "备份",
+      "mapCleanup": "地图清理",
+      "myServers": "服务器列表",
+      "serverSetup": "添加服务器",
+      "browsePublic": "公共服务器",
+      "discord": "Discord",
+      "panelSettings": "设置",
+      "debugLogs": "诊断",
+      "leaderboard": "排行榜"
+    },
+    "notAvailableRemote": "远程（仅 RCON）服务器不支持此功能",
+    "localBadge": "本地",
+    "requiresServer": "请先添加服务器——此页需要服务器才能使用",
+    "noServerBanner": {
+      "title": "还没有服务器",
+      "description": "添加一个服务器后，面板的大部分功能就会解锁。",
+      "cta": "添加服务器"
+    }
+  },
+  "mobileMenu": {
+    "open": "打开菜单",
+    "close": "关闭菜单"
+  },
+  "activeServer": {
+    "label": "活动服务器",
+    "none": "未选择服务器",
+    "remoteBadge": "RM",
+    "remoteBadgeFull": "远程",
+    "remoteTitle": "远程（仅 RCON）服务器",
+    "activeBadge": "活动",
+    "addServer": "添加服务器…",
+    "manageServers": "管理服务器",
+    "playersOnline_one": "{{count}} 名玩家在线",
+    "playersOnline_other": "{{count}} 名玩家在线",
+    "statusRunning": "服务器运行中",
+    "statusStopped": "服务器已停止",
+    "statusTransitioning": "服务器正在启动或停止",
+    "statusUnresponsive": "服务器已启动但无响应",
+    "statusUnknown": "服务器状态未知"
+  },
+  "modBadge": {
+    "updatesAvailable_one": "有 {{count}} 个模组更新可用",
+    "updatesAvailable_other": "有 {{count}} 个模组更新可用"
+  },
+  "panelUpdateBadge": {
+    "titleWithVersion": "面板更新可用：v{{version}}",
+    "titleNoVersion": "面板更新可用",
+    "titleWithVersionOpenSettings": "面板更新可用：v{{version}}。打开设置。",
+    "titleNoVersionOpenSettings": "面板更新可用。打开设置。",
+    "update": "更新"
+  },
+  "footer": {
+    "signOut": "退出登录",
+    "opensInNewTab": "（在新标签页中打开）",
+    "supportMeKofi": "在 Ko-fi 上支持我",
+    "githubRepo": "GitHub 仓库（在新标签页打开）",
+    "keyboardShortcuts": "键盘快捷键",
+    "keyboardShortcutsTitle": "键盘快捷键（?）",
+    "expandSidebar": "展开侧边栏",
+    "collapseSidebar": "收起侧边栏"
+  },
+  "serverListErrors": {
+    "listUnavailableTitle": "服务器列表不可用",
+    "listUnavailableDesc": "面板无法加载服务器配置文件。",
+    "refreshFailedTitle": "服务器刷新失败",
+    "refreshFailedDesc": "无法刷新活动服务器列表。",
+    "switchFailedTitle": "切换失败",
+    "switchFailedDesc": "无法将 {{name}} 设为活动服务器。"
+  },
+  "updateBanner": {
+    "label": "服务器更新",
+    "newBuildOn": "<b>{{branch}}</b> 分支上有新构建",
+    "dismiss": "关闭",
+    "updateServer": "更新服务器"
+  },
+  "panelStatus": {
+    "checking": "正在连接面板服务",
+    "online": "面板服务在线",
+    "unreachable": "面板服务不可达"
+  },
+  "languageSwitcher": {
+    "label": "语言"
+  },
+  "authSession": {
+    "signOutFailedTitle": "退出登录请求未送达面板",
+    "signOutFailedDescription": "您在此浏览器中仍处于登录状态。请检查与面板的连接，然后重试。",
+    "statusCheckFailedTitle": "无法检查登录状态",
+    "statusCheckFailedDescription": "面板或其前方的代理未响应登录检查。请稍候，然后重试。",
+    "retry": "重试"
+  },
+  "connection": {
+    "reconnectedTitle": "已重新连接",
+    "reconnectedDescription": "与服务器的连接已恢复",
+    "lostTitle": "连接已断开",
+    "lostDescription": "无法自动重新连接。此标签页可见或网络恢复后会自动重连，也可以使用连接状态指示器中的“立即重试”。",
+    "serverClosed": "服务器已关闭连接",
+    "error": "连接错误",
+    "reconnectFailed": "多次尝试后重新连接失败"
+  },
+  "confirmDialog": {
+    "defaultTitle": "确定要继续吗？",
+    "confirm": "确认",
+    "cancel": "取消"
+  },
+  "pageSkeleton": {
+    "defaultTitle": "正在加载页面",
+    "defaultDescription": "正在准备面板数据和控件。",
+    "labels": {
+      "dashboard": "正在加载仪表盘",
+      "named": "正在加载：{{title}}",
+      "list": "正在加载列表页面",
+      "console": "正在加载控制台页面",
+      "form": "正在加载表单页面",
+      "map": "正在加载地图页面",
+      "page": "正在加载页面"
+    }
+  },
+  "buildGate": {
+    "checking": "正在检查面板兼容性",
+    "eyebrow": "需要恢复更新",
+    "title": "前端与后端版本不匹配",
+    "description": "面板在身份验证和实时连接初始化之前就已停止。请使用 Start.bat 重新启动，让更新程序完成或回滚未完成的更新包。",
+    "frontend": "前端",
+    "backend": "后端",
+    "unknown": "未知",
+    "checkAgain": "重新检查"
+  },
+  "serverHeader": {
+    "more": "{{name}} 的更多操作"
+  },
+  "subNav": {
+    "unsaved": "有未保存的更改"
+  },
+  "toolbar": {
+    "clearSearch": "清除搜索"
+  },
+  "stepper": {
+    "ariaLabel": "进度",
+    "position": "第 {{current}} 步，共 {{total}} 步",
+    "status": {
+      "done": "已完成",
+      "current": "当前步骤",
+      "upcoming": "未开始",
+      "locked": "已锁定"
+    }
+  },
+  "pageAlerts": {
+    "dismiss": "关闭",
+    "showMore": "再显示 {{count}} 条",
+    "showFewer": "收起"
+  },
+  "saveBar": {
+    "unsaved": "有未保存的更改",
+    "changeCount": "未保存的更改：{{count}}",
+    "saving": "正在保存…",
+    "discard": "放弃更改",
+    "save": "保存更改"
+  },
+  "unsavedChanges": {
+    "title": "不保存就离开？",
+    "description": "此页面有尚未保存的更改。现在离开会丢失这些更改。",
+    "leave": "放弃并离开",
+    "stay": "继续编辑"
+  },
+  "search": {
+    "label": "搜索页面和分区",
+    "placeholder": "搜索…"
+  },
+  "routes": {
+    "dashboardDescription": "服务器实时状态、玩家，以及接下来需要你处理的事项。"
+  },
+  "pageHeader": {
+    "breadcrumb": "导航路径"
+  },
+  "lifecycleBusy": { "title": "请稍候", "waitingForRcon": "{{server}} 正在启动：等待其 RCON 响应。", "withServer": "{{server}} 的{{operation}}正在进行。", "noServer": "{{operation}}正在进行。", "operations": {"start":"启动","stop":"停止","forceStop":"强制停止","restart":"重启","update":"更新","restore":"备份恢复","wipe":"清档","delete":"文件删除","template":"模板应用","profile":"切换服务器","autoStart":"自动启动","bridge":"PanelBridge 交付方式切换","docker":"Docker 操作","other":"其他服务器操作"} }
+}

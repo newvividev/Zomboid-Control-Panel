@@ -1,0 +1,12 @@
+{
+  "noUpdateYet": "ยังไม่มีข้อมูลอัปเดต",
+  "verdictAria": "สรุปสถานะเซิร์ฟเวอร์",
+  "workListAria": "หมวดข้อมูลเซิร์ฟเวอร์",
+  "updatedJustNow": "อัปเดตเมื่อสักครู่",
+  "updatedSecondsAgo": "อัปเดตเมื่อ {{count}} วินาทีก่อน",
+  "updatedMinutesAgo": "อัปเดตเมื่อ {{count}} นาทีก่อน",
+  "updatedHoursAgo": "อัปเดตเมื่อ {{count}} ชั่วโมงก่อน",
+  "staleLink": "ลิงก์อาจล้าสมัย {{label}}",
+  "andMore_one": "และอีก {{count}} รายการ",
+  "andMore_other": "และอีก {{count}} รายการ"
+}

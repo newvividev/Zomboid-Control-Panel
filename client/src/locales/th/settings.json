@@ -1,0 +1,1242 @@
+{
+  "permissions": {
+    "noPanelSettings": "การบันทึกการตั้งค่านี้ต้องใช้สิทธิ์ panel.settings",
+    "noDiagnosticsManage": "การดำเนินการนี้ต้องใช้สิทธิ์ diagnostics.manage",
+    "noServerConfigure": "การทดสอบการเชื่อมต่อ RCON ต้องใช้สิทธิ์ server.configure",
+    "noBridgeSetup": "การดำเนินการนี้ต้องใช้สิทธิ์ bridge.setup",
+    "adminOnly": "เฉพาะผู้ดูแลระบบเท่านั้นที่ใช้คำสั่งนี้ได้"
+  },
+  "ariaLabels": {
+    "allowPrivateLan": "Allow private and LAN origins",
+    "enablePublicIp": "Enable public IP lookup",
+    "dashboardLanAddress": "Dashboard LAN address",
+    "allowAllOrigins": "Allow all origins",
+    "corsDebugLogging": "Enable CORS debug logging",
+    "enableHttps": "Enable HTTPS",
+    "autoReconnectRcon": "Auto-reconnect RCON on disconnect",
+    "startServerOnPanelStart": "Start game servers when the panel starts",
+    "autoUpdateBridgeMod": "Auto-update PanelBridge mod",
+    "autoRestartOnModUpdate": "Auto-restart server when mods update",
+    "autoUpdateGameServer": "Automatically update the server when a new build is detected",
+    "enableScheduledBackups": "Enable scheduled backups",
+    "exportCharacterOnJoin": "Export a character when a player joins",
+    "currentPassword": "Current password",
+    "newPassword": "รหัสผ่านใหม่",
+    "confirmNewPassword": "Confirm new password",
+    "recoveryTokenLocalReset": "Recovery token for local reset",
+    "newPasswordLocalReset": "New password for local reset",
+    "confirmNewPasswordLocalReset": "Confirm new password for local reset",
+    "buyMeCoffeeKofi": "Buy me a coffee on Ko-fi",
+    "sandboxRangeOverride": "Allow values outside the known range"
+  },
+  "tabs": {
+    "groups": {
+      "panel": "แผงควบคุม",
+      "accessControl": "การควบคุมการเข้าถึง",
+      "gameServer": "เซิร์ฟเวอร์เกม",
+      "automation": "ระบบอัตโนมัติ",
+      "system": "ระบบ"
+    },
+    "general": {
+      "label": "ทั่วไป",
+      "tip": "พอร์ต การเริ่มใหม่ และรูปลักษณ์",
+      "description": "พอร์ต การเริ่มแผงควบคุมใหม่ ธีม รูปแบบวันที่ และช่วงค่าที่ตั้งได้"
+    },
+    "updates": {
+      "label": "อัปเดต",
+      "tip": "ตรวจสอบและติดตั้งแผงควบคุมเวอร์ชันใหม่",
+      "description": "ตรวจสอบ ดาวน์โหลด และติดตั้งแผงควบคุมเวอร์ชันใหม่"
+    },
+    "https": {
+      "label": "HTTPS",
+      "tip": "ใบรับรอง TLS สำหรับการเชื่อมต่อแบบเข้ารหัส",
+      "description": "ตั้งค่า TLS สำหรับแผงควบคุม เปิดใช้เมื่ออนุญาตให้เข้าถึงจากนอก LAN"
+    },
+    "access": {
+      "label": "การเข้าถึงระยะไกล",
+      "tip": "อุปกรณ์และเบราว์เซอร์ที่อนุญาตให้เชื่อมต่อ (CORS)",
+      "description": "กำหนดต้นทางที่เข้าถึงแผงควบคุมจากเครื่องอื่นได้ และดูสาเหตุที่คำขอถูกบล็อก"
+    },
+    "security": {
+      "label": "ความปลอดภัย",
+      "tip": "รหัสผ่านบัญชีและการเข้าสู่ระบบ",
+      "description": "จัดการรหัสผ่านและการเข้าสู่ระบบของแผงควบคุม"
+    },
+    "users": {
+      "label": "ผู้ใช้",
+      "tip": "บัญชีผู้ใช้และบทบาทที่ได้รับ",
+      "description": "เพิ่มหรือลบบัญชีผู้ใช้ กำหนดบทบาทของแต่ละบัญชีในหน้าบทบาทและสิทธิ์"
+    },
+    "roles": {
+      "label": "บทบาทและสิทธิ์",
+      "tip": "ตารางสิทธิ์ของแต่ละบทบาท",
+      "description": "ตรวจสอบสิทธิ์ของแต่ละบทบาทและบัญชีที่ได้รับบทบาทนั้น"
+    },
+    "sso": {
+      "label": "การเข้าสู่ระบบครั้งเดียว",
+      "tip": "ผู้ให้บริการเข้าสู่ระบบครั้งเดียว (OIDC)",
+      "description": "ให้ผู้ใช้เข้าสู่แผงควบคุมผ่านผู้ให้บริการยืนยันตัวตนภายนอก"
+    },
+    "connection": {
+      "label": "RCON",
+      "tip": "การเชื่อมต่อคอนโซลระยะไกลและการเริ่มเซิร์ฟเวอร์",
+      "description": "ตั้งค่าการเชื่อมต่อ RCON เพื่อส่งคำสั่ง และเลือกว่าจะเริ่มเซิร์ฟเวอร์เกมพร้อมแผงควบคุมหรือไม่"
+    },
+    "bridge": {
+      "label": "PanelBridge",
+      "tip": "เชื่อมต่อม็อด Lua และเซิร์ฟเวอร์ระยะไกลผ่าน SFTP",
+      "description": "เชื่อมต่อม็อด Lua ของ PanelBridge เพื่อควบคุมสภาพอากาศ การเทเลพอร์ต และไอเทม รองรับเซิร์ฟเวอร์ระยะไกลผ่าน SFTP"
+    },
+    "mods": {
+      "label": "ม็อดและ Workshop",
+      "tip": "ตรวจหาอัปเดต ซิงก์คอลเลกชัน และคีย์ Steam",
+      "description": "ตรวจหาอัปเดตบน Workshop ซิงก์คอลเลกชัน และตั้งค่า Steam Web API Key สำหรับทั้งสองฟังก์ชัน"
+    },
+    "backups": {
+      "label": "การสำรองข้อมูล",
+      "tip": "กำหนดเวลาสำรองโลกและส่งออกตัวละคร",
+      "description": "จัดการสำเนาตัวละคร เปิดหน้าสำรองข้อมูลโลกเพื่อสำรองโลกและตั้งตารางเวลา"
+    },
+    "about": {
+      "label": "เกี่ยวกับ",
+      "tip": "เวอร์ชัน ข้อมูลระบบ และการตั้งค่าในหน้าอื่น",
+      "description": "ดูเวอร์ชันแผงควบคุม ข้อมูลระบบขณะทำงาน และตำแหน่งของการตั้งค่าอื่น"
+    }
+  },
+  "ariaLabel": "หมวดการตั้งค่า",
+  "pageHeader": {
+    "title": "การตั้งค่า",
+    "defaultDescription": "ตั้งค่าพอร์ตแผงควบคุม การเข้าถึงระยะไกล การเชื่อมต่อเซิร์ฟเวอร์ การสำรองข้อมูล และความปลอดภัย",
+    "eyebrow": "การกำหนดค่า",
+    "loadFailedTitle": "โหลดการตั้งค่าไม่สำเร็จ",
+    "loadFailedDesc": "{{error}} เปิดให้แก้ไขได้หลังโหลดสำเร็จ เพื่อป้องกันค่าชั่วคราวเขียนทับการตั้งค่าจริง",
+    "loadFailedFallback": "คำขอโหลดการตั้งค่าล้มเหลว",
+    "retry": "ลองใหม่"
+  },
+  "unsavedBanner": {
+    "label": "มีการแก้ไขที่ยังไม่ได้บันทึก",
+    "description": "บันทึกเพื่อใช้การตั้งค่าที่แก้ไข",
+    "saveButton": "บันทึกการเปลี่ยนแปลง"
+  },
+  "restartWait": {
+    "failedTitle": "แผงควบคุมยังไม่กลับมาออนไลน์",
+    "failedDescription": "ผ่านไปหลายนาทีแล้วแต่แผงควบคุมยังไม่ตอบสนอง ระบบอาจยังเริ่มทำงานอยู่ โดยเฉพาะหลังอัปเดต หรืออาจเริ่มทำงานล้มเหลว ตรวจสอบคอนโซลหรือบันทึกข้อผิดพลาดก่อนลองอีกครั้ง",
+    "checkAgain": "ตรวจสอบอีกครั้ง",
+    "rolledBackTitle": "ยังไม่ได้ใช้การอัปเดต",
+    "rolledBackDescription": "แผงควบคุมเริ่มใหม่ด้วย v{{running}} คาดว่าจะเป็น v{{expected}} การอัปเดตอาจถูกย้อนกลับหรือติดตั้งไม่สำเร็จ ดูรายละเอียดในแท็บอัปเดต"
+  },
+  "saveButton": {
+    "saving": "กำลังบันทึก...",
+    "save": "บันทึกการตั้งค่า",
+    "noChanges": "บันทึกการเปลี่ยนแปลงแล้วทั้งหมด"
+  },
+  "themeSelect": {
+    "survival": "เอาตัวรอด (มืด)",
+    "light": "สว่าง"
+  },
+  "dateFormatSelect": {
+    "auto": "อัตโนมัติ ({{example}})",
+    "dmy": "วัน/เดือน/ปี ({{example}})",
+    "mdy": "เดือน/วัน/ปี ({{example}})",
+    "ymd": "ปี-เดือน-วัน ({{example}})"
+  },
+  "general": {
+    "cardTitle": "พอร์ตและการเริ่มใหม่",
+    "cardDescription": "กำหนดพอร์ตที่แผงควบคุมใช้รับการเชื่อมต่อ เริ่มแผงควบคุมใหม่เพื่อใช้พอร์ตที่ตั้งไว้",
+    "portLabel": "พอร์ตแผงควบคุม",
+    "portHelp": "พอร์ตที่ใช้เข้าถึงแผงควบคุม (ค่าเริ่มต้น 3001)",
+    "restartRequiredTitle": "ต้องเริ่มใหม่",
+    "restartRequiredDesc": "บันทึกการตั้งค่าแล้วเริ่มแผงควบคุมใหม่เพื่อใช้พอร์ตที่เปลี่ยน",
+    "restartButton": "เริ่มแผงควบคุมใหม่",
+    "restartingButton": "กำลังเริ่มใหม่...",
+    "saveBeforeRestart": "บันทึกการตั้งค่าก่อนเริ่มใหม่",
+    "restartToastDesc": "กำลังเริ่มแผงควบคุมใหม่บนพอร์ต {{port}} และเชื่อมต่ออีกครั้ง...",
+    "confirmRestartTitle": "เริ่มแผงควบคุมใหม่หรือไม่",
+    "restartGameServerPreserved": "ตัวเรียกโปรแกรมที่ตรวจพบแยกการเริ่มแผงควบคุมใหม่ออกจากเซิร์ฟเวอร์ Project Zomboid เซิร์ฟเวอร์ที่ทำงานอยู่จะยังออนไลน์",
+    "restartGameServerRisk": "การติดตั้งนี้ไม่ได้ใช้ตัวเรียกโปรแกรม Linux ที่ป้องกันไม่ให้เซิร์ฟเวอร์หยุดตามแผงควบคุม การเริ่มแผงควบคุมใหม่อาจหยุดเซิร์ฟเวอร์ Project Zomboid ที่กำลังทำงาน",
+    "restartGameServerUnknown": "แผงควบคุมตรวจสอบไม่ได้ว่าเซิร์ฟเวอร์ Project Zomboid ที่กำลังทำงานจะออนไลน์ต่อหรือไม่หลังเริ่มใหม่",
+    "confirmRestartRisk": "เข้าใจแล้วว่าเซิร์ฟเวอร์เกมที่กำลังทำงานอาจหยุด",
+    "appearanceTitle": "รูปลักษณ์",
+    "appearanceDesc": "ตั้งค่าธีมและรูปแบบวันที่ของแผงควบคุม",
+    "themeLabel": "ธีม",
+    "themeDesc": "เลือกธีมมืดสไตล์เอาตัวรอดหรือธีมสว่าง",
+    "dateFormatLabel": "รูปแบบวันที่",
+    "dateFormatDesc": "กำหนดรูปแบบวันที่ในแผงควบคุมสำหรับเบราว์เซอร์นี้ ตัวเลือกอัตโนมัติจะใช้ภาษาและภูมิภาคของเบราว์เซอร์",
+    "sandboxRangeOverrideTitle": "ช่วงค่าที่ตั้งได้",
+    "sandboxRangeOverrideDesc": "กำหนดว่าปุ่มบันทึกในหน้าตั้งค่าเซิร์ฟเวอร์และแซนด์บ็อกซ์จะปฏิเสธค่าที่อยู่นอกช่วงที่รู้จักหรือไม่",
+    "sandboxRangeOverrideLabel": "อนุญาตค่าอยู่นอกช่วงที่รู้จัก",
+    "sandboxRangeOverrideHint": "ปิดไว้ตามค่าเริ่มต้น เมื่อเปิดแล้วหน้าตั้งค่าเซิร์ฟเวอร์และแซนด์บ็อกซ์ยังแจ้งเตือนถ้าค่าอยู่นอกช่วง แต่บันทึกได้ เหมาะเมื่อช่วงค่าของแผงควบคุมยังตามเวอร์ชันเกมไม่ทัน"
+  },
+  "access": {
+    "cardTitle": "การเข้าถึงระยะไกล (CORS)",
+    "cardDesc": "กำหนดอุปกรณ์และเบราว์เซอร์ที่เชื่อมต่อกับแผงควบคุมได้ หากเข้าจากเครื่องนี้เครื่องเดียว ใช้ค่าเริ่มต้นได้",
+    "quickStartTitle": "ตั้งค่าการเข้าถึง VPS ระยะไกล",
+    "quickStart1": "1. เปิด <b>อนุญาตต้นทางส่วนตัวหรือ LAN</b> ไว้",
+    "quickStart2": "2. เพิ่มต้นทางลงในรายการด้านล่าง บรรทัดละหนึ่งรายการ (ตัวอย่าง <code>http://YOUR_PUBLIC_IP:3001</code>)",
+    "quickStart3": "3. บันทึกการตั้งค่าแล้วกด <b>โหลดกฎ CORS ใหม่</b>",
+    "allowLanLabel": "อนุญาตต้นทางส่วนตัวหรือ LAN",
+    "allowLanDesc": "อนุญาตการเชื่อมต่อจาก localhost และช่วง IP ส่วนตัวหรือ LAN โดยอัตโนมัติ",
+    "publicIpLabel": "แสดง IP สาธารณะ",
+    "publicIpDesc": "Look up this machine's public IP (via api.ipify.org) to display on the dashboard. Off by default — an unnecessary external dependency and small privacy leak for LAN-only setups. The result is cached, so this calls out at most once per restart.",
+    "lanAddressLabel": "ที่อยู่ LAN บนแดชบอร์ด",
+    "lanAddressDesc": "Which network interface's address the dashboard shows. Useful when this host has more than one, e.g. Tailscale and ZeroTier at once — pick the one you actually want to share with players.",
+    "autoDetect": "ตรวจหาอัตโนมัติ (ค่าเริ่มต้น)",
+    "diagnosticsRefreshFailedTitle": "รีเฟรชข้อมูลวินิจฉัย CORS ไม่สำเร็จ",
+    "diagnosticsRefreshFailedDesc": "ตัวเลขด้านล่างเป็นข้อมูลจากครั้งก่อน",
+    "additionalOriginsLabel": "ต้นทางอื่นที่อนุญาต",
+    "additionalOriginsHelp": "ป้อนที่อยู่บรรทัดละหนึ่งรายการ โดยใส่ http:// หรือ https:// และพอร์ตถ้าจำเป็น",
+    "additionalOriginsTip": "เบราว์เซอร์บล็อกหน้าไม่ให้คุยกับ API ในที่อยู่ที่แตกต่างจากที่โหลดไว้ หากคุณเปิดแผงนี้จากที่อยู่ซึ่งไม่รู้จัก — ชื่อโดเมน, พร็อกซีย้อนกลับ, อินเทอร์เฟซเครือข่ายที่สอง — เพิ่มที่อยู่ที่แน่นอนที่นี่หรือเบราว์เซอร์จะปฏิเสธคำขออย่างเงียบ ๆ การตั้งค่าเครื่องเดียวส่วนใหญ่ไม่ต้องการสิ่งนี้",
+    "originsError": {
+      "tooMany": "ต้นทางมากเกินไป เพิ่มได้สูงสุด {{max}} รายการ",
+      "tooLong": "ต้นทางยาวเกินไป ({{length}} ตัวอักษร) จำกัดที่ {{max}} ตัวอักษร",
+      "protocolNotAllowed": "รองรับเฉพาะต้นทางแบบ http/https พบ {{origin}}",
+      "invalidFormat": "รูปแบบต้นทางไม่ถูกต้อง ({{origin}})"
+    },
+    "allowAllLabel": "อนุญาตทุกต้นทาง (ใช้แก้ปัญหาเท่านั้น)",
+    "allowAllDesc": "ข้ามการตรวจสอบต้นทางทั้งหมดเพื่อหาสาเหตุของปัญหาการเชื่อมต่อ",
+    "debugLoggingLabel": "เปิดบันทึกสำหรับแก้ปัญหา CORS",
+    "debugLoggingDesc": "บันทึกคำขอเชื่อมต่อที่ถูกบล็อกเพื่อใช้วิเคราะห์ปัญหา",
+    "securityWarningTitle": "คำเตือนด้านความปลอดภัย",
+    "securityWarningDesc": "การอนุญาตทุกต้นทางจะปิดการป้องกันตามต้นทางของเบราว์เซอร์ ควรเปิดเพียงชั่วคราวขณะแก้ปัญหา",
+    "reloadRulesButton": "โหลดกฎ CORS ใหม่",
+    "refreshDiagnosticsButton": "รีเฟรชข้อมูลวินิจฉัย",
+    "clearBlockedLogButton": "ล้างบันทึกการบล็อก",
+    "blockedOriginsLabel": "ต้นทางที่ถูกบล็อก",
+    "effectiveAllowlistLabel": "รายการอนุญาตที่ใช้งานอยู่",
+    "lastReloadLabel": "โหลดล่าสุด",
+    "recentBlockedLabel": "ต้นทางที่ถูกบล็อกล่าสุด"
+  },
+  "updates": {
+    "autoUpdateTitle": "อัปเดตแผงควบคุมอัตโนมัติ",
+    "autoUpdateDesc": "ตรวจหาเวอร์ชันใหม่ ดาวน์โหลด แล้วติดตั้งเมื่อเริ่มใหม่",
+    "statusChecking": "กำลังตรวจสอบ...",
+    "statusDownloading": "กำลังดาวน์โหลด...",
+    "statusUpdateAvailable": "มีอัปเดต",
+    "statusCannotReach": "ติดต่อระบบอัปเดตไม่ได้",
+    "statusNotChecked": "ยังไม่ได้ตรวจสอบ",
+    "statusUpToDate": "เป็นเวอร์ชันล่าสุดแล้ว",
+    "updaterErrorTitle": "ระบบอัปเดตขัดข้อง",
+    "couldNotLoadUpdaterStatus": "โหลดสถานะระบบอัปเดตไม่ได้",
+    "retry": "ลองใหม่",
+    "installedLabel": "เวอร์ชันที่ติดตั้ง",
+    "latestLabel": "ล่าสุด",
+    "latestNotChecked": "ยังไม่ได้ตรวจสอบ",
+    "lastCheckLabel": "ตรวจสอบล่าสุด",
+    "releasePublishedLabel": "วันที่เผยแพร่",
+    "downloadingLabel": "กำลังดาวน์โหลดอัปเดต",
+    "lastUpdateErrorTitle": "ข้อผิดพลาดในการอัปเดตครั้งล่าสุด",
+    "updateAppliedTitle": "ติดตั้งอัปเดตแล้ว",
+    "updateAppliedDesc": "แผงควบคุมกำลังใช้ v{{version}}{{appliedAt}}",
+    "appliedAtSuffix": " (ติดตั้งเมื่อ {{time}})",
+    "dismiss": "ปิดข้อความ",
+    "updateFailedToApplyTitle": "ติดตั้งอัปเดตไม่สำเร็จ",
+    "stillRunningVersion": "แผงควบคุมยังใช้ v{{version}}",
+    "expectedVersion": " เวอร์ชันที่คาดไว้คือ v{{version}}",
+    "stagedStillPresent": " ไฟล์ที่ดาวน์โหลดยังคงอยู่บนดิสก์ คุณสามารถลองรีสตาร์ตอีกครั้ง",
+    "stagedGone": " ไบนารีที่จัดฉากหายไปแล้ว — ดาวน์โหลดการอัปเดตอีกครั้งก่อนที่จะลองอีกครั้ง",
+    "stagedGoneAfterHandshakeFailure": " การอัปเดตแบบจัดฉากถูกนำมาใช้ จากนั้นย้อนกลับโดยอัตโนมัติ — การดาวน์โหลดเวอร์ชันเดิมอีกครั้งมักจะล้มเหลวในลักษณะเดียวกัน",
+    "likelyCauseLabel": "สาเหตุที่เป็นไปได้:",
+    "startupHandshakeFailed": "การอัปเดตใช้สำเร็จ (เวอร์ชันใหม่เปิดตัว) แต่ออกก่อนเริ่มใช้งานเสร็จ ดังนั้นแผงจึงย้อนกลับโดยอัตโนมัติไปยังเวอร์ชันก่อนหน้า นี่ไม่ใช่การดาวน์โหลดที่ขาดหายไปหรือเสียหาย — ดูบันทึกด้านล่างสำหรับเหตุผลที่เวอร์ชันใหม่ออก",
+    "avQuarantine": "antivirus or Controlled Folder Access deleted the new binary after it was placed.",
+    "avExclusionHint": "เพิ่มโฟลเดอร์นี้ในการยกเว้น AV ของคุณและลองอีกครั้ง:",
+    "windowsDefenderLabel": "Windows Defender:",
+    "renameLocked": "กระบวนการอื่น (OneDrive, AV หรือ File Watcher) ล็อค EXE ไว้ หยุดใช้ OneDrive หรือปิด Windows Explorer โดยชี้ไปที่โฟลเดอร์ จากนั้นลองอีกครั้ง",
+    "permissionDenied": "การเข้าถึงถูกปฏิเสธไม่ให้เขียนไปยังโฟลเดอร์แผงควบคุม ตรวจสอบสิทธิ์สำหรับบัญชีที่เรียกใช้แผง",
+    "permissionDeniedWindows": "การเข้าถึงถูกปฏิเสธไม่ให้เขียนไปยังโฟลเดอร์แผงควบคุม เปิดแผงใหม่ในฐานะผู้ดูแลระบบหรือย้ายออกจากไฟล์โปรแกรม",
+    "permissionDeniedPosix": "การเข้าถึงถูกปฏิเสธไม่ให้เขียนไปยังโฟลเดอร์แผงควบคุม ตรวจสอบสิทธิ์การเป็นเจ้าของและการเขียนสำหรับผู้ใช้บริการแผง",
+    "powershellUnavailable": "PowerShell appears to be blocked on this machine (execution policy, AppLocker, or Group Policy). The update mechanism depends on it to verify and apply the staged files. Ask your administrator to allow powershell.exe to run for this application.",
+    "helperBlocked": "the update helper script was blocked from running (Windows Defender ASR, AppLocker, or Group Policy). The staged binary is still on disk.",
+    "helperBlockedRecoveryLabel": "การกู้คืน:",
+    "helperBlockedRecovery": "ปิดแผงนี้และดับเบิลคลิก <code>Start.bat</code>ใน:",
+    "helperBlockedRecoveryNote": "Start.batเลือกไบนารีใหม่ล่าสุดโดยอัตโนมัติดังนั้นการอัปเดตจะใช้ เพื่อป้องกันสิ่งนี้ในอนาคต ให้เพิ่มโฟลเดอร์แผงควบคุมในการยกเว้น AV",
+    "noHelperLogTitle": "ไม่มีการเขียนบันทึกผู้ช่วย",
+    "noHelperLogDesc": "สคริปต์ตัวช่วยอาจถูกบล็อกโดยนโยบายการดำเนินการหรือ AV ตรวจสอบ Windows ประวัติการป้องกัน",
+    "rollbackFailedRetryWarning": "การย้อนกลับอัตโนมัติไม่สมบูรณ์ แผงมีแนวโน้มที่จะลองอัปเดตที่แน่นอนนี้อีกครั้งในการรีสตาร์ตครั้งต่อไปและล้มเหลวในลักษณะเดียวกัน จนกว่าจะล้างด้วยมือ",
+    "rollbackFailedCosmetic": "การอัปเดตย้อนกลับได้สำเร็จ ไม่สามารถลบไฟล์ที่เหลือหนึ่งไฟล์ได้โดยอัตโนมัติและสามารถลบได้ด้วยมือ",
+    "rollbackFailedRecoveryLabel": "ไฟล์ที่จะลบ:",
+    "rollbackFailedRecoveryNote": "ปิดแผงนี้ก่อน จากนั้นลบไฟล์สามไฟล์นี้ออกจากโฟลเดอร์ติดตั้งด้านล่าง:",
+    "rollbackFailedRecoveryNoteCosmetic": "ลบไฟล์นี้ออกจากโฟลเดอร์ติดตั้งด้านล่าง:",
+    "unknownCauseTitle": "ไม่สามารถระบุสาเหตุได้โดยอัตโนมัติ",
+    "unknownCauseDesc": "บันทึกตัวช่วยไม่ตรงกับลายเซ็นความล้มเหลวที่ทราบ ดูบันทึกด้านล่างสำหรับรายละเอียด",
+    "showHelperLog": "แสดงบันทึกของตัวช่วยอัปเดต",
+    "refreshLog": "รีเฟรชบันทึก",
+    "couldNotReadLog": {
+      "title": "อ่านบันทึกไม่ได้",
+      "fallback": "อ่านบันทึกของตัวช่วยอัปเดตไม่สำเร็จ"
+    },
+    "updateBlockedTitle": "ระบบระงับการอัปเดต",
+    "beforeYouRestartTitle": "ก่อนเริ่มใหม่",
+    "preflight": {
+      "packagedBuildGit": "Self-Update มีให้ใช้งานเฉพาะในแพคเกจเท่านั้น ในโหมด dev ให้ดึงรหัสล่าสุดด้วย git",
+      "packagedBuildDocker": "Self-update is only available in packaged builds. Pull the newer image and recreate the container: docker compose pull && docker compose up -d.",
+      "dockerNotChecked": "Docker updates are applied by a separate update controller container. The panel does not run its own preflight checks (disk space, permissions, etc.) for this mode -- those are the controller's responsibility.",
+      "noReleaseInfo": "No release info cached yet -- click Check for Updates first.",
+      "databaseUnreadable": "Panel database cannot be read before update: {{error}}. Restart the panel first -- it automatically tries to recover db.json from its own backups in data/backups on startup.",
+      "databaseMissing": "No data/db.json was found beside the running panel. This looks like a fresh install; verify the data folder before applying the update.",
+      "binaryMissing": "No {{platform}} binary was found in the latest release.",
+      "folderNotWritableWindows": "Panel folder is not writable by this process: {{detail}}. Try running as Administrator, or move the panel out of a protected folder.",
+      "folderNotWritableLinux": "Panel folder is not writable by this process: {{detail}}. Check that the panel service user owns the installation directory and can write to it.",
+      "folderNotWritableOther": "Panel folder is not writable by this process: {{detail}}. Check the installation directory permissions for the account running the panel.",
+      "exeNotRenameable": "Windows will not let this process rename its own program file. Try running as Administrator, or move the panel out of a protected folder.",
+      "diskSpace": "Not enough free disk space. Need about {{neededMb}} MB, have {{freeMb}} MB.",
+      "diskSpaceUnknown": "Could not determine free disk space before update. Proceeding without this check -- verify you have enough free space manually if the apply fails partway through.",
+      "oneDrive": "Panel lives inside a OneDrive-synced folder. Sync can briefly lock the executable while it is being replaced. Pause OneDrive before clicking Restart and Apply, or move the panel to a non-synced location (for example, C:\\ZomboidPanel).",
+      "syncSuspect": "อยู่บนเดสก์ท็อปหรือในเอกสาร หากคุณใช้การสำรองข้อมูล OneDrive Backup หรือโฟลเดอร์ที่รู้จัก โฟลเดอร์นั้นจะได้รับการสนับสนุนการซิงค์และอาจล็อกไฟล์ปฏิบัติการระหว่างการใช้งาน พิจารณาย้ายแผงไปยังตำแหน่งที่ไม่ซิงค์",
+      "programFiles": "ติดตั้งภายใต้ไฟล์โปรแกรม Windowsต้องใช้สิทธิ์ของผู้ดูแลระบบเพื่อแทนที่ไฟล์ที่นั่น หากใช้ล้มเหลว ให้เปิดแผงใหม่ในฐานะผู้ดูแลระบบ",
+      "previousUpdateStaged": "A previous update (v{{version}}) is already staged and ready to apply on the next restart.",
+      "previousBackup": "ข้อมูลสำรองก่อนหน้า (.old) อยู่ถัดจากไฟล์ปฏิบัติการ จะทำความสะอาดเมื่อใช้สำเร็จครั้งต่อไป",
+      "downloadHostUnreachable": "Could not reach {{host}}, the host the update binary downloads from. A firewall or proxy that allows checking for updates but blocks this host will cause the download to fail even though this check passed."
+    },
+    "checkForUpdates": "ตรวจหาอัปเดต",
+    "applyingDockerUpdate": "กำลังติดตั้งอัปเดต Docker...",
+    "applyDockerUpdate": "ติดตั้งอัปเดต Docker",
+    "confirmDockerTitle": "ติดตั้งอัปเดต Docker หรือไม่",
+    "confirmDockerDesc": "แผงควบคุมจะบันทึกและหยุด Project Zomboid ผ่าน RCON แล้วบิลด์และสร้างคอนเทนเนอร์แบบรวมใหม่ ผู้เล่นจะหลุดการเชื่อมต่อระหว่างที่แผงควบคุมกำลังกลับมาออนไลน์",
+    "cancel": "ยกเลิก",
+    "stopServerAndUpdate": "หยุดเซิร์ฟเวอร์แล้วอัปเดต",
+    "downloadingButton": "กำลังดาวน์โหลด...",
+    "downloadUpdateButton": "ดาวน์โหลดอัปเดต",
+    "restartAndApplyButton": "เริ่มใหม่และติดตั้งอัปเดต",
+    "confirmApplyTitle": "ติดตั้งอัปเดตแผงควบคุมหรือไม่",
+    "confirmApplyIntro": "แผงควบคุมจะปิดทันที ตัวช่วยอัปเดตจะสลับไฟล์โปรแกรมและเปิดใหม่ในอีกไม่กี่วินาที",
+    "confirmApplyVersionSuffix": " กำลังจะติดตั้ง v{{version}}",
+    "confirmBeforeContinuing": "ยืนยันก่อนดำเนินการต่อ",
+    "helperLogHint": "หากเวอร์ชันใหม่ไม่กลับมาออนไลน์ภายในหนึ่งนาที ให้ตรวจสอบบันทึกการอัปเดตที่ <code>{{path}}</code>และเปิดแผงใหม่ด้วยตนเอง",
+    "helperLogHintWindows": "If the new version does not come back online within a minute, check <code>{{path}}</code>. Legacy helpers may also have logs below <code>%TEMP%</code>.",
+    "helperLogHintPosix": "If the new version does not come back online within a minute, check <code>{{path}}</code>. For systemd installs, also check <code>journalctl -u zomboid-panel</code>.",
+    "logPathUnavailable": "ไดเร็กทอรีบันทึกของแผง",
+    "gameServerPreserved": "ตัวเรียกโปรแกรมที่ตรวจพบจะเริ่มเฉพาะแผงควบคุมใหม่ เซิร์ฟเวอร์เกมที่กำลังทำงานจะยังออนไลน์",
+    "gameServerRisk": "คำเตือน บริการ Linux นี้ไม่ได้ใช้ตัวเรียกโปรแกรมที่ป้องกันไม่ให้เซิร์ฟเวอร์หยุดตามแผงควบคุม การติดตั้งอัปเดตอาจหยุดเซิร์ฟเวอร์เกมที่กำลังทำงาน",
+    "gameServerUnknown": "แผงควบคุมตรวจสอบไม่ได้ว่าเซิร์ฟเวอร์เกมที่กำลังทำงานจะออนไลน์ต่อหรือไม่ระหว่างเริ่มใหม่เพื่ออัปเดต",
+    "confirmGameServerRisk": "เข้าใจแล้วว่าเซิร์ฟเวอร์เกมที่กำลังทำงานอาจหยุด",
+    "restartAndApply": "เริ่มใหม่และอัปเดต",
+    "applyingDownloadedToast": "กำลังติดตั้งอัปเดตที่ดาวน์โหลดมาและเริ่มแผงควบคุมใหม่...",
+    "viewReleaseNotes": "ดูรายละเอียดเวอร์ชัน",
+    "opensInNewTab": "(เปิดในแท็บใหม่)",
+    "footerSaveFirst": "บันทึกการตั้งค่าก่อนติดตั้งอัปเดต",
+    "footerReady": "ไฟล์อัปเดตพร้อมแล้ว เริ่มใหม่เพื่อใช้เวอร์ชันล่าสุด",
+    "footerDocker": "การติดตั้งอัปเดตนี้จะบันทึกและหยุด Project Zomboid แล้วบิลด์และสร้างคอนเทนเนอร์แบบรวมใหม่",
+    "footerDownloadThenRestart": "ดาวน์โหลดอัปเดตแล้วเริ่มใหม่เพื่อติดตั้ง",
+    "footerNoUpdate": "ยังไม่มีอัปเดตพร้อมติดตั้ง",
+    "footerDockerHandled": "ตัวควบคุมที่กำหนดไว้บนโฮสต์จะจัดการอัปเดต Docker",
+    "footerAutoUpdateDevMode": "Auto-update only works in packaged builds. In a dev checkout, update with git. Running in Docker without the update controller configured? Update with docker compose pull && docker compose up -d."
+  },
+  "https": {
+    "cardTitle": "HTTPS",
+    "cardDesc": "เข้ารหัสการรับส่งข้อมูลของแผงควบคุมด้วยใบรับรอง TLS",
+    "recommendedTitle": "การตั้งค่าที่แนะนำสำหรับเซิร์ฟเวอร์ส่วนใหญ่",
+    "recommended1": "เปิด HTTPS เว้นพาธใบรับรองไว้ บันทึก แล้วเริ่มใหม่",
+    "recommended2": "แผงควบคุมจะสร้างใบรับรองแบบลงนามด้วยตนเองในเครื่อง",
+    "useRecommendedDefaults": "ใช้ค่าเริ่มต้นที่แนะนำ",
+    "enableLabel": "เปิดใช้ HTTPS",
+    "enableDesc": "ให้แผงควบคุมรับการเชื่อมต่อผ่าน HTTPS",
+    "httpUrlLabel": "URL ของ HTTP",
+    "httpsUrlLabel": "URL ของ HTTPS",
+    "portLabel": "พอร์ต HTTPS",
+    "portHelp": "พอร์ตที่ใช้รับการเชื่อมต่อ HTTPS (แนะนำ 3443)",
+    "certPathLabel": "พาธใบรับรองแบบกำหนดเอง",
+    "optional": "(ไม่บังคับ)",
+    "certPathHelp": "ระบุพาธของใบรับรองและคีย์ทั้งคู่ หรือเว้นว่างทั้งคู่",
+    "keyPathLabel": "พาธคีย์แบบกำหนดเอง",
+    "keyPathHelp": "รองรับไฟล์คีย์ PEM ที่ Node.js อ่านได้",
+    "certPathPlaceholder": "พาธไปยังไฟล์ใบรับรอง PEM",
+    "certPathPlaceholderWindows": "ตัวอย่าง: C:\\certs\\panel.fullchain.pem",
+    "certPathPlaceholderPosix": "ตัวอย่าง: /etc/zomboid-panel/panel.fullchain.pem",
+    "keyPathPlaceholder": "พาธไปยังไฟล์คีย์ PEM",
+    "keyPathPlaceholderWindows": "ตัวอย่าง: C:\\certs\\panel.privkey.pem",
+    "keyPathPlaceholderPosix": "ตัวอย่าง: /etc/zomboid-panel/panel.privkey.pem",
+    "provideBothTitle": "ให้ทั้งไฟล์ใบรับรอง",
+    "provideBothDesc": "ตั้งค่าทั้งใบรับรองและเส้นทางคีย์ หรือล้างทั้งสองเพื่อใช้ใบรับรองที่สร้างขึ้นโดยอัตโนมัติ",
+    "autoGeneratedTitle": "โหมดใบรับรองที่สร้างขึ้นโดยอัตโนมัติ",
+    "autoGeneratedDesc": "แผงจะสร้างและใช้ใบรับรองที่ลงนามด้วยตนเองในเครื่องซ้ำ",
+    "reverseProxyTitle": "บันทึกพร็อกซีย้อนกลับ",
+    "reverseProxyDesc": "If TLS is terminated by Nginx, Caddy, or Cloudflare Tunnel, keep panel HTTPS off and proxy local HTTP.",
+    "restartRequiredTitle": "ต้องเริ่มใหม่",
+    "restartRequiredDesc": "บันทึกแล้วเริ่มแผงควบคุมใหม่เพื่อใช้การตั้งค่า HTTPS"
+  },
+  "connection": {
+    "cardTitle": "การเชื่อมต่อ RCON",
+    "cardDesc": "ทดสอบการเชื่อมต่อและตั้งค่าการเชื่อมต่อใหม่ กำหนดโฮสต์ พอร์ต และรหัสผ่านของแต่ละเครื่องในหน้าเซิร์ฟเวอร์",
+    "testButton": "ทดสอบการเชื่อมต่อ",
+    "testResultOk": "เชื่อมต่อแล้ว",
+    "testResultFailed": "ล้มเหลว",
+    "autoReconnectLabel": "เชื่อมต่อใหม่อัตโนมัติเมื่อการเชื่อมต่อขาด",
+    "reconnectIntervalLabel": "ช่วงเวลาระหว่างการเชื่อมต่อใหม่ (วินาที)",
+    "perServerNote": "RCON ได้รับการกำหนดค่าต่อเซิร์ฟเวอร์:",
+    "step1": "ไปที่ <b>Servers</b>หน้า",
+    "step2": "คลิก <b>Edit</b>บนของคุณ พนักงานบริการ",
+    "step3": "กำหนดค่า RCON โฮสต์ พอร์ต และรหัสผ่านที่นั่น",
+    "startupCardTitle": "การเริ่มเซิร์ฟเวอร์",
+    "startupCardDesc": "เลือกเซิร์ฟเวอร์เกมที่ให้แผงควบคุมเปิดให้",
+    "autoStartLabel": "เริ่มเซิร์ฟเวอร์เกมพร้อมแผงควบคุม",
+    "autoStartDesc": "ระบบจะข้ามเซิร์ฟเวอร์ที่ใช้พอร์ต RCON อยู่เพื่อป้องกันการเริ่มซ้ำ ต้องระบุพาธติดตั้งในเครื่อง ส่วนเซิร์ฟเวอร์ที่เช่าจะเริ่มโดยผู้ให้บริการ",
+    "autoStartServersLabel": "เซิร์ฟเวอร์ที่จะเริ่ม",
+    "autoStartServersDesc": "แผงควบคุมจะทยอยเปิดเซิร์ฟเวอร์ที่เลือกเมื่อเริ่มทำงาน และข้ามเครื่องที่เปิดอยู่แล้ว",
+    "autoStartActiveBadge": "คล่องแคล่ว",
+    "autoStartNoServers": "ยังไม่มีเซิร์ฟเวอร์บนคอมพิวเตอร์เครื่องนี้ เพิ่มหนึ่งในเซิร์ฟเวอร์ของฉัน",
+    "autoStartNoneChosen": "ไม่มีการตรวจสอบเซิร์ฟเวอร์ ดังนั้นจึงไม่มีใครเริ่ม",
+    "autoStartHeap": "Together, the chosen servers can use up to {{heap}} GB of heap; this machine has {{host}} GB.",
+    "autoStartHeapOver": "Together, the chosen servers can use up to {{heap}} GB of heap, more than the {{host}} GB this machine has: lower their maximum memory, or choose fewer.",
+    "autoStartGamePortConflict": "{{first}} (พอร์ต {{firstPort}}) และ {{second}} (พอร์ต {{secondPort}}) ใช้พอร์ตเกมเดียวกัน: มีเพียงตัวเดียวเท่านั้นที่สามารถ วิ่ง",
+    "autoStartRconPortConflict": "{{first}} และ {{second}} ใช้พอร์ตเดียวกัน RCON {{port}}: มีเพียงคนเดียวเท่านั้นที่สามารถวิ่งได้",
+    "autoStartDelayLabel": "ระยะรอก่อนเริ่มเครื่องถัดไป",
+    "autoStartDelayUnit": "วินาที",
+    "autoStartDelayDesc": "กำหนดระยะห่างระหว่างการเริ่มแต่ละเซิร์ฟเวอร์เพื่อเลี่ยงการโหลดโลกพร้อมกัน ตั้ง 0 เพื่อเริ่มต่อกันทันที"
+  },
+  "bridge": {
+    "checksLabels": {
+      "bridgePathConfigured": "กำหนดค่าเส้นทางบริดจ์แล้ว",
+      "bridgePathExists": "ไดเรกทอรีสะพานมีอยู่",
+      "bridgePathReadable": "ไดเรกทอรีสะพานอ่านได้",
+      "bridgePathWritable": "บริดจ์ไดเรกทอรีเขียนได้",
+      "inboxDirPresent": "โฟลเดอร์กล่องจดหมายปัจจุบัน",
+      "outboxDirPresent": "โฟลเดอร์กล่องขาออก",
+      "commandsFilePresent": "ไฟล์คำสั่งปัจจุบัน",
+      "commandsFileReadable": "ไฟล์คำสั่งอ่านได้",
+      "resultsFilePresent": "ไฟล์ผลลัพธ์",
+      "resultsFileReadable": "ไฟล์ผลลัพธ์ที่อ่านได้",
+      "statusFilePresent": "ไฟล์สถานะปัจจุบัน",
+      "statusFileReadable": "สถานะไฟล์สถานะอ่านได้",
+      "statusFresh": "สถานะสด"
+    },
+    "cardTitle": "PanelBridge",
+    "cardDesc": "เชื่อมแผงควบคุมกับเกมเพื่อควบคุมสภาพอากาศ สาธารณูปโภค แชต และการดำเนินการอื่นในโลกเกม",
+    "sectionStatusSetup": "สถานะและการตั้งค่า",
+    "sectionRemoteConfigLogs": "การตั้งค่าและบันทึกระยะไกล",
+    "sectionInstallUpdates": "การติดตั้งและอัปเดต",
+    "howItWorksButton": "วิธีทำงาน",
+    "openInDiagnostics": "เปิดหน้าวินิจฉัย",
+    "dialogTitle": "PanelBridge",
+    "dialogDesc": "ม็อด Lua ที่ทำงานใน Project Zomboid เพื่อให้แผงควบคุมเข้าถึงโลกเกมที่กำลังเปิดอยู่",
+    "unlocksTitle": "สิ่งที่ควบคุมได้",
+    "unlockWeatherTitle": "สภาพอากาศและภูมิอากาศ",
+    "unlockWeatherDesc": "พายุ ฝน อุณหภูมิ หมอก และลม",
+    "unlockPlayerTitle": "คำสั่งสำหรับผู้เล่น",
+    "unlockPlayerDesc": "เทเลพอร์ต รักษา โหมดอมตะ และช่องเก็บของ",
+    "unlockWorldTitle": "การควบคุมโลก",
+    "unlockWorldDesc": "สาธารณูปโภค ซอมบี้ เวลา และแซนด์บ็อกซ์",
+    "unlockChatTitle": "แชตและเสียง",
+    "unlockChatDesc": "แชตเซิร์ฟเวอร์ แชตผู้ดูแล และเสียงในโลกเกม",
+    "howItWorksTitle": "วิธีทำงาน",
+    "howItWorksDesc": "แผงควบคุมเฝ้าดูไฟล์ ส่วน <b>PanelBridge.lua</b> ทำงานในเกม ทั้งสองฝั่งรับส่งคำสั่งผ่านไฟล์ JSON",
+    "setupTitle": "การตั้งค่า",
+    "setupStep1Title": "ติดตั้งไฟล์ Lua",
+    "setupStep1Desc": "ใช้ส่วนติดตั้งในแท็บนี้เพื่อคัดลอก PanelBridge.lua ไปยังเซิร์ฟเวอร์",
+    "setupStep2Title": "ตั้งค่าอัตโนมัติ",
+    "setupStep2Desc": "ให้แผงควบคุมค้นหาโฟลเดอร์ข้อมูลของเซิร์ฟเวอร์และเริ่มเฝ้าดูไฟล์",
+    "setupStep3Title": "เปิดเซิร์ฟเวอร์ Project Zomboid",
+    "setupStep3Desc": "เมื่อเกมโหลดม็อดแล้ว สถานะจะเปลี่ยนจาก <b1>กำลังรอ</b1> เป็น <b>เชื่อมต่อแล้ว</b>",
+    "requiresLuaChecksum": "<b>The panel-installed PanelBridge requires DoLuaChecksum=false.</b> Steam Workshop delivery works with it on.",
+    "connectedTo": "เชื่อมต่อกับเซิร์ฟเวอร์{{server}}",
+    "connectedFallback": "เซิร์ฟเวอร์",
+    "modVersionLabel": "เวอร์ชันม็อด",
+    "playersOnlineLabel": "ผู้เล่นออนไลน์",
+    "offline": "ออฟไลน์",
+    "advancedFeaturesNote": "ฟีเจอร์ขั้นสูงในกิจกรรม ผู้เล่น และแชทพร้อมใช้งานแล้ว",
+    "remoteSetupTitle": "การตั้งค่าเซิร์ฟเวอร์ระยะไกล",
+    "remoteSetupDesc": "แผงควบคุมนี้ทำงานคนละเครื่องกับเซิร์ฟเวอร์ Project Zomboid ให้ข้ามการตั้งค่าอัตโนมัติและพาธของ PanelBridge ในเครื่องที่แสดงด้านบน",
+    "remoteStep1": "Copy <b>PanelBridge.lua</b> into the remote server's Lua folder.",
+    "remoteStep2": "Set <b>DoLuaChecksum=false</b> in the remote server INI.",
+    "remoteStep3": "Enter the VPS path in <b>SFTP PanelBridge files</b> below.",
+    "remoteStep4": "Click <b>Verify and prepare SFTP</b>, then <b>Start SFTP bridge</b>.",
+    "remoteStep5": "เริ่มหรือรีสตาร์ตเซิร์ฟเวอร์ PZ",
+    "remoteSetupNote": "The SFTP bridge creates the remote bridge, inbox, and outbox folders automatically. The path must be on the VPS, not on this computer.",
+    "getStartedTitle": "เริ่มต้นใช้งาน",
+    "localStep1": "ติดตั้ง<b>PanelBridge.lua</b> โดยใช้ส่วนด้านล่าง",
+    "localStep2": "Set <b>DoLuaChecksum=false</b> in your server INI",
+    "localStep3": "คลิก<b>Auto SETUP</b> เพื่อเริ่มดูสะพาน",
+    "localStep4": "เริ่มหรือรีสตาร์ตเซิร์ฟเวอร์ PZ",
+    "autoSetupButton": "ตั้งค่าอัตโนมัติ",
+    "manualPathHint": "หรือตั้งค่าเส้นทางบริดจ์ด้วยตนเอง (Linux / VPS / การติดตั้งแบบกำหนดเอง):",
+    "connectButton": "เชื่อมต่อ",
+    "waitingForModTitle": "กำลังรอม็อด Project Zomboid",
+    "waitingSftp": "SFTPพร้อมแล้ว แต่แผงยังไม่ได้รับไฟล์สถานะจากเซิร์ฟเวอร์ PZ ระยะไกล",
+    "waitingLocal": "The panel is ready. Start the PZ server with PanelBridge.lua installed and DoLuaChecksum=false set.",
+    "remoteFolderLabel": "โฟลเดอร์ระยะไกล",
+    "localSftpCacheLabel": "แคช SFTP ในเครื่อง",
+    "watchingLabel": "กำลังเฝ้าดู",
+    "diagnosticsTitle": "การวินิจฉัยการเชื่อมต่อ",
+    "consecutiveFailures": "{{count}}ความล้มเหลวต่อเนื่อง",
+    "statusFileLabel": "ไฟล์สถานะ",
+    "statusFilePresent": "ปัจจุบัน",
+    "statusFileNotFound": "ไม่พบ",
+    "agoSuffix": "({{age}} ago)",
+    "fileWatcherLabel": "ระบบเฝ้าดูไฟล์",
+    "fileWatcherActive": "คล่องแคล่ว",
+    "fileWatcherPollingOnly": "โพลเท่านั้น",
+    "pendingLabel": "รอดำเนินการ",
+    "diagnostics": {
+      "notConfigured": "เส้นทางบริดจ์ไม่ได้กำหนดค่า",
+      "directoryMissing": "ไดเรกทอรีบริดจ์ยังไม่มี",
+      "directoryCheckFailed": "การตรวจสอบไดเรกทอรีบริดจ์ล้มเหลว: {{error}}",
+      "directoryNotReadable": "ไดเรกทอรีบริดจ์ไม่สามารถอ่านได้: {{error}}",
+      "directoryNotWritable": "Bridge directory is not writable: {{error}}",
+      "fileNotReadable": "{{filename}} is not readable: {{error}}",
+      "statusFileMissing": "Status file is missing. PanelBridge writes it once the game server's world has loaded; if it stays missing while the server runs, see “How PanelBridge is installed” in Settings › PanelBridge.",
+      "statusFileStale": "Status file is stale ({{age}} old) — is the PZ server running?",
+      "serverExited": "The game server has stopped. PanelBridge reconnects when the server starts again.",
+      "bridgeSilentSinceStart": "The game server started {{age}} ago, but PanelBridge has not reported yet. It reports once the world has loaded; if it stays silent, see “How PanelBridge is installed” in Settings › PanelBridge.",
+      "statusFileMetadataFailed": "Could not read status file metadata: {{error}}",
+      "healthy": "Bridge file connection looks healthy."
+    },
+    "errorTitle": "PanelBridge ขัดข้อง",
+    "statusFetchFailedFallback": "Couldn't reach the bridge status endpoint.",
+    "stopBridge": "หยุด PanelBridge",
+    "pinging": "กำลังทดสอบ...",
+    "pingMod": "ทดสอบการตอบสนองของม็อด",
+    "refreshStatus": "รีเฟรชสถานะ",
+    "remoteConnectionTitle": "การเชื่อมต่อระยะไกล",
+    "remoteConnectionDesc": "PanelBridge และ RCON ใช้คนละช่องทาง ตั้งค่าทั้งสองอย่างสำหรับเซิร์ฟเวอร์ระยะไกล เพื่อให้คำสั่งกิจกรรม ผู้เล่น และ PanelBridge ทำงานได้ครบ",
+    "rconCommandTitle": "การเชื่อมต่อคำสั่ง RCON",
+    "rconCommandDesc": "ใช้ส่งคำสั่งคอนโซลและดำเนินการกิจกรรมที่ใช้ RCON การตั้งค่านี้อยู่ในโปรไฟล์เซิร์ฟเวอร์ที่ใช้งาน",
+    "hostNotConfigured": "Host not configured",
+    "portNotConfigured": "port not configured",
+    "noActiveServerProfile": "No active server profile is available.",
+    "editRconLink": "แก้ไข RCON",
+    "sftpFilesTitle": "ไฟล์ PanelBridge ผ่าน SFTP",
+    "sftpFilesDescRemote": "For this remote server, enter the VPS folder here. The panel syncs bridge status, commands and results, and the Server Files page can browse this server's folders over the same login.",
+    "sftpFilesDescLocal": "ซิงค์สถานะบริดจ์ คิวคำสั่ง และโฟลเดอร์ผลลัพธ์ หน้าไฟล์เซิร์ฟเวอร์ยังสามารถเรียกดูโฟลเดอร์ของเซิร์ฟเวอร์นี้ได้ผ่านการเข้าสู่ระบบนี้",
+    "setupOrderLabel": "ลำดับการตั้งค่า",
+    "setupOrderText": "เข้าสู่โฟลเดอร์ VPS คลิก <b>Verify และเตรียม SFTP</b> เพื่อยืนยันการเข้าถึงและสร้างโฟลเดอร์คิวบริดจ์ จากนั้น คลิก <b>Start SFTPสะพาน</b>. ไฟล์สถานะที่ขาดหายไปหมายความว่าเซิร์ฟเวอร์ PZ ยังไม่ได้เขียน",
+    "sftpHostLabel": "โฮสต์ SFTP",
+    "sftpBridgeTip": "Only needed when the dedicated server runs on a different machine than this panel. The panel connects here over SFTP to read and write that machine's config files. Get these details from whoever manages that machine — if your server runs on this same computer, leave this whole section blank.",
+    "sftpPortLabel": "พอร์ต",
+    "sftpUsernameLabel": "ชื่อผู้ใช้",
+    "sftpPasswordLabel": "รหัสผ่าน",
+    "sftpPasswordPlaceholder": "จัดเก็บไว้อย่างปลอดภัย",
+    "sftpPasswordAria": "SFTP",
+    "remoteBridgeFolderLabel": "โฟลเดอร์ PanelBridge บน VPS",
+    "remoteBridgeFolderHelp": "Use the path as seen by this SFTP account. Do not enter a Windows path or a path from your local computer.",
+    "syncIntervalLabel": "ช่วงเวลาซิงก์ (วินาที)",
+    "trustNewHostKey": "เชื่อถือคีย์โฮสต์ใหม่",
+    "hostKeyMismatchWarning": "The SFTP server presented a different host key than the one the panel saved on its first connection. Only trust the new key if you rebuilt or reinstalled the server and confirmed the change with your host — otherwise someone may be intercepting the connection.",
+    "hostKeySaved": "คีย์ที่บันทึกไว้",
+    "hostKeyPresented": "คีย์ที่เซิร์ฟเวอร์นำเสนอตอนนี้",
+    "hostKeyCheckHint": "Before you trust it, compare the key the server presents now with the SHA256 fingerprint your host gives you, or with what <code>ssh-keygen -lf</code> prints for the server's <code>/etc/ssh/ssh_host_*_key.pub</code> files.",
+    "verifyAndPrepare": "ตรวจสอบและเตรียม SFTP",
+    "startSftpBridge": "เริ่มSFTP",
+    "sftpRunning": "วิ่ง",
+    "sftpStopped": "หยุด",
+    "lastSyncSuffix": ", ซิงค์ล่าสุด {{ms}} MS",
+    "serverLogsNote": "<b>Server logs:</b> read-only. The panel lists the remote log folder and fetches the tail of a file on demand. Nothing is written to the remote host and whole files are never mirrored to disk.",
+    "remoteConfigTitle": "การตั้งค่าเซิร์ฟเวอร์ระยะไกล",
+    "remoteConfigDesc": "ระบุพาธสัมบูรณ์ของโฟลเดอร์ <code>Server</code> บนโฮสต์ระยะไกลเพื่อเปิดใช้หน้าตั้งค่าเซิร์ฟเวอร์ แผงควบคุมจะคัดลอกไฟล์ <code>.ini</code> และ <code>SandboxVars.lua</code> ผ่าน SFTP แก้ไขสำเนา แล้วเขียนกลับไปยังเซิร์ฟเวอร์",
+    "remoteServerFolderLabel": "โฟลเดอร์ Server ระยะไกล",
+    "checkFolder": "ตรวจสอบโฟลเดอร์",
+    "remoteLogsTitle": "บันทึกเซิร์ฟเวอร์ระยะไกล",
+    "remoteLogsDesc": "พาธสัมบูรณ์ของโฟลเดอร์ <code>Logs</code> ของ Zomboid บนโฮสต์ระยะไกล แสดงเฉพาะไฟล์ <code>.txt</code> และ <code>.log</code>",
+    "remoteLogFolderLabel": "โฟลเดอร์บันทึกระยะไกล",
+    "listLogs": "แสดงรายการบันทึก",
+    "selectFileHint": "เลือกไฟล์เพื่อโหลด 256 KB ล่าสุด",
+    "tailOfPrefix": "หางของ ",
+    "autoUpdateLabel": "อัปเดต PanelBridge ที่ติดตั้งผ่านแผงควบคุม",
+    "autoUpdateDesc": "ก่อนเปิดเซิร์ฟเวอร์แต่ละครั้งและเมื่อแผงควบคุมเริ่มทำงาน ระบบจะคัดลอก PanelBridge.lua ที่มาพร้อมแผงควบคุมไปยังโฟลเดอร์เกมหากไฟล์เปลี่ยน ฟังก์ชันนี้ใช้กับการติดตั้งนอก Steam Workshop",
+    "installTitle": "ติดตั้ง PanelBridge.lua",
+    "selectServerPlaceholder": "เลือกเซิร์ฟเวอร์",
+    "noServersConfigured": "ยังไม่ได้ตั้งค่าเซิร์ฟเวอร์",
+    "serversLoadFailed": "โหลดรายการเซิร์ฟเวอร์ไม่สำเร็จ",
+    "activeSuffix": "(ใช้งานอยู่)",
+    "installButton": "ติดตั้งม็อด",
+    "remoteInstallWarning": "Remote server: copy PanelBridge.lua to the remote Lua folder with SFTP or the provider file manager. Automatic local installation is unavailable.",
+    "destinationLabel": "ปลายทาง",
+    "staleness": {
+      "protocolMismatchTitle": "แผงและบริดจ์ mod ไม่ตรงกัน",
+      "updateAvailableTitle": "อัพเดตบริดจ์ม็อด",
+      "updateNowButton": "อัพเดทตอนนี้",
+      "protocolMismatchBody": "This panel expects bridge protocol '{{expected}}', but the mod on your server reports '{{actual}}'. They ship as a matched pair, so some features may not work correctly until they're back in sync.",
+      "protocolMismatchWorkshopBody": "The PanelBridge on this server (from the Steam Workshop) reports protocol '{{actual}}', but this panel expects '{{expected}}'. Restart the server to get the latest Workshop version, or update the panel.",
+      "remoteUpdateBody": "Your server is running bridge mod v{{liveVersion}}, older than the v{{bundledVersion}} this panel bundles. This panel can't update a remote/SFTP-managed server's files for you -- re-upload the updated PanelBridge.lua the same way you installed it.",
+      "localUpdateBody": "The installed bridge mod (v{{liveVersion}}) is older than what this panel bundles."
+    }
+  },
+  "mods": {
+    "cardTitle": "การตั้งค่าอัปเดตม็อด",
+    "cardDesc": "กำหนดความถี่ในการตรวจหาอัปเดต Workshop และการเริ่มเซิร์ฟเวอร์ใหม่เมื่อพบอัปเดต",
+    "checkIntervalLabel": "ช่วงเวลาตรวจสอบ (นาที)",
+    "checkIntervalHelp": "ตรวจสอบทุก 1-120 นาที การเปลี่ยนแปลงมีผลทันทีเมื่อบันทึก",
+    "autoRestartLabel": "เริ่มเซิร์ฟเวอร์ใหม่อัตโนมัติเมื่อม็อดอัปเดต",
+    "autoRestartDesc": "เริ่มเซิร์ฟเวอร์ใหม่โดยอัตโนมัติเมื่อพบอัปเดตม็อด",
+    "restartDelayLabel": "เวลารอก่อนเริ่มใหม่ (นาที)",
+    "restartDelayHelp": "ผู้เล่นจะได้รับแจ้งเตือนก่อนเริ่มเซิร์ฟเวอร์ใหม่",
+    "serverAutoUpdateLabel": "อัปเดตเซิร์ฟเวอร์เกมอัตโนมัติ",
+    "serverAutoUpdateDesc": "เมื่อพบบิลด์ใหม่ ระบบจะบันทึก หยุดเซิร์ฟเวอร์ อัปเดตผ่าน SteamCMD แล้วเปิดใหม่",
+    "steamAccountLabel": "บัญชีที่ใช้ให้ SteamCMD อัปเดต",
+    "steamAccountPlaceholder": "เว้นว่างเพื่อเข้าสู่ระบบแบบไม่ระบุตัวตน",
+    "steamAccountHelp": "ใช้บัญชี Steam ที่เป็นเจ้าของ Project Zomboid หากเข้าสู่ระบบแบบไม่ระบุตัวตนแล้วเข้า depot ไม่ได้ ระบบบันทึกเฉพาะชื่อบัญชี SteamCMD จะเก็บเซสชันเข้าสู่ระบบแบบเข้ารหัสและอาจขอ Steam Guard อีกครั้ง",
+    "warningMinutesLabel": "แจ้งผู้เล่นล่วงหน้า (นาที)",
+    "warningMinutesHelp": "ค่าเริ่มต้นคือ 15 นาที ตั้ง 0 เพื่ออัปเดตทันทีเมื่อไม่มีผู้เล่นออนไลน์",
+    "apiKeysCardTitle": "คีย์ API",
+    "apiKeysCardDesc": "คีย์ที่ใช้ค้นข้อมูลบน Steam Workshop และค้นหาเซิร์ฟเวอร์",
+    "steamApiKeyLabel": "Steam Web API Key",
+    "configured": "ตั้งค่าแล้ว",
+    "pendingSave": "รอบันทึก",
+    "notConfigured": "ยังไม่ได้ตั้งค่า",
+    "showApiKey": "แสดงคีย์ API",
+    "hideApiKey": "ซ่อนคีย์ API",
+    "steamApiKeyPlaceholder": "คีย์ Steam API ของคุณ",
+    "steamApiKeyHelp": "ใช้ค้นข้อมูลม็อดบน Steam Workshop และค้นหาเซิร์ฟเวอร์",
+    "howToGetKeyTitle": "วิธีขอ Steam API Key",
+    "howToGetKeyStep1": "ไปที่",
+    "steamApiRegistration": "หน้าลงทะเบียน Steam API Key",
+    "opensInNewTab": "(เปิดในแท็บใหม่)",
+    "howToGetKeyStep2": "เข้าสู่ระบบด้วยบัญชี Steam",
+    "howToGetKeyStep3": "ระบุชื่อโดเมน (ใช้ “localhost” ได้สำหรับการใช้งานส่วนตัว)",
+    "howToGetKeyStep4": "คัดลอกคีย์มาวางที่นี่"
+  },
+  "backups": {
+    "cardTitle": "สำรองข้อมูลโลก",
+    "cardDesc": "สำรองและกู้คืนข้อมูลโลก แผนที่ และผู้เล่นของเซิร์ฟเวอร์",
+    "backupNowButton": "สำรองตอนนี้",
+    "creatingButton": "กำลังสำรอง...",
+    "savesFolderFound": "บันทึกโฟลเดอร์ที่พบ",
+    "savesFolderNotFound": "ไม่พบโฟลเดอร์บันทึก",
+    "backupsStored_one": "{{count}}เก็บสำรอง",
+    "backupsStored_other": "{{count}} สำรองข้อมูล",
+    "lastBackup": "ล่าสุด: {{date}}",
+    "noBackupsYet": "ยังไม่มีการสำรองข้อมูล",
+    "scheduledLabel": "สำรองข้อมูลตามกำหนดเวลา",
+    "scheduledDesc": "สำรองข้อมูลโลกโดยอัตโนมัติตามตาราง",
+    "scheduleLabel": "กำหนดเวลา",
+    "schedulePlaceholder": "0 */6 * * *",
+    "scheduleHelp": "ค่าเริ่มต้น: ทุก ๆ 6 ชั่วโมง ใช้รูปแบบ cron: นาทีชั่วโมงวันวันธรรมดา",
+    "scheduleTip": "แต่ละ * หมายถึง \"ค่าใด ๆ\" ตัวอย่างสองสามตัวอย่าง: \"0 3 * * *\" ทำงานวันละครั้งเวลา 3:00 น. \"0 */6 * * *\" ทำงานทุก 6 ชั่วโมง; \"0 0 * * 0\" ทำงานสัปดาห์ละครั้ง เวลาเที่ยงคืนของวันอาทิตย์",
+    "maxBackupsLabel": "จำนวนสำเนาสูงสุดที่เก็บไว้",
+    "maxBackupsHelp": "แผงควบคุมจะลบข้อมูลสำรองที่เก่าที่สุดเมื่อถึงขีดจำกัดนี้",
+    "saveScheduleButton": "บันทึกกำหนดเวลา",
+    "existingBackupsTitle": "รายการสำรองข้อมูล",
+    "emptyTitle": "ยังไม่มีข้อมูลสำรอง",
+    "emptyDescription": "คลิก \"สำรองข้อมูลทันที\" เพื่อสร้าง",
+    "emptyDescriptionSavesNotFound": "สำรองข้อมูลถูกปิดใช้งานเนื่องจากไม่พบโฟลเดอร์บันทึก ตรวจสอบเส้นทางข้อมูลซอมบอยด์ของเซิร์ฟเวอร์ที่ใช้งานอยู่บนหน้าเซิร์ฟเวอร์ จากนั้นเปิดแท็บนี้อีกครั้ง",
+    "loadFailedTitle": "โหลดรายการสำรองข้อมูลไม่ได้",
+    "loadFailedDescription": "นี่ไม่จำเป็นต้องเป็นรายการที่ว่างเปล่า — คำขอรายการสำรองล้มเหลว เปิดหน้านี้อีกครั้งเพื่อลองอีกครั้ง",
+    "statusLoadFailed": "ไม่สามารถตรวจสอบได้ว่ามีการสำรองข้อมูลตามกำหนดเวลาหรือไม่ — สวิตช์นี้ถูกปิดใช้งานจนกว่าจะโหลด เปิดหน้านี้อีกครั้งเพื่อลองอีกครั้ง",
+    "restoreTitle": "กู้คืนข้อมูลสำรองนี้ (ต้องหยุดเซิร์ฟเวอร์ก่อน)",
+    "downloadTitle": "ดาวน์โหลดข้อมูลสำรองนี้",
+    "deleteTitle": "ลบข้อมูลสำรองนี้",
+    "restoreDialogTitle": "กู้คืนข้อมูลสำรอง",
+    "restoreDialogIntro": "สิ่งนี้จะคืนค่า <b>{{name}}</b> และ <b>เขียนทับ</b>ปัจจุบัน ข้อมูลโลก",
+    "restoreMustBeStopped": "เซิร์ฟเวอร์ต้อง <b>stoped</b>",
+    "restorePreBackup": "จะสร้างการสำรองข้อมูลก่อนการกู้คืน",
+    "restoreCannotUndo": "ไม่สามารถยกเลิกได้",
+    "cancel": "ยกเลิก",
+    "restoreButton": "กู้คืนข้อมูลสำรอง",
+    "deleteDialogTitle": "ลบข้อมูลสำรอง",
+    "deleteDialogDesc": "ยืนยันการลบ “{{name}}” หรือไม่ เมื่อลบแล้วจะกู้คืนไม่ได้",
+    "deleteButton": "ลบ",
+    "savesPathLabel": "ไฟล์เซฟ",
+    "backupsPathLabel": "ข้อมูลสำรอง",
+    "characterExportsCardTitle": "การส่งออกตัวละคร",
+    "characterExportsCardDesc": "เก็บสำเนาตัวละครรายผู้เล่นแยกจากข้อมูลสำรองของโลก",
+    "worldBackupsLinkTitle": "สำรองข้อมูลโลก",
+    "worldBackupsLinkDesc": "เปิดหน้าสำรองข้อมูลโลกเพื่อตั้งเวลาสำรองอัตโนมัติ กำหนดจำนวนสำเนาที่เก็บ กู้คืน หรือดาวน์โหลด",
+    "openWorldBackups": "เปิดหน้าสำรองข้อมูลโลก",
+    "autoExportLabel": "ส่งออกตัวละครเมื่อผู้เล่นเข้าเกม",
+    "autoExportDesc": "ส่งออกประมาณ 10 วินาทีหลังโหลดตัวละคร เพื่อให้กู้คืนเฉพาะตัวละครได้โดยไม่ต้องย้อนโลก ต้องเชื่อมต่อ PanelBridge",
+    "copiesKeptLabel": "จำนวนสำเนาที่เก็บต่อผู้เล่น",
+    "copiesKeptHelp": "การส่งออกที่เก่าแก่ที่สุดจะถูกลบเมื่อผู้เล่นผ่านจำนวนนี้ กู้คืนจากหน้าผู้เล่น"
+  },
+  "security": {
+    "cardTitle": "ความปลอดภัยและการยืนยันตัวตน",
+    "cardDesc": "เปลี่ยนรหัสผ่านและตรวจสอบรายละเอียดการเข้าถึง",
+    "changePasswordTitle": "เปลี่ยนรหัสผ่าน",
+    "currentPasswordPlaceholder": "รหัสผ่านปัจจุบัน",
+    "newPasswordPlaceholder": "รหัสผ่านใหม่",
+    "confirmPasswordPlaceholder": "ยืนยันรหัสผ่านใหม่",
+    "showPassword": "แสดงรหัสผ่าน",
+    "hidePassword": "ซ่อนรหัสผ่าน",
+    "passwordsDontMatch": "รหัสผ่านไม่ตรงกัน",
+    "passwordTooShort": "รหัสผ่านต้องมีอย่างน้อย 10 ตัวอักษร",
+    "changingButton": "กำลังเปลี่ยน...",
+    "changeButton": "เปลี่ยนรหัสผ่าน",
+    "recoveryCodesTitle": "รหัสกู้คืน",
+    "recoveryCodesDesc": "เก็บรหัสเหล่านี้ไว้ขณะที่ยังเข้าสู่ระบบได้ หากลืมรหัสผ่าน ให้กรอกรหัสกู้คืนหนึ่งรหัสในหน้าเข้าสู่ระบบเพื่อตั้งรหัสผ่านใหม่โดยไม่ต้องเข้าเครื่องเซิร์ฟเวอร์หรือเปิดไฟล์",
+    "generateNewCodes": "สร้างรหัสชุดใหม่",
+    "generateCodes": "สร้างรหัสกู้คืน",
+    "codesUnusedStatus": "ยังไม่ได้ใช้ {{remaining}} จาก {{total}} รหัส",
+    "noCodesYet": "ยังไม่ได้สร้างรหัสกู้คืน",
+    "regenerateReplacesNote": "เมื่อสร้างรหัสชุดใหม่ รหัสเดิมทั้งหมดจะใช้ไม่ได้",
+    "copyCodesNowWarning": "คัดลอกรหัสไว้ตอนนี้ ระบบแสดงเพียงครั้งเดียวและเรียกดูภายหลังไม่ได้",
+    "downloadButton": "ดาวน์โหลด",
+    "doneButton": "เสร็จสิ้น",
+    "recoveryTitle": "กู้คืนบัญชีเมื่อลืมรหัสผ่าน",
+    "recoveryLocalIntro": "คุณเปิดแผงควบคุมจากเครื่องเซิร์ฟเวอร์ จึงตั้งรหัสผ่านใหม่ได้โดยไม่ต้องกรอกรหัสผ่านเดิม",
+    "refreshLocalRecovery": "รีเฟรชการกู้คืนในเครื่อง",
+    "resetPasswordOnServer": "ตั้งรหัสผ่านใหม่บนเซิร์ฟเวอร์นี้",
+    "hideButton": "ซ่อน",
+    "recoveryTokenLabel": "โทเค็นกู้คืน",
+    "recoveryTokenPlaceholder": "วางโทเค็นจาก data/reset-token.txt",
+    "newPasswordForResetLabel": "รหัสผ่านใหม่",
+    "confirmNewPasswordLabel": "ยืนยันรหัสผ่านใหม่",
+    "resettingButton": "กำลังตั้งรหัสผ่านใหม่...",
+    "resetAndSignOutButton": "ตั้งรหัสผ่านใหม่และออกจากระบบ",
+    "recoveryRemoteIntro1": "The panel cannot show existing passwords. If you still have filesystem access to the panel host, sign out and either create <code>data/reset-token.txt</code> or start the panel with <code>--reset-password</code>.",
+    "recoveryRemoteIntro2": "ใส่เลขฐานสิบหกแบบสุ่มอย่างน้อย 32 ตัวอักษรในไฟล์นั้น สร้างโดยเครื่องกำเนิดไฟฟ้า เช่น OpenSSL RAND -HEX 24 (คำ ประโยค และลำดับตัวเลขถูกปฏิเสธ) จากนั้นเปิดการกู้คืนบัญชีบนหน้าจอเข้าสู่ระบบและป้อน เป็นโทเค็นการกู้คืนเพื่อตั้งรหัสผ่านผู้ดูแลระบบใหม่โดยไม่ทราบรหัสเก่า",
+    "signOutEverywhere": {
+      "cardTitle": "ออกจากระบบทุกอุปกรณ์",
+      "cardDesc": "สิ้นสุดทุกเซสชันของบัญชีนี้ รวมถึงเบราว์เซอร์ที่ใช้อยู่ ใช้เมื่ออุปกรณ์สูญหายหรือสงสัยว่าบุคคลอื่นเข้าถึงบัญชี",
+      "button": "ออกจากระบบทุกอุปกรณ์",
+      "confirmTitle": "ออกจากระบบทุกเบราว์เซอร์หรือไม่",
+      "confirmDesc": "ระบบจะออกจากบัญชีนี้ในทุกเบราว์เซอร์และอุปกรณ์ รวมถึงที่กำลังใช้อยู่ คุณจะต้องเข้าสู่ระบบอีกครั้ง",
+      "cancel": "ยกเลิก",
+      "confirm": "ออกจากระบบทุกอุปกรณ์",
+      "resultTitle": "ออกจากระบบทุกอุปกรณ์แล้ว",
+      "resultDescription": "สิ้นสุดทุกเซสชันแล้ว กำลังไปยังหน้าเข้าสู่ระบบ…",
+      "failedTitle": "ออกจากระบบไม่สำเร็จ",
+      "failedFallback": "แผงควบคุมสิ้นสุดเซสชันไม่ได้"
+    },
+    "regenerateJwt": {
+      "cardTitle": "สร้างคีย์ลับ JWT ใหม่",
+      "cardDesc": "ผู้ใช้ทุกคนจะออกจากระบบทันทีบนทุกอุปกรณ์ รวมถึงคุณ โทเค็นเข้าถึงและโทเค็นรีเฟรชของทุกเซสชันจะใช้ไม่ได้ทันที ใช้เฉพาะเมื่อสงสัยว่าข้อมูลสำรองที่มีคีย์ลงนามเดิมรั่วไหล ระบบไม่มีการเปลี่ยนคีย์อัตโนมัติ",
+      "button": "สร้างคีย์ลับ JWT ใหม่",
+      "confirmTitle": "สร้างคีย์ลับ JWT ใหม่หรือไม่",
+      "confirmDesc": "ผู้ใช้ทุกคนจะออกจากระบบทันทีบนทุกอุปกรณ์ รวมถึงคุณ จากนั้นต้องเข้าสู่ระบบอีกครั้ง การดำเนินการนี้ย้อนกลับไม่ได้",
+      "cancel": "ยกเลิก",
+      "confirm": "ยืนยันและออกจากระบบทุกบัญชี",
+      "resultTitle": "สร้างคีย์ลับ JWT ใหม่แล้ว",
+      "resultDescription": "สิ้นสุดทุกเซสชันแล้ว รวมถึงเซสชันนี้ กำลังไปยังหน้าเข้าสู่ระบบ…",
+      "failedTitle": "สร้างคีย์ใหม่ไม่สำเร็จ",
+      "failedFallback": "แผงควบคุมสร้างคีย์ลับ JWT ใหม่ไม่ได้"
+    },
+    "tipsRconTitle": "ความปลอดภัยของ RCON",
+    "tipsRconDesc": "รหัสผ่าน RCON เก็บไว้ในเครื่องและส่งเฉพาะผ่านการเชื่อมต่อ RCON ไปยังเซิร์ฟเวอร์",
+    "tipsAdminTitle": "คำสั่งผู้ดูแลระบบ",
+    "tipsAdminDesc": "ใช้คำสั่งผู้ดูแลระบบอย่างระมัดระวัง การดำเนินการบางอย่าง เช่น การแบนหรือเตะผู้เล่น อาจย้อนกลับได้ยาก",
+    "tipsAuthTitle": "การยืนยันตัวตน",
+    "tipsAuthDesc": "ยังไม่ได้ตั้งค่าการยืนยันตัวตน สร้างบัญชีผ่านตัวช่วยตั้งค่าเมื่อเปิดโปรแกรมครั้งแรกเพื่อป้องกันการเข้าถึงแผงควบคุม"
+  },
+  "about": {
+    "elsewhereCardTitle": "การตั้งค่าในหน้าอื่น",
+    "elsewhereCardDesc": "เปิดหน้าของแต่ละฟังก์ชันเพื่อแก้ไขการตั้งค่า",
+    "elsewhereServers": {
+      "label": "โปรไฟล์เซิร์ฟเวอร์",
+      "detail": "พาธติดตั้ง โฮสต์และรหัสผ่าน RCON หน่วยความจำ และ SteamCMD"
+    },
+    "elsewhereDiscord": {
+      "label": "บอต Discord",
+      "detail": "โทเค็นบอต ช่อง การแจ้งเตือนกิจกรรม และการเชื่อมแชต"
+    },
+    "elsewhereScheduler": {
+      "label": "งานตามกำหนดเวลา",
+      "detail": "เริ่มใหม่ ประกาศ และเรียกใช้คำสั่งตามรอบ"
+    },
+    "elsewhereBackups": {
+      "label": "สำรองข้อมูลโลก",
+      "detail": "กำหนดเวลา จำนวนสำเนาที่เก็บ การกู้คืน และการดาวน์โหลด"
+    },
+    "elsewhereServerConfig": {
+      "label": "การตั้งค่าเซิร์ฟเวอร์เกม",
+      "detail": "ตัวเลือก Server INI และกฎแซนด์บ็อกซ์"
+    },
+    "elsewhereChat": {
+      "label": "ข้อความแชตด่วน",
+      "detail": "ข้อความที่เตรียมไว้เหนือช่องพิมพ์แชต"
+    },
+    "aboutCardTitle": "เวอร์ชันและลิงก์",
+    "aboutCardDesc": "เวอร์ชันแผงควบคุม ข้อมูลระบบขณะทำงาน และลิงก์",
+    "installedVersionLabel": "เวอร์ชันที่ติดตั้ง",
+    "latestAvailableLabel": "เวอร์ชันล่าสุด",
+    "updateAvailableBadge": "มีอัปเดต",
+    "upToDateBadge": "เป็นเวอร์ชันล่าสุดแล้ว",
+    "notCheckedYet": "ยังไม่ได้ตรวจสอบ",
+    "description": "แผงควบคุมบนเว็บสำหรับเซิร์ฟเวอร์เฉพาะของ Project Zomboid รองรับ RCON การจัดการผู้เล่น การตรวจหาอัปเดตม็อด การเริ่มใหม่ตามเวลา การสำรองข้อมูลโลก การเชื่อมต่อ Discord และม็อด Lua PanelBridge สำหรับควบคุมโลกเกม",
+    "supportTitle": "ชอบแผงควบคุมนี้ไหม",
+    "supportDesc": "สนับสนุนการพัฒนาเพื่อให้มีอัปเดตและฟีเจอร์ใหม่ต่อไป",
+    "buyMeCoffee": "เลี้ยงกาแฟผู้พัฒนา",
+    "joinDiscord": "เข้าร่วม Discord",
+    "githubRepo": "ที่เก็บโค้ด GitHub",
+    "releasesChangelog": "เวอร์ชันและบันทึกการเปลี่ยนแปลง",
+    "reportIssue": "แจ้งปัญหา",
+    "builtWith": "พัฒนาด้วย React, Node.js และ Socket.IO",
+    "mitLicensed": "สัญญาอนุญาต MIT"
+  },
+  "corsLockoutDialog": {
+    "title": "Lock yourself out of the panel?",
+    "description": "Disabling <b>Allow Private/LAN Origins</b> with no explicit origins listed and <b>Allow All Origins</b> off will block every browser connection — including the one you're using right now — after the next CORS reload.",
+    "recoveryHint": "To recover, you would need to restart the panel with the <code>CORS_ORIGINS</code> environment variable set to a valid origin (e.g. <code>CORS_ORIGINS=https://panel.example.com</code>).",
+    "addOriginFirst": "เพิ่มแหล่งกำเนิดอย่างน้อยหนึ่งรายการในช่องด้านบนก่อน จากนั้นปิดใช้งานการเข้าถึง LAN",
+    "keepLanOn": "ให้ LAN เข้าถึงได้",
+    "disableAnyway": "ปิดการใช้งานอยู่ดี"
+  },
+  "workshopSync": {
+    "cardTitle": "ซิงก์คอลเลกชัน Workshop",
+    "cardDesc": "ซิงก์รายการม็อดที่ติดตามกับคอลเลกชัน Steam Workshop เพื่อให้เพิ่มหรือลบได้จากที่เดียว",
+    "collectionIdLabel": "ID คอลเลกชัน",
+    "collectionIdPlaceholder": "e.g. 3123456789",
+    "collectionIdHelp": "เปิดคอลเล็กชันของคุณบน Steam และคัดลอก ID ตัวเลขจาก URL (ตัวเลขหลัง <code>?id=</code>). คุณต้องเป็นเจ้าของคอลเลกชัน",
+    "autoSyncLabel": "ซิงก์อัตโนมัติเมื่อเพิ่มหรือลบ",
+    "autoSyncDesc": "เมื่อเริ่มหรือเลิกติดตามม็อด แผงควบคุมจะอัปเดตคอลเลกชันเบื้องหลัง หากล้มเหลวระบบจะบันทึกข้อผิดพลาดและยังทำรายการต่อได้",
+    "autoSyncNeedsCookies": "การซิงค์อัตโนมัติต้องการคุกกี้เซสชัน Steam ด้านล่างเพื่อผลักดันการเปลี่ยนแปลงจริงๆ",
+    "autoSyncNeedsCollectionId": "ตั้งค่ารหัสคอลเลกชันก่อน — ยังไม่มีอะไรให้ซิงค์",
+    "cookiesLabel": "คุกกี้เซสชัน Steam",
+    "cookiesNeedCollectionId": "ป้อนรหัสคอลเลกชันด้านบนเพื่อตั้งค่าคุกกี้เซสชัน Steam",
+    "configured": "ตั้งค่าแล้ว",
+    "notConfigured": "ยังไม่ได้ตั้งค่า",
+    "show": "แสดง",
+    "hide": "ซ่อน",
+    "cookiesHelp": "Required to <b>write</b> to the collection. Reading is free without these.",
+    "sessionIdLabel": "sessionID",
+    "sessionIdPlaceholder": "24-char hex จากคุกกี้",
+    "loginSecureLabel": "steamLoginSecure",
+    "loginSecurePlaceholder": "โทเค็นยาวจากคุกกี้",
+    "autoDetectTitle": "ตรวจจับอัตโนมัติจากเบราว์เซอร์ของเครื่องนี้",
+    "autoDetectDesc": "Reads cookies directly from a browser installed on the panel host. Works for browsers logged into Steam on <b>this machine</b>. Close the browser first for best results.",
+    "chromeSealNote": "Chrome 127+ may seal <code>steamLoginSecure</code> away from this method (App-Bound Encryption). Paste a Steam request if extraction returns nothing.",
+    "quickSetupTitle": "การตั้งค่าด่วน: วางคำขอ Steam",
+    "quickSetupDesc": "Steam marks <code>steamLoginSecure</code> as HttpOnly, so the cookies tab works but a one-click button can't read it. Easiest path: copy any logged-in Steam request and let us extract the cookies.",
+    "cookieExporterPrefix": "ต้องการผู้ส่งออกคุกกี้หรือไม่?",
+    "cookieExporterLink": "รับ cookies.txtในพื้นที่",
+    "cookieExporterSuffix": "(Chrome/Firefox, open source) works well on Steam. Open <code>steamcommunity.com</code> while signed in, click its icon, copy, and paste the result below — both its <em>Netscape</em> and <em>Header String</em> formats are understood.",
+    "pasteFromClipboard": "แปะจากคลิปบอร์ด",
+    "pasteManually": "วางด้วยตนเอง…",
+    "pasteCookies": "วางคุกกี้…",
+    "openSteamCollections": "เปิดคอลเลกชัน Steam",
+    "pastePlaceholder": "Paste a \"Copy as cURL\" command, a Cookie header, a cookies.txt export, or \"sessionid=...; steamLoginSecure=...\"",
+    "extractAndSave": "แยกและบันทึก",
+    "saving": "กำลังบันทึก...",
+    "cancel": "ยกเลิก",
+    "howToGetRequestSummary": "วิธีรับคำขอ Steam เพื่อคัดลอก",
+    "howToStep1": "Open steamcommunity.com in your browser, logged in.",
+    "howToStep2Prefix": "กด",
+    "howToStep2Suffix": "→ <b>Network</b> tab.",
+    "howToStep3": "โหลดหน้าใหม่เพื่อให้คำขอปรากฏขึ้น",
+    "howToStep4": "Right-click <em>any</em> request → <b>Copy</b> → <b>Copy as cURL</b>.",
+    "howToStep5": "Come back here and click <b>Paste from clipboard</b>.",
+    "howToManualAlt": "Or, if you prefer the manual route: F12 → <b>Application</b> → <b>Cookies</b> → <code>https://steamcommunity.com</code>, copy <code>sessionid</code> and <code>steamLoginSecure</code> into the fields above directly.",
+    "cookieWarning": "คุกกี้เหล่านี้ให้สิทธิ์การเข้าถึงการเข้าสู่ระบบ Steam — ปฏิบัติต่อพวกเขาเหมือนรหัสผ่าน Steam จะหมุนโทเค็นทุกสองสามสัปดาห์ ดังนั้นคุณจะต้องวางใหม่เมื่อการซิงค์เริ่มล้มเหลว",
+    "testConnection": "ทดสอบการเชื่อมต่อ",
+    "testConnectionTitleNeedsCookies": "เพิ่มคุกกี้เซสชัน Steam ก่อน",
+    "testConnectionTitleReady": "ตรวจสอบว่าคอลเลกชันสามารถอ่านได้ด้วยคุกกี้เหล่านี้",
+    "readOnlyTestNote": "อ่านเช็คเท่านั้น; การเข้าถึงการเขียนจะได้รับการยืนยันเมื่อมีการเปลี่ยนแปลงรายการ",
+    "checkDrift": "ตรวจสอบรายการที่ต่างกัน",
+    "enterCollectionId": "กรอก ID คอลเลกชัน",
+    "readingCollection": "กำลังอ่านคอลเลกชัน",
+    "clickCheckDrift": "คลิก \"ตรวจสอบการดริฟท์\" เพื่อเปรียบเทียบ",
+    "couldNotRead": "ไม่สามารถอ่านคอลเลกชันได้",
+    "inSync_one": "ซิงค์ — {{count}}",
+    "inSync_other": "ซิงค์ — {{count}}",
+    "toReview": "{{count}} รีวิว",
+    "lastChecked": "ตรวจสอบล่าสุด {{time}}",
+    "trackedLocally": "{{count}}ติดตามในเครื่อง",
+    "filterMissing": "รายการที่ขาด",
+    "filterNotOnServer": "ไม่มีบนเซิร์ฟเวอร์",
+    "filterTrackedOnly": "เฉพาะที่ติดตาม",
+    "filterSynced": "ซิงก์แล้ว",
+    "filterAll": "ทั้งหมด",
+    "searchPlaceholder": "ค้นหาม็อด",
+    "clearSearch": "ล้างการค้นหา",
+    "noMatchesSearch": "ไม่พบม็อดที่ตรงกับคำค้น",
+    "noMatchesFilter": "ไม่พบม็อดที่ตรงกับตัวกรอง",
+    "columnStatus": "สถานะ",
+    "columnMod": "ม็อด",
+    "columnActions": "การดำเนินการ",
+    "statusSynced": "ซิงก์แล้ว",
+    "statusMissing": "ขาดจากคอลเลกชัน",
+    "statusNotOnServer": "ไม่มีบนเซิร์ฟเวอร์",
+    "statusTrackedOnly": "ติดตามอย่างเดียว",
+    "trackedTag": "ติดตามอยู่",
+    "notTrackedTag": "ไม่ได้ติดตาม",
+    "inCollectionTag": "อยู่ในคอลเลกชัน",
+    "notInCollectionTag": "ไม่อยู่ในคอลเลกชัน",
+    "removeFromServerTitle": "นำม็อดออกจากการตั้งค่าเซิร์ฟเวอร์",
+    "fromServer": "จากเซิร์ฟเวอร์",
+    "addToServerTitle": "เพิ่มม็อดในการตั้งค่าเซิร์ฟเวอร์",
+    "toServer": "ไปยังเซิร์ฟเวอร์",
+    "removeFromCollectionNeedsCookies": "ต้องการคุกกี้ไอน้ำ",
+    "sessionExpiredShort": "หมดอายุ steam session",
+    "removeFromCollectionTitle": "นำออกจากคอลเลกชัน Steam",
+    "fromCollection": "จากคอลเลกชัน",
+    "addToCollectionTitle": "เพิ่มในคอลเลกชัน Steam",
+    "toCollection": "ไปยังคอลเลกชัน",
+    "untrackTitle": "เลิกติดตามเพื่อหยุดตรวจหาอัปเดตม็อดนี้",
+    "untrack": "เลิกติดตาม",
+    "trackTitle": "ติดตามเพื่อให้แผงควบคุมตรวจหาอัปเดตม็อดนี้",
+    "track": "ติดตาม",
+    "purgeTitle": "ลบออกจากคอลเล็กชัน เซิร์ฟเวอร์ และดิสก์ จากนั้นละเว้นเพื่อไม่ให้กลับมา",
+    "everywhere": "ทุกที่",
+    "shownCount": "{{shown}} OF {{total}}แสดง",
+    "perRowNote": "การดำเนินการต่อแถวใช้ทันที",
+    "purgeDialogTitle": "นำ {{name}} ออกจากทุกที่หรือไม่",
+    "purgeDialogIntro": "นี้ลบ mod จากทั้งสี่สถานที่ในครั้งเดียว:",
+    "purgePlace1": "คอลเลกชัน Steam",
+    "purgePlace2": "the server config (<code>WorkshopItems</code>, <code>Mods</code>, <code>Map</code>)",
+    "purgePlace3": "ไฟล์ที่ดาวน์โหลดบนดิสก์",
+    "purgePlace4": "รายการติดตามของแผง",
+    "purgeDialogNote": "จากนั้นจะถูกเพิ่มลงในรายการละเว้น ดังนั้นการสแกนในภายหลังจึงไม่สามารถนำกลับมาอย่างเงียบ ๆ ได้ รีสตาร์ตเซิร์ฟเวอร์เพื่อใช้",
+    "removeServerDialogTitle": "นำม็อดนี้ออกจากเซิร์ฟเวอร์หรือไม่",
+    "removeServerDialogDesc": "จะนำม็อดนี้ออกจากรายการที่ใช้งานบนเซิร์ฟเวอร์ ระบบจะยังติดตามม็อดไว้และเพิ่มกลับได้ทุกเมื่อ",
+    "cancelButton": "ยกเลิก",
+    "removeEverywhereButton": "นำออกจากทุกที่",
+    "toasts": {
+      "cookiesSaved": {
+        "title": "บันทึกคุกกี้แล้ว",
+        "description": "เซสชั่น Steam ของคุณพร้อมสำหรับการซิงค์คอลเลกชัน"
+      },
+      "couldNotSaveCookies": "ไม่สามารถบันทึกคุกกี้ ลองอีกครั้ง",
+      "nothingToParse": "ไม่มีอะไรจะแยกวิเคราะห์",
+      "noCookiesFound": "No sessionid or steamLoginSecure found in pasted text",
+      "nothingUsableFound": "ไม่พบอะไรที่ใช้งานได้",
+      "partialExtraction": {
+        "title": "การสกัดบางส่วน",
+        "description": "Only {{field}} found — paste a request that includes both, or fill the other field manually."
+      },
+      "clipboardNeedsHttps": "Clipboard read needs HTTPS or localhost. Use manual paste below.",
+      "clipboardEmpty": "คลิปบอร์ดว่างเปล่า",
+      "clipboardNoMatch": "ไม่พบคุกกี้ทั้งสองในคลิปบอร์ด วางคำขอที่มีพวกเขา",
+      "clipboardReadFailed": "ไม่สามารถอ่านคลิปบอร์ดได้ วางด้วยตนเองแทน",
+      "extractedFrom": {
+        "title": "คุกกี้ที่สกัดจาก {{browser}}"
+      },
+      "extractFailed": {
+        "title": "ไม่สามารถสกัดจาก {{browser}}",
+        "unknownError": "ไม่ทราบความล้มเหลว",
+        "requestFailed": "คำขอล้มเหลว"
+      },
+      "connectionOk": {
+        "title": "การเชื่อมต่อตกลง"
+      },
+      "testFailed": {
+        "title": "การทดสอบล้มเหลว",
+        "fallback": "ไม่สามารถเข้าถึงการรวบรวม"
+      },
+      "addedToServer": {
+        "title": "เพิ่มไปยังเซิร์ฟเวอร์",
+        "description": "Project Zomboid will download and load this mod on the next server restart."
+      },
+      "removedFromServer": {
+        "title": "ลบออกจากเซิร์ฟเวอร์",
+        "descAutoSync": "มันจะถูกลบออกจากคอลเลกชัน Steam ด้วย",
+        "descNoAutoSync": "คอลเลกชัน Steam ไม่เปลี่ยนแปลงเนื่องจากการซิงค์อัตโนมัติปิดอยู่"
+      },
+      "removedEverywhere": {
+        "title": "ลบออก {{name}}ทุกที่"
+      },
+      "purgeCollectionRemoved": "ถูกลบออกจากคอลเล็กชัน",
+      "purgeCollectionNotUpdated": "คอลเลคชั่นไม่อัพเดท ({{reason}})",
+      "purgeCollectionRejected": "Steam ปฏิเสธการเปลี่ยนแปลง",
+      "purgeServerRemoved": "ถูกลบออกจากการกำหนดค่าเซิร์ฟเวอร์",
+      "purgeDiskDeleted": "ลบออกจากดิสก์",
+      "purgeDiskNoFiles": "ไม่มีไฟล์ในดิสก์",
+      "purgeUntracked": "ไม่ถูกติดตามและละเลย",
+      "actionFailed": {
+        "title": "การกระทำล้มเหลว",
+        "fallback": "Steam ปฏิเสธการเปลี่ยนแปลง"
+      },
+      "cookiesFirstError": "เพิ่มคุกกี้ Steam ก่อนเพื่อเขียนลงในคอลเล็กชัน",
+      "sessionExpiredError": "เซสชัน Steam หมดอายุแล้ว วางคุกกี้สดด้านบนแล้วลองอีกครั้ง",
+      "failedToReadCollection": "ล้มเหลวในการอ่านคอลเลกชัน"
+    }
+  },
+  "toasts": {
+    "backupPanelServerChanged": {
+      "title": "เปลี่ยนเซิร์ฟเวอร์ที่ใช้งานอยู่",
+      "description": "เซิร์ฟเวอร์ที่ใช้งานอยู่มีการเปลี่ยนแปลง แผงควบคุมนี้กำลังรีเฟรชสำหรับเซิร์ฟเวอร์ที่ใช้งานอยู่ - ลองอีกครั้งเมื่อเสร็จแล้ว"
+    },
+    "recoveryCodesGenerated": {
+      "title": "รหัสการกู้คืนที่สร้างขึ้น",
+      "description": "บันทึกตอนนี้ - ไม่สามารถแสดงได้อีก"
+    },
+    "recoveryCodesFailed": {
+      "title": "ไม่สามารถสร้างรหัสการกู้คืนได้",
+      "fallback": "ลองอีกครั้ง"
+    },
+    "invalidCorsOrigins": {
+      "title": "ต้นกำเนิด cors ไม่ถูกต้อง"
+    },
+    "invalidPanelPort": {
+      "title": "พอร์ตแผงควบคุมไม่ถูกต้อง",
+      "description": "พอร์ตแผงควบคุมต้องเป็นจำนวนเต็มระหว่าง 1 ถึง 65535"
+    },
+    "invalidHttpsPort": {
+      "title": "พอร์ต HTTPS ไม่ถูกต้อง",
+      "description": "พอร์ต HTTPS ต้องเป็นจำนวนเต็มระหว่าง 1 ถึง 65535"
+    },
+    "settingsSaved": {
+      "title": "บันทึกการตั้งค่าแล้ว",
+      "description": "บันทึกการตั้งค่าแผงควบคุมเรียบร้อย"
+    },
+    "settingsSaveFailed": {
+      "title": "บันทึกการตั้งค่าไม่ได้",
+      "fallback": "แผงควบคุมบันทึกการตั้งค่าไม่สำเร็จ ลองอีกครั้ง"
+    },
+    "autoStartEnabled": {
+      "title": "เปิดใช้การเริ่มทำงานอัตโนมัติ",
+      "description": "เซิร์ฟเวอร์จะเริ่มทำงานโดยอัตโนมัติเมื่อเปิดแผง"
+    },
+    "autoStartDisabled": {
+      "title": "ปิดใช้งานการสตาร์ทอัตโนมัติ",
+      "description": "เซิร์ฟเวอร์จะไม่เริ่มทำงานโดยอัตโนมัติ"
+    },
+    "autoStartServerChosen": {
+      "title": "อัปเดตการเริ่มอัตโนมัติแล้ว",
+      "description": "{{name}}จะเริ่มเมื่อแผงเริ่ม"
+    },
+    "autoStartServerRemoved": {
+      "title": "อัปเดตการเริ่มอัตโนมัติแล้ว",
+      "description": "{{name}} จะไม่เริ่มที่แผงอีกต่อไป"
+    },
+    "autoStartDelaySaved": {
+      "title": "รอระหว่างเซิร์ฟเวอร์ที่บันทึกไว้",
+      "description": "{{seconds}} S ระหว่างการเริ่มต้นของเซิร์ฟเวอร์หนึ่งและถัดไป"
+    },
+    "autoStartSaveFailed": {
+      "title": "ไม่สามารถบันทึกการตั้งค่าเริ่มต้นอัตโนมัติ",
+      "fallback": "แผงควบคุมไม่สามารถบันทึกการตั้งค่าการเริ่มต้นอัตโนมัติได้ ลองอีกครั้ง"
+    },
+    "corsReloaded": {
+      "title": "กฎ CORS รีโหลด",
+      "description": "แบ็กเอนด์โหลดการตั้งค่า CORS ใหม่จากฐานข้อมูล"
+    },
+    "corsReloadFailed": {
+      "title": "ไม่สามารถโหลดกฎ CORS ซ้ำได้",
+      "fallback": "ล้มเหลวในการโหลดกฎ CORS ซ้ำ"
+    },
+    "corsLogCleared": {
+      "title": "บันทึกข้อมูลแหล่งกำเนิดที่ถูกบล็อก",
+      "description": "ต้นกำเนิด CORS ที่ถูกบล็อกล่าสุดถูกลบออกจากการวินิจฉัย"
+    },
+    "corsLogClearFailed": {
+      "title": "ไม่สามารถล้างบันทึก",
+      "fallback": "ล้มเหลวในการล้างต้นกำเนิด CORS ที่ถูกบล็อก"
+    },
+    "restartingPanel": {
+      "title": "กำลังเริ่มแผงควบคุมใหม่"
+    },
+    "updateInProgress": {
+      "title": "กำลังอัปเดตอยู่แล้ว",
+      "fallback": "มีการใช้การอัปเดตอยู่แล้ว รอให้แผงเชื่อมต่อใหม่"
+    },
+    "restartFailed": {
+      "title": "เริ่มแผงควบคุมใหม่ไม่สำเร็จ",
+      "description": "แผงควบคุมเริ่มใหม่ไม่ได้ อาจต้องเริ่มด้วยตนเอง"
+    },
+    "updateAvailable": {
+      "title": "มีอัปเดต",
+      "description": "มีแผงควบคุมเวอร์ชันใหม่ v{{latest}} (ที่ติดตั้ง v{{current}})"
+    },
+    "upToDate": {
+      "title": "เป็นเวอร์ชันล่าสุดแล้ว",
+      "description": "กำลังใช้แผงควบคุมเวอร์ชันล่าสุด (v{{current}})"
+    },
+    "updateCheckFailed": {
+      "title": "การตรวจสอบการอัปเดตล้มเหลว",
+      "fallback": "The panel could not reach GitHub. Check your connection and try again."
+    },
+    "noUpdateAvailable": {
+      "title": "ไม่มีการอัปเดต",
+      "description": "ไม่พบรุ่นที่ใหม่กว่า เรียกใช้ ตรวจสอบการอัปเดตเพื่อรีเฟรชสถานะ"
+    },
+    "dockerUpdateStarted": {
+      "title": "Docker เริ่มอัพเดตแล้ว"
+    },
+    "updateDownloaded": {
+      "title": "อัปเดตที่ดาวน์โหลด"
+    },
+    "updateDownloadedDescDocker": "คอนเทนเนอร์แผงกำลังถูกสร้างขึ้นใหม่ แผงควบคุมไม่สามารถยืนยันการอัปเดตที่เสร็จสิ้น: หากไม่กลับมา ให้ตรวจสอบสถานะหรือบันทึกของคอนเทนเนอร์",
+    "updateDownloadedDescBinary": "ไฟล์อัปเดตพร้อมแล้ว รีสตาร์ตแผงเพื่อใช้เวอร์ชันนี้",
+    "downloadFailed": {
+      "title": "ดาวน์โหลดล้มเหลว",
+      "fallback": "แผงไม่สามารถดาวน์โหลดการอัปเดตได้ ตรวจสอบการเข้าถึงเครือข่าย พื้นที่ดิสก์ และสิทธิ์"
+    },
+    "updateNotApplied": {
+      "title": "ไม่ได้ใช้การอัปเดต",
+      "openDashboard": "เปิดแดชบอร์ด",
+      "openDashboardAlt": "Open the Dashboard, where Force stop is"
+    },
+    "updateReady": {
+      "title": "Update Ready",
+      "withVersion": "Panel v{{version}} is downloaded. Restart the panel to switch to the new version.",
+      "noVersion": "The update is downloaded. Restart the panel to switch to the new version."
+    },
+    "updateApplied": {
+      "title": "อัปเดตใช้แล้ว",
+      "withVersion": "Panel successfully updated to v{{version}}.",
+      "noVersion": "Panel update applied successfully."
+    },
+    "updateApplyFailed": {
+      "title": "การอัปเดตล้มเหลวในการใช้งาน",
+      "withVersion": "Panel is still running the previous version. The v{{version}} update did not install.",
+      "noVersion": "The downloaded update did not install. Review the helper log for details."
+    },
+    "rconConnected": {
+      "title": "เชื่อมต่อ RCON แล้ว",
+      "description": "แผงควบคุมเชื่อมต่อกับเซิร์ฟเวอร์ผ่าน RCON แล้ว"
+    },
+    "rconFailed": {
+      "title": "เชื่อมต่อ RCON ไม่สำเร็จ",
+      "fallback": "เชื่อมต่อ RCON ไม่ได้ ตรวจสอบโฮสต์ พอร์ต รหัสผ่าน และกฎไฟร์วอลล์"
+    },
+    "selectServer": {
+      "title": "Select a Server",
+      "description": "Choose the server where you want to install PanelBridge.lua."
+    },
+    "manualInstallRequired": {
+      "title": "Manual install required",
+      "description": "Remote servers cannot be written from this computer. Copy PanelBridge.lua to the server's Lua folder using SFTP or the hosting provider's file manager."
+    },
+    "bridgeInstalled": {
+      "title": "PanelBridge Installed",
+      "description": "PanelBridge.lua was copied to {{server}}.",
+      "fallbackServer": "the selected server"
+    },
+    "installFailed": {
+      "title": "การติดตั้งล้มเหลว",
+      "fallback": "The panel could not copy PanelBridge.lua. Verify the server path and permissions, then try again."
+    },
+    "bridgeInstallStillRunning": {
+      "title": "PanelBridge ยังคงติดตั้งอยู่"
+    },
+    "backupCreated": {
+      "title": "Backup Created",
+      "description": "Created {{name}} in {{seconds}}s"
+    },
+    "backupFailed": {
+      "title": "การสำรองข้อมูลล้มเหลว",
+      "fallback": "สร้างข้อมูลสำรองไม่สำเร็จ"
+    },
+    "backupDeleted": {
+      "title": "Backup Deleted",
+      "description": "Deleted {{name}}"
+    },
+    "deleteFailed": {
+      "title": "ลบล้มเหลว",
+      "fallback": "ไม่สามารถลบข้อมูลสำรอง"
+    },
+    "backupRestored": {
+      "title": "สำรองข้อมูล",
+      "description": "ได้รับการบูรณะ {{name}} ใน {{seconds}}s"
+    },
+    "restoreFailed": {
+      "title": "กู้คืนล้มเหลว",
+      "fallback": "ไม่สามารถกู้คืนข้อมูลสำรอง"
+    },
+    "invalidSchedule": {
+      "title": "ตารางไม่ถูกต้อง",
+      "description": "Please enter a valid cron expression (e.g., 0 */6 * * *)"
+    },
+    "backupSettingsSaved": {
+      "title": "บันทึกการตั้งค่าการสำรองข้อมูลแล้ว",
+      "description": "Backup schedule and retention settings were updated."
+    },
+    "backupSettingsSaveFailed": {
+      "title": "ไม่สามารถบันทึกการตั้งค่าการสำรองข้อมูล",
+      "fallback": "แผงไม่สามารถบันทึกการตั้งค่าตารางการสำรองข้อมูลได้ ลองอีกครั้ง"
+    },
+    "scheduledBackupsEnabled": {
+      "title": "เปิดใช้งานการสำรองข้อมูลตามกำหนดเวลา",
+      "description": "แผงจะสร้างข้อมูลสำรองตามกำหนดเวลาที่กำหนดค่าไว้"
+    },
+    "scheduledBackupsDisabled": {
+      "title": "การสำรองข้อมูลตามกำหนดการถูกปิดใช้งาน",
+      "description": "การสำรองข้อมูลอัตโนมัติปิดอยู่ การสำรองข้อมูลด้วยตนเองยังคงพร้อมใช้งาน"
+    },
+    "backupsUpdateFailed": {
+      "title": "ไม่สามารถอัปเดตข้อมูลสำรอง",
+      "fallback": "ลองอีกครั้ง"
+    },
+    "bridgeAutoConfigured": {
+      "title": "บริดจ์กำหนดค่าอัตโนมัติ",
+      "description": "เชื่อมต่อกับเซิร์ฟเวอร์: {{server}}"
+    },
+    "bridgeStopped": {
+      "title": "บริดจ์หยุด",
+      "description": "สะพานหยุดแล้ว"
+    },
+    "bridgeStopFailed": {
+      "title": "ล้มเหลวในการหยุด",
+      "fallback": "แผงไม่สามารถหยุดบริดจ์แผง ลองอีกครั้ง"
+    },
+    "bridgeConfigured": {
+      "title": "บริดจ์ที่กำหนดค่า",
+      "description": "รับชม:{{path}}"
+    },
+    "sftpBridgeReady": {
+      "title": "SFTPสะพาน พร้อมแล้ว"
+    },
+    "sftpFoldersReady": {
+      "title": "SFTPโฟลเดอร์พร้อม"
+    },
+    "sftpHostKeyTrusted": {
+      "title": "โฮสต์ใหม่ที่เชื่อถือได้",
+      "description": "แผงรับเฉพาะตอนนี้ {{fingerprint}} จาก {{host}}."
+    },
+    "sftpHostKeyTrustFailed": {
+      "title": "คีย์โฮสต์ไม่น่าเชื่อถือ",
+      "fallback": "ไม่สามารถเชื่อถือคีย์โฮสต์ใหม่ได้"
+    },
+    "sftpTestFailed": {
+      "title": "SFTPการทดสอบล้มเหลว",
+      "fallback": "ไม่สามารถเชื่อมต่อกับSFTP."
+    },
+    "sftpBridgeStarted": {
+      "title": "SFTPสะพานเริ่ม",
+      "description": "PanelBridge is syncing through the local cache."
+    },
+    "modConnected": {
+      "title": "mod เชื่อมต่อแล้ว!",
+      "description": "เชื่อมต่อกับเซิร์ฟเวอร์{{server}}",
+      "fallbackServer": "เซิร์ฟเวอร์"
+    },
+    "modNoResponse": {
+      "title": "mod ไม่ตอบสนอง",
+      "fallback": "No response from PanelBridge.lua. Make sure the game server is running and its world has loaded; Settings › PanelBridge shows how this server gets PanelBridge.",
+      "openBridge": "เปิดสะพาน",
+      "openBridgeAlt": "เปิด PanelBridge การตั้งค่า"
+    },
+    "passwordsDontMatch": {
+      "title": "รหัสผ่านไม่ตรงกัน"
+    },
+    "passwordTooShort": {
+      "title": "รหัสผ่านต้องมีอย่างน้อย 10 ตัวอักษร"
+    },
+    "passwordChanged": {
+      "title": "เปลี่ยนรหัสผ่านแล้ว",
+      "description": "อัปเดตรหัสผ่านเรียบร้อย"
+    },
+    "passwordChangeFailed": {
+      "title": "เปลี่ยนรหัสผ่านไม่สำเร็จ",
+      "fallback": "ตรวจสอบรหัสผ่านปัจจุบันแล้วลองอีกครั้ง"
+    },
+    "recoveryReady": {
+      "title": "การกู้คืนพร้อม",
+      "fallback": "โทเค็นการกู้คืนที่สร้างขึ้นที่ Data/reset-token.txt วางด้านล่างเพื่อดำเนินการต่อ"
+    },
+    "recoveryUnavailable": {
+      "title": "การกู้คืนไม่พร้อมใช้งาน",
+      "fallback": "แผงควบคุมไม่สามารถเตรียมการกู้คืนรหัสผ่านบนเซิร์ฟเวอร์นี้ได้"
+    },
+    "recoveryTokenMissing": {
+      "title": "โทเค็นการกู้คืนหายไป"
+    },
+    "passwordReset": {
+      "title": "รีเซ็ตรหัสผ่าน",
+      "description": "รหัสผ่านของคุณถูกรีเซ็ต ลงชื่อเข้าใช้อีกครั้งด้วยรหัสผ่านใหม่"
+    },
+    "passwordResetFailed": {
+      "title": "รีเซ็ตรหัสผ่านล้มเหลว",
+      "fallback": "แผงควบคุมไม่สามารถรีเซ็ตรหัสผ่านของคุณจากเซิร์ฟเวอร์นี้"
+    },
+    "settingsSavedWithWarnings": {
+      "title": "บันทึกการตั้งค่าพร้อมคำเตือน",
+      "description": "การตั้งค่าของคุณได้รับการบันทึกแล้ว แต่ไม่สามารถใช้ทุกอย่างได้ทันที: {{warnings}}"
+    }
+  },
+  "errors": {
+    "noRemoteLogFiles": "ไม่พบไฟล์ .txt หรือ .log ในโฟลเดอร์นั้น",
+    "noRemoteConfigFiles": "ไม่พบไฟล์ .ini หรือ .lua ในโฟลเดอร์นั้น ตรวจสอบจุดเส้นทางที่โฟลเดอร์เซิร์ฟเวอร์ของเซิร์ฟเวอร์",
+    "couldNotListRemoteLogs": "ไม่สามารถแสดงรายการบันทึกระยะไกล",
+    "couldNotReadRemoteConfig": "ไม่สามารถอ่านโฟลเดอร์การกำหนดค่าระยะไกลได้",
+    "couldNotReadLogFile": "ไม่สามารถอ่านไฟล์บันทึกนั้นได้",
+    "couldNotStartSftpBridge": "ไม่สามารถเริ่มสะพาน SFTP",
+    "couldNotAutoConfigure": "ล้มเหลวในการกำหนดค่าอัตโนมัติ",
+    "couldNotConfigureBridge": "ล้มเหลวในการกำหนดค่าบริดจ์ด้วยเส้นทางแบบแมนนวล",
+    "updateBlockedByPreflight": "อัปเดตที่ถูกบล็อกโดยการตรวจสอบก่อนเที่ยวบิน",
+    "updateDownloadFailed": "อัปเดตการดาวน์โหลดล้มเหลว",
+    "couldNotPrepareRecovery": "แผงควบคุมไม่สามารถเตรียมการกู้คืนรหัสผ่านบนเซิร์ฟเวอร์นี้ได้",
+    "couldNotResetPassword": "แผงควบคุมไม่สามารถรีเซ็ตรหัสผ่านของคุณจากเซิร์ฟเวอร์นี้",
+    "never": "ยังไม่เคย",
+    "unknown": "ไม่ทราบ"
+  },
+  "hiddenByRole": {
+    "reason": "Hidden: seeing this value requires the {{permission}} permission, which this role doesn't have."
+  }
+}

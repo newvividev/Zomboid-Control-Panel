@@ -1,0 +1,19 @@
+{
+  "dialogTitle": "Atalhos de teclado",
+  "dialogDescription": "Atalhos de teclado disponíveis para navegar e controlar o painel.",
+  "disabledInInput": "Os atalhos ficam desativados enquanto você digita em um campo de texto.",
+  "groups": {
+    "navigation": "Navegação",
+    "pageActions": "Ações da página",
+    "general": "Geral"
+  },
+  "page": {
+    "save": "Salvar",
+    "focusSearch": "Ir para a pesquisa",
+    "refreshDashboard": "Recarregar (Dashboard)",
+    "switchConsoleTab": "Trocar aba do console",
+    "toggleAutoScroll": "Ativar/desativar rolagem automática (Console)"
+  },
+  "openPalette": "Abrir a paleta de comandos",
+  "showShortcuts": "Mostrar atalhos de teclado"
+}

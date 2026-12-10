@@ -1,0 +1,212 @@
+{
+  "skipToContent": "Zum Inhalt springen",
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "description": "Die aufgerufene Seite gibt es nicht oder nicht mehr in dieser Version des Panels.",
+    "goDashboard": "Zum Dashboard",
+    "openServers": "Alle Server öffnen"
+  },
+  "brand": {
+    "title": "Project Zomboid",
+    "subtitle": "Kontrollpanel",
+    "shortTitle": "Zomboid",
+    "shortSubtitle": "Kontrollpanel",
+    "documentTitle": "Zomboid Control Panel"
+  },
+  "nav": {
+    "ariaLabel": "Hauptnavigation",
+    "sidebarAriaLabel": "Seitenleiste",
+    "dashboard": "Dashboard",
+    "sections": {
+      "server": "Server",
+      "world": "Welt",
+      "players": "Spieler",
+      "panel": "Panel"
+    },
+    "items": {
+      "serverConsole": "Konsole",
+      "onlinePlayers": "Spieler",
+      "inGameChat": "Chat",
+      "eventsWeather": "Events & Wetter",
+      "worldMap": "Weltkarte",
+      "serverConfiguration": "Konfiguration",
+      "serverFiles": "Dateien",
+      "modManager": "Mods",
+      "templates": "Vorlagen",
+      "scheduledTasks": "Zeitplaner",
+      "worldBackups": "Backups",
+      "mapCleanup": "Kartenbereinigung",
+      "myServers": "Alle Server",
+      "serverSetup": "Server hinzufügen",
+      "browsePublic": "Öffentliche Server",
+      "discord": "Discord",
+      "panelSettings": "Einstellungen",
+      "debugLogs": "Diagnose",
+      "leaderboard": "Rangliste"
+    },
+    "notAvailableRemote": "Nicht verfügbar für Remote-Server (nur RCON)",
+    "localBadge": "Lokal",
+    "requiresServer": "Füge zuerst einen Server hinzu — diese Seite braucht einen, um zu funktionieren",
+    "noServerBanner": {
+      "title": "Noch kein Server",
+      "description": "Die meisten Bereiche werden freigeschaltet, sobald du einen hinzufügst.",
+      "cta": "Server hinzufügen"
+    }
+  },
+  "mobileMenu": {
+    "open": "Menü öffnen",
+    "close": "Menü schließen"
+  },
+  "activeServer": {
+    "label": "Aktiver Server",
+    "none": "Kein Server ausgewählt",
+    "remoteBadge": "RM",
+    "remoteBadgeFull": "Remote",
+    "remoteTitle": "Remote-Server (nur RCON)",
+    "activeBadge": "Aktiv",
+    "addServer": "Server hinzufügen…",
+    "manageServers": "Server verwalten",
+    "playersOnline_one": "{{count}} Spieler online",
+    "playersOnline_other": "{{count}} Spieler online",
+    "statusRunning": "Server läuft",
+    "statusStopped": "Server ist gestoppt",
+    "statusTransitioning": "Server startet oder stoppt",
+    "statusUnresponsive": "Server gestartet, reagiert aber nicht",
+    "statusUnknown": "Serverstatus unbekannt"
+  },
+  "modBadge": {
+    "updatesAvailable_one": "{{count}} Mod-Update verfügbar",
+    "updatesAvailable_other": "{{count}} Mod-Updates verfügbar"
+  },
+  "panelUpdateBadge": {
+    "titleWithVersion": "Panel-Update verfügbar: v{{version}}",
+    "titleNoVersion": "Panel-Update verfügbar",
+    "titleWithVersionOpenSettings": "Panel-Update verfügbar: v{{version}}. Einstellungen öffnen.",
+    "titleNoVersionOpenSettings": "Panel-Update verfügbar. Einstellungen öffnen.",
+    "update": "Update"
+  },
+  "footer": {
+    "signOut": "Abmelden",
+    "opensInNewTab": "(öffnet in neuem Tab)",
+    "supportMeKofi": "Unterstütze mich auf Ko-fi",
+    "githubRepo": "GitHub-Repository (öffnet neuen Tab)",
+    "keyboardShortcuts": "Tastenkürzel",
+    "keyboardShortcutsTitle": "Tastenkürzel (?)",
+    "expandSidebar": "Seitenleiste ausklappen",
+    "collapseSidebar": "Seitenleiste einklappen"
+  },
+  "serverListErrors": {
+    "listUnavailableTitle": "Serverliste nicht verfügbar",
+    "listUnavailableDesc": "Das Panel konnte die Serverprofile nicht laden.",
+    "refreshFailedTitle": "Serveraktualisierung fehlgeschlagen",
+    "refreshFailedDesc": "Die aktive Serverliste konnte nicht aktualisiert werden.",
+    "switchFailedTitle": "Wechsel fehlgeschlagen",
+    "switchFailedDesc": "{{name}} konnte nicht zum aktiven Server gemacht werden."
+  },
+  "updateBanner": {
+    "label": "Server-Update",
+    "newBuildOn": "Neuer Build auf Branch <b>{{branch}}</b>",
+    "dismiss": "Verwerfen",
+    "updateServer": "Server aktualisieren"
+  },
+  "panelStatus": {
+    "checking": "Panel-Dienst wird erreicht",
+    "online": "Panel-Dienst online",
+    "unreachable": "Panel-Dienst nicht erreichbar"
+  },
+  "languageSwitcher": {
+    "label": "Sprache"
+  },
+  "authSession": {
+    "signOutFailedTitle": "Die Abmeldung hat das Panel nicht erreicht",
+    "signOutFailedDescription": "Du bist in diesem Browser weiterhin angemeldet. Prüfe die Verbindung zum Panel und versuche es dann erneut.",
+    "statusCheckFailedTitle": "Anmeldestatus konnte nicht geprüft werden",
+    "statusCheckFailedDescription": "Das Panel oder ein vorgeschalteter Proxy hat auf die Anmeldeprüfung nicht geantwortet. Warte einen Moment und versuche es dann erneut.",
+    "retry": "Erneut versuchen"
+  },
+  "connection": {
+    "reconnectedTitle": "Wieder verbunden",
+    "reconnectedDescription": "Die Verbindung zum Server wurde wiederhergestellt",
+    "lostTitle": "Verbindung verloren",
+    "lostDescription": "Die automatische Wiederverbindung ist fehlgeschlagen. Das Panel verbindet sich erneut, sobald dieser Tab sichtbar ist oder dein Netzwerk wieder da ist — oder nutze „Jetzt erneut versuchen“ in der Verbindungsanzeige.",
+    "serverClosed": "Der Server hat die Verbindung beendet",
+    "error": "Verbindungsfehler",
+    "reconnectFailed": "Wiederverbindung nach mehreren Versuchen fehlgeschlagen"
+  },
+  "confirmDialog": {
+    "defaultTitle": "Bist du sicher?",
+    "confirm": "Bestätigen",
+    "cancel": "Abbrechen"
+  },
+  "pageSkeleton": {
+    "defaultTitle": "Seite wird geladen",
+    "defaultDescription": "Paneldaten und Bedienelemente werden vorbereitet.",
+    "labels": {
+      "dashboard": "Dashboard wird geladen",
+      "named": "{{title}} wird geladen",
+      "list": "Listenseite wird geladen",
+      "console": "Konsolenseite wird geladen",
+      "form": "Formularseite wird geladen",
+      "map": "Kartenseite wird geladen",
+      "page": "Seite wird geladen"
+    }
+  },
+  "buildGate": {
+    "checking": "Panel-Kompatibilität wird geprüft",
+    "eyebrow": "Update-Wiederherstellung erforderlich",
+    "title": "Die Versionen von Frontend und Backend stimmen nicht überein",
+    "description": "Das Panel wurde angehalten, bevor Anmeldung und Live-Verbindungen initialisiert wurden. Starte es mit Start.bat neu, damit der Updater das unvollständige Paket abschließen oder zurücksetzen kann.",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "unknown": "unbekannt",
+    "checkAgain": "Erneut prüfen"
+  },
+  "serverHeader": {
+    "more": "Weitere Aktionen für {{name}}"
+  },
+  "subNav": {
+    "unsaved": "ungespeicherte Änderungen"
+  },
+  "toolbar": {
+    "clearSearch": "Suche leeren"
+  },
+  "stepper": {
+    "ariaLabel": "Fortschritt",
+    "position": "Schritt {{current}} von {{total}}",
+    "status": {
+      "done": "erledigt",
+      "current": "aktueller Schritt",
+      "upcoming": "noch nicht begonnen",
+      "locked": "gesperrt"
+    }
+  },
+  "pageAlerts": {
+    "dismiss": "Ausblenden",
+    "showMore": "{{count}} weitere anzeigen",
+    "showFewer": "Weniger anzeigen"
+  },
+  "saveBar": {
+    "unsaved": "Ungespeicherte Änderungen",
+    "changeCount": "Ungespeicherte Änderungen: {{count}}",
+    "saving": "Wird gespeichert…",
+    "discard": "Verwerfen",
+    "save": "Änderungen speichern"
+  },
+  "unsavedChanges": {
+    "title": "Ohne Speichern verlassen?",
+    "description": "Auf dieser Seite gibt es noch nicht gespeicherte Änderungen. Wenn du sie jetzt verlässt, gehen sie verloren.",
+    "leave": "Verwerfen und verlassen",
+    "stay": "Weiter bearbeiten"
+  },
+  "search": {
+    "label": "Seiten und Bereiche durchsuchen",
+    "placeholder": "Suchen…"
+  },
+  "routes": {
+    "dashboardDescription": "Live-Zustand des Servers, Spieler und was als Nächstes deine Aufmerksamkeit braucht."
+  },
+  "pageHeader": {
+    "breadcrumb": "Pfadnavigation"
+  },
+  "lifecycleBusy": { "title": "Einen Moment", "waitingForRcon": "{{server}} startet: Warten auf die Antwort von RCON.", "withServer": "{{operation}} von {{server}} läuft.", "noServer": "{{operation}} läuft.", "operations": {"start":"Start","stop":"Stopp","forceStop":"Erzwungener Stopp","restart":"Neustart","update":"Update","restore":"Backup-Wiederherstellung","wipe":"Wipe","delete":"Löschen von Dateien","template":"Anwenden einer Vorlage","profile":"Serverwechsel","autoStart":"Autostart","bridge":"Wechsel der PanelBridge-Bereitstellung","docker":"Docker-Aktion","other":"Ein anderer Servervorgang"} }
+}

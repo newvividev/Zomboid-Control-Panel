@@ -1,0 +1,11 @@
+{
+  "compactMessage": "{{featureName}}พบข้อผิดพลาด",
+  "retry": "พยายามใหม่",
+  "titleSuffix": "{{featureName}}ข้อผิดพลาด",
+  "description": "เกิดข้อผิดพลาดขณะโหลดส่วนนี้",
+  "tryAgain": "ลองอีกครั้ง",
+  "dashboard": "แดชบอร์ด",
+  "defaultFeatureName": "คุณสมบัตินี้",
+  "showDetails": "แสดงรายละเอียดทางเทคนิค",
+  "openRecoveryPage": "เปิดหน้าที่สามารถแก้ไขได้"
+}

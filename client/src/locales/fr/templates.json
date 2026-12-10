@@ -1,0 +1,39 @@
+{
+  "pageHeader": {
+    "title": "Modèles",
+    "description": "Des ensembles de règles applicables à n'importe quel serveur ; un instantané de config ne restaure que les fichiers d'un serveur.",
+    "snapshotsLink": "Les instantanés de config sont dans Configuration du serveur",
+    "import": "Importer",
+    "saveCurrentConfig": "Enregistrer la configuration actuelle"
+  },
+  "loading": "Chargement des modèles",
+  "emptyState": {
+    "loadErrorTitle": "Impossible de charger les modèles",
+    "retry": "Réessayer",
+    "noTemplatesTitle": "Aucun modèle pour l'instant",
+    "noTemplatesDesc": "Enregistrez votre configuration serveur actuelle comme modèle, ou importez-en un depuis un fichier."
+  },
+  "hiddenSection": {
+    "toggle": "Modèles intégrés masqués ({{n}})",
+    "description": "Masqués de la liste ci-dessus, mais pas supprimés. Restaurez-en un pour le récupérer.",
+    "restoreButton": "Restaurer",
+    "restoreAria": "Restaurer {{name}}"
+  },
+  "toasts": {
+    "exportFailedTitle": "Échec de l'export",
+    "exportFailedFallback": "Échec de l'export du modèle",
+    "deleteTemplateTitle": "Supprimer le modèle",
+    "deleteTemplateDesc": "Supprimer « {{name}} » ? Cette action est irréversible.",
+    "hideBuiltinTemplateTitle": "Masquer le modèle intégré",
+    "hideBuiltinTemplateDesc": "Masquer « {{name}} » de votre liste ? Il est intégré, rien n'est supprimé -- vous pourrez le restaurer plus tard depuis la section des modèles masqués.",
+    "hideBuiltinTemplateConfirm": "Masquer",
+    "templateDeletedTitle": "Modèle supprimé",
+    "templateHiddenTitle": "Modèle masqué",
+    "templateRestoredTitle": "Modèle restauré",
+    "restoreFailedTitle": "Échec de la restauration",
+    "restoreFailedFallback": "Échec de la restauration du modèle",
+    "deleteFailedTitle": "Échec de la suppression",
+    "deleteFailedFallback": "Échec de la suppression du modèle",
+    "loadFailedFallback": "Échec du chargement des modèles."
+  }
+}

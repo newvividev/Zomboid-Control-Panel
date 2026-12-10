@@ -1,0 +1,21 @@
+{
+  "displayWord": {
+    "running": "ทำงานอยู่",
+    "stopped": "หยุดแล้ว",
+    "connected": "เชื่อมต่อแล้ว",
+    "disconnected": "ขาดการเชื่อมต่อ",
+    "connecting": "กำลังเชื่อมต่อ",
+    "active": "กำลังใช้งาน",
+    "offline": "ออฟไลน์",
+    "unknown": "ไม่ทราบ",
+    "not-applicable": "ไม่เกี่ยวข้อง",
+    "not-installed": "ยังไม่ติดตั้ง"
+  },
+  "shortWord": {
+    "up": "ออนไลน์",
+    "down": "ออฟไลน์",
+    "connecting": "กำลังเชื่อมต่อ",
+    "notInstalled": "ยังไม่ติดตั้ง",
+    "unknown": "ไม่ทราบ"
+  }
+}

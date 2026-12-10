@@ -1,0 +1,2391 @@
+{
+  "time": {
+    "DayLength": {
+      "label": "ความยาวของวัน",
+      "options": {
+        "1": {
+          "label": "15 นาที"
+        },
+        "2": {
+          "label": "30 นาที"
+        },
+        "3": {
+          "label": "1 ชั่วโมง"
+        },
+        "4": {
+          "label": "1 ชั่วโมง 30 นาที"
+        },
+        "5": {
+          "label": "2 ชั่วโมง"
+        },
+        "6": {
+          "label": "3 ชั่วโมง"
+        },
+        "7": {
+          "label": "4 ชั่วโมง"
+        },
+        "8": {
+          "label": "5 ชั่วโมง"
+        },
+        "9": {
+          "label": "6 ชั่วโมง"
+        },
+        "10": {
+          "label": "7 ชั่วโมง"
+        },
+        "11": {
+          "label": "8 ชั่วโมง"
+        },
+        "12": {
+          "label": "9 ชั่วโมง"
+        },
+        "13": {
+          "label": "10 ชั่วโมง"
+        },
+        "14": {
+          "label": "11 ชั่วโมง"
+        },
+        "15": {
+          "label": "12 ชั่วโมง"
+        },
+        "16": {
+          "label": "13 ชั่วโมง"
+        },
+        "17": {
+          "label": "14 ชั่วโมง"
+        },
+        "18": {
+          "label": "15 ชั่วโมง"
+        },
+        "19": {
+          "label": "16 ชั่วโมง"
+        },
+        "20": {
+          "label": "17 ชั่วโมง"
+        },
+        "21": {
+          "label": "18 ชั่วโมง"
+        },
+        "22": {
+          "label": "19 ชั่วโมง"
+        },
+        "23": {
+          "label": "20 ชั่วโมง"
+        },
+        "24": {
+          "label": "21 ชั่วโมง"
+        },
+        "25": {
+          "label": "22 ชั่วโมง"
+        },
+        "26": {
+          "label": "23 ชั่วโมง"
+        },
+        "27": {
+          "label": "เรียลไทม์"
+        }
+      }
+    },
+    "StartYear": {
+      "label": "เริ่มปี"
+    },
+    "StartMonth": {
+      "label": "เริ่มเดือน",
+      "options": {
+        "1": {
+          "label": "มกราคม"
+        },
+        "2": {
+          "label": "กุมภาพันธ์"
+        },
+        "3": {
+          "label": "มีนาคม"
+        },
+        "4": {
+          "label": "เมษายน"
+        },
+        "5": {
+          "label": "พฤษภาคม"
+        },
+        "6": {
+          "label": "มิถุนายน"
+        },
+        "7": {
+          "label": "กรกฎาคม"
+        },
+        "8": {
+          "label": "สิงหาคม"
+        },
+        "9": {
+          "label": "กันยายน"
+        },
+        "10": {
+          "label": "ตุลาคม"
+        },
+        "11": {
+          "label": "พฤศจิกายน"
+        },
+        "12": {
+          "label": "ธันวาคม"
+        }
+      }
+    },
+    "StartDay": {
+      "label": "วันเริ่มต้น"
+    },
+    "StartTime": {
+      "label": "เวลาเริ่มต้น",
+      "options": {
+        "1": {
+          "label": "7 น."
+        },
+        "2": {
+          "label": "9 โมงเช้า"
+        },
+        "3": {
+          "label": "12 PM"
+        },
+        "4": {
+          "label": "14.00 น"
+        },
+        "5": {
+          "label": "5 โมงเย็น"
+        },
+        "6": {
+          "label": "9 โมงเย็น"
+        },
+        "7": {
+          "label": "12.00 น"
+        },
+        "8": {
+          "label": "2 น"
+        },
+        "9": {
+          "label": "5 โมงเช้า"
+        }
+      }
+    }
+  },
+  "population": {
+    "Zombies": {
+      "label": "นับซอมบี้",
+      "options": {
+        "1": {
+          "label": "บ้า"
+        },
+        "2": {
+          "label": "สูงมาก"
+        },
+        "3": {
+          "label": "สูง"
+        },
+        "4": {
+          "label": "ปกติ"
+        },
+        "5": {
+          "label": "ต่ำ"
+        },
+        "6": {
+          "label": "ไม่มี"
+        }
+      }
+    },
+    "Distribution": {
+      "label": "กระจาย",
+      "options": {
+        "1": {
+          "label": "เมืองเน้น"
+        },
+        "2": {
+          "label": "เครื่องแบบ"
+        }
+      }
+    },
+    "ZombieVoronoiNoise": {
+      "label": "สุ่มแจก"
+    },
+    "ZombieRespawn": {
+      "label": "ซอมบี้",
+      "options": {
+        "1": {
+          "label": "สูง"
+        },
+        "2": {
+          "label": "ปกติ"
+        },
+        "3": {
+          "label": "ต่ำ"
+        },
+        "4": {
+          "label": "ไม่มี"
+        }
+      }
+    },
+    "ZombieMigrate": {
+      "label": "ซอมบี้อพยพ"
+    }
+  },
+  "loot": {
+    "LootItemRemovalList": {
+      "label": "รายการลบรายการของขวัญ"
+    },
+    "FoodLootNew": {
+      "label": "ของกินของใช้"
+    },
+    "CannedFoodLootNew": {
+      "label": "ของกินกระป๋อง"
+    },
+    "LiteratureLootNew": {
+      "label": "วรรณกรรม ของขวัญ"
+    },
+    "SkillBookLoot": {
+      "label": "หนังสือทักษะ"
+    },
+    "RecipeResourceLoot": {
+      "label": "สูตรอาหาร"
+    },
+    "MedicalLootNew": {
+      "label": "ของขวัญทางการแพทย์"
+    },
+    "SurvivalGearsLootNew": {
+      "label": "อุปกรณ์เอาตัวรอด"
+    },
+    "WeaponLootNew": {
+      "label": "อาวุธระยะประชิด"
+    },
+    "RangedWeaponLootNew": {
+      "label": "ปล้นอาวุธ"
+    },
+    "AmmoLootNew": {
+      "label": "ของรางวัลกระสุน"
+    },
+    "MechanicsLootNew": {
+      "label": "โล่ช่าง"
+    },
+    "ClothingLootNew": {
+      "label": "ของรางวัลเสื้อผ้า"
+    },
+    "ContainerLootNew": {
+      "label": "ของที่ปล้นภาชนะ"
+    },
+    "KeyLootNew": {
+      "label": "กุญแจล๊อต"
+    },
+    "MediaLootNew": {
+      "label": "ของขวัญสื่อ"
+    },
+    "MementoLootNew": {
+      "label": "ของที่ระลึก"
+    },
+    "CookwareLootNew": {
+      "label": "เครื่องครัว ของขวัญ"
+    },
+    "MaterialLootNew": {
+      "label": "ของที่ระลึก"
+    },
+    "FarmingLootNew": {
+      "label": "ยกเค้าฟาร์ม"
+    },
+    "ToolLootNew": {
+      "label": "เครื่องมือ loot"
+    },
+    "OtherLootNew": {
+      "label": "ของขวัญอื่นๆ"
+    },
+    "RollsMultiplier": {
+      "label": "ตัวคูณโรล"
+    },
+    "RemoveStoryLoot": {
+      "label": "ลบเรื่องราว"
+    },
+    "RemoveZombieLoot": {
+      "label": "ลบ Loot ซอมบี้"
+    },
+    "ZombiePopLootEffect": {
+      "label": "เอฟเฟกต์การปล้นสะดมของซอมบี้"
+    },
+    "HoursForLootRespawn": {
+      "label": "Loot Respawn Hours"
+    },
+    "MaxItemsForLootRespawn": {
+      "label": "max รายการสำหรับการเกิดใหม่"
+    },
+    "ConstructionPreventsLootRespawn": {
+      "label": "บล็อกก่อสร้าง"
+    },
+    "SeenHoursPreventLootRespawn": {
+      "label": "เห็นชั่วโมงป้องกันการเกิดใหม่"
+    }
+  },
+  "lootRarity": {
+    "InsaneLootFactor": {
+      "label": "ปัจจัยหายากบ้า"
+    },
+    "ExtremeLootFactor": {
+      "label": "ปัจจัยความหายากสุดขีด"
+    },
+    "RareLootFactor": {
+      "label": "หายากปัจจัยหายาก"
+    },
+    "NormalLootFactor": {
+      "label": "ปัจจัยหายากปกติ"
+    },
+    "CommonLootFactor": {
+      "label": "ปัจจัยหายากทั่วไป"
+    },
+    "AbundantLootFactor": {
+      "label": "ปัจจัยหายากมากมาย"
+    },
+    "MaximumLooted": {
+      "label": "แม็กซ์ ลอบสร้างโอกาสสร้าง"
+    },
+    "DaysUntilMaximumLooted": {
+      "label": "วันที่แม็กซ์ปล้น"
+    },
+    "RuralLooted": {
+      "label": "โอกาสถูกปล้นในชนบท"
+    },
+    "MaximumDiminishedLoot": {
+      "label": "สูงสุดลด %"
+    },
+    "DaysUntilMaximumDiminishedLoot": {
+      "label": "วันจนกว่าแม็กซ์จะลดลง"
+    },
+    "MaximumLootedBuildingRooms": {
+      "label": "Max ปล้นห้องอาคาร"
+    }
+  },
+  "environment": {
+    "DayNightCycle": {
+      "label": "รอบกลางวัน/กลางคืน",
+      "options": {
+        "1": {
+          "label": "ปกติ"
+        },
+        "2": {
+          "label": "วันที่ไม่มีที่สิ้นสุด"
+        },
+        "3": {
+          "label": "คืนไม่มีที่สิ้นสุด"
+        }
+      }
+    },
+    "ClimateCycle": {
+      "label": "รอบสภาพอากาศ",
+      "options": {
+        "1": {
+          "label": "ปกติ"
+        },
+        "2": {
+          "label": "ไม่มีสภาพอากาศ"
+        },
+        "3": {
+          "label": "ฝนไม่มีที่สิ้นสุด"
+        },
+        "4": {
+          "label": "พายุไม่มีที่สิ้นสุด"
+        },
+        "5": {
+          "label": "หิมะไม่รู้จบ"
+        },
+        "6": {
+          "label": "ไม่มีที่สิ้นสุด พายุหิมะ"
+        }
+      }
+    },
+    "FogCycle": {
+      "label": "หมอก",
+      "options": {
+        "1": {
+          "label": "ปกติ"
+        },
+        "2": {
+          "label": "ไม่มีหมอก"
+        },
+        "3": {
+          "label": "หมอกไม่มีที่สิ้นสุด"
+        }
+      }
+    },
+    "WaterShut": {
+      "label": "ปิดน้ำ",
+      "options": {
+        "1": {
+          "label": "ด่วน"
+        },
+        "2": {
+          "label": "0 - 30 วัน"
+        },
+        "3": {
+          "label": "0 - 2 เดือน"
+        },
+        "4": {
+          "label": "0 - 6 เดือน"
+        },
+        "5": {
+          "label": "0 - 1 ปี"
+        },
+        "6": {
+          "label": "0 - 5 ปี"
+        },
+        "7": {
+          "label": "2 - 6 เดือน"
+        },
+        "8": {
+          "label": "6 - 12 เดือน"
+        },
+        "9": {
+          "label": "ปิดใช้งาน"
+        }
+      }
+    },
+    "ElecShut": {
+      "label": "ไฟฟ้าดับ",
+      "options": {
+        "1": {
+          "label": "ด่วน"
+        },
+        "2": {
+          "label": "14 - 30 วัน"
+        },
+        "3": {
+          "label": "14 Days - 2 Months"
+        },
+        "4": {
+          "label": "14 Days - 6 Months"
+        },
+        "5": {
+          "label": "14 Days - 1 Year"
+        },
+        "6": {
+          "label": "14 Days - 5 Years"
+        },
+        "7": {
+          "label": "2 - 6 เดือน"
+        },
+        "8": {
+          "label": "6 - 12 เดือน"
+        },
+        "9": {
+          "label": "ปิดใช้งาน"
+        }
+      }
+    },
+    "AlarmDecay": {
+      "label": "Alarm Battery Decay",
+      "options": {
+        "1": {
+          "label": "ด่วน"
+        },
+        "2": {
+          "label": "0 - 30 วัน"
+        },
+        "3": {
+          "label": "0 - 2 เดือน"
+        },
+        "4": {
+          "label": "0 - 6 เดือน"
+        },
+        "5": {
+          "label": "0 - 1 ปี"
+        },
+        "6": {
+          "label": "0 - 5 ปี"
+        }
+      }
+    },
+    "WaterShutModifier": {
+      "label": "Water Shutoff Modifier"
+    },
+    "ElecShutModifier": {
+      "label": "Electricity Shutoff Modifier"
+    },
+    "AlarmDecayModifier": {
+      "label": "Alarm Decay Modifier"
+    },
+    "Temperature": {
+      "label": "อุณหภูมิ",
+      "options": {
+        "1": {
+          "label": "Very Cold"
+        },
+        "2": {
+          "label": "Cold"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "Hot"
+        },
+        "5": {
+          "label": "Very Hot"
+        }
+      }
+    },
+    "Rain": {
+      "label": "Rainfall",
+      "options": {
+        "1": {
+          "label": "Very Dry"
+        },
+        "2": {
+          "label": "Dry"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "Rainy"
+        },
+        "5": {
+          "label": "Very Rainy"
+        }
+      }
+    },
+    "ErosionSpeed": {
+      "label": "Erosion Speed",
+      "options": {
+        "1": {
+          "label": "Very Fast (20 Days)"
+        },
+        "2": {
+          "label": "Fast (50 Days)"
+        },
+        "3": {
+          "label": "Normal (100 Days)"
+        },
+        "4": {
+          "label": "Slow (200 Days)"
+        },
+        "5": {
+          "label": "Very Slow (500 Days)"
+        }
+      }
+    },
+    "ErosionDays": {
+      "label": "Custom Erosion Days"
+    },
+    "MaxFogIntensity": {
+      "label": "ความเข้มหมอกสูงสุด",
+      "options": {
+        "1": {
+          "label": "ปกติ"
+        },
+        "2": {
+          "label": "ปานกลาง"
+        },
+        "3": {
+          "label": "ต่ำ"
+        },
+        "4": {
+          "label": "ไม่มี"
+        }
+      }
+    },
+    "MaxRainFxIntensity": {
+      "label": "Max Rain FX ความเข้ม",
+      "options": {
+        "1": {
+          "label": "ปกติ"
+        },
+        "2": {
+          "label": "ปานกลาง"
+        },
+        "3": {
+          "label": "ต่ำ"
+        }
+      }
+    },
+    "EnableSnowOnGround": {
+      "label": "หิมะตกบนพื้น"
+    },
+    "NightDarkness": {
+      "label": "ความมืดยามค่ำคืน",
+      "options": {
+        "1": {
+          "label": "ดำมืด"
+        },
+        "2": {
+          "label": "มืด"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "สดใส"
+        }
+      }
+    },
+    "NightLength": {
+      "label": "ความยาวกลางคืน",
+      "options": {
+        "1": {
+          "label": "กลางคืนเสมอ"
+        },
+        "2": {
+          "label": "ยาว"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "สั้น"
+        },
+        "5": {
+          "label": "ทุกวัน"
+        }
+      }
+    },
+    "TimeSinceApo": {
+      "label": "เวลาตั้งแต่คัมภีร์ของศาสนาคริสต์",
+      "options": {
+        "1": {
+          "label": "0"
+        },
+        "2": {
+          "label": "1"
+        },
+        "3": {
+          "label": "2"
+        },
+        "4": {
+          "label": "3"
+        },
+        "5": {
+          "label": "4"
+        },
+        "6": {
+          "label": "5"
+        },
+        "7": {
+          "label": "6"
+        },
+        "8": {
+          "label": "7"
+        },
+        "9": {
+          "label": "8"
+        },
+        "10": {
+          "label": "9"
+        },
+        "11": {
+          "label": "10"
+        },
+        "12": {
+          "label": "11"
+        },
+        "13": {
+          "label": "12"
+        }
+      }
+    },
+    "FireSpread": {
+      "label": "ไฟแพร่กระจาย"
+    }
+  },
+  "survival": {
+    "StatsDecrease": {
+      "label": "สถิติลดลง",
+      "options": {
+        "1": {
+          "label": "เร็วมาก"
+        },
+        "2": {
+          "label": "เร็ว"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "ช้า"
+        },
+        "5": {
+          "label": "ช้ามาก"
+        }
+      }
+    },
+    "Nutrition": {
+      "label": "โภชนาการ"
+    },
+    "FoodRotSpeed": {
+      "label": "อาหารเน่าความเร็ว",
+      "options": {
+        "1": {
+          "label": "เร็วมาก"
+        },
+        "2": {
+          "label": "เร็ว"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "ช้า"
+        },
+        "5": {
+          "label": "ช้ามาก"
+        }
+      }
+    },
+    "FridgeFactor": {
+      "label": "มีประสิทธิภาพตู้เย็น",
+      "options": {
+        "1": {
+          "label": "ต่ำมาก"
+        },
+        "2": {
+          "label": "ต่ำ"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "สูง"
+        },
+        "5": {
+          "label": "สูงมาก"
+        },
+        "6": {
+          "label": "ไม่มีการสลายตัว"
+        }
+      }
+    },
+    "StarterKit": {
+      "label": "ชุดสตาร์ท"
+    },
+    "CharacterFreePoints": {
+      "label": "ฟรีตัวละคร"
+    },
+    "BoneFracture": {
+      "label": "กระดูกหัก"
+    },
+    "InjurySeverity": {
+      "label": "ความรุนแรงของการบาดเจ็บ",
+      "options": {
+        "1": {
+          "label": "ต่ำ"
+        },
+        "2": {
+          "label": "ปกติ"
+        },
+        "3": {
+          "label": "สูง"
+        }
+      }
+    },
+    "EndRegen": {
+      "label": "การกู้คืนความอดทน",
+      "options": {
+        "1": {
+          "label": "เร็วมาก"
+        },
+        "2": {
+          "label": "เร็ว"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "ช้า"
+        },
+        "5": {
+          "label": "ช้ามาก"
+        }
+      }
+    },
+    "HoursForCorpseRemoval": {
+      "label": "ชั่วโมงการกำจัดศพ"
+    },
+    "DecayingCorpseHealthImpact": {
+      "label": "ผลกระทบต่อสุขภาพศพ",
+      "options": {
+        "1": {
+          "label": "ไม่มี"
+        },
+        "2": {
+          "label": "ต่ำ"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "สูง"
+        },
+        "5": {
+          "label": "บ้า"
+        }
+      }
+    },
+    "ZombieHealthImpact": {
+      "label": "ผลกระทบด้านสุขภาพของซอมบี้"
+    },
+    "BloodLevel": {
+      "label": "ระดับเลือด",
+      "options": {
+        "1": {
+          "label": "ไม่มี"
+        },
+        "2": {
+          "label": "ต่ำ"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "สูง"
+        },
+        "5": {
+          "label": "อุลตร้ากอร์"
+        }
+      }
+    },
+    "ClothingDegradation": {
+      "label": "เสื้อผ้าเสื่อมสภาพ",
+      "options": {
+        "1": {
+          "label": "ปิดใช้งาน"
+        },
+        "2": {
+          "label": "ช้า"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "เร็ว"
+        }
+      }
+    },
+    "DaysForRottenFoodRemoval": {
+      "label": "วันกำจัดอาหารเน่าเสีย"
+    },
+    "AllClothesUnlocked": {
+      "label": "ปลดล็อคเสื้อผ้าทั้งหมด"
+    },
+    "EnableTaintedWaterText": {
+      "label": "คำเตือนน้ำเสีย"
+    },
+    "EnablePoisoning": {
+      "label": "เปิดใช้พิษ",
+      "options": {
+        "1": {
+          "label": "จริง"
+        },
+        "2": {
+          "label": "เท็จ"
+        },
+        "3": {
+          "label": "เฉพาะพิษของสารฟอกขาวเท่านั้นที่ปิดใช้งาน"
+        }
+      }
+    },
+    "MaggotSpawn": {
+      "label": "ตัวหนอน",
+      "options": {
+        "1": {
+          "label": "ในและรอบ ๆ ร่างกาย"
+        },
+        "2": {
+          "label": "ในร่างกายเท่านั้น"
+        },
+        "3": {
+          "label": "อย่า"
+        }
+      }
+    },
+    "MuscleStrainFactor": {
+      "label": "ปัจจัยความเครียดของกล้ามเนื้อ"
+    },
+    "DiscomfortFactor": {
+      "label": "ปัจจัยที่ทำให้ไม่สบาย"
+    },
+    "WoundInfectionFactor": {
+      "label": "แผลติดเชื้อ"
+    },
+    "NoBlackClothes": {
+      "label": "ไม่มีเสื้อผ้าสีดำ"
+    },
+    "EasyClimbing": {
+      "label": "ปีนง่าย"
+    },
+    "NegativeTraitsPenalty": {
+      "label": "บทลงโทษลักษณะเชิงลบ",
+      "options": {
+        "1": {
+          "label": "ไม่มี"
+        },
+        "2": {
+          "label": "โทษ 1 คะแนนสำหรับทุก 3 ลักษณะเชิงลบที่เลือก"
+        },
+        "3": {
+          "label": "โทษ 1 คะแนนสำหรับทุก 2 ลักษณะเชิงลบที่เลือก"
+        },
+        "4": {
+          "label": "บทลงโทษ 1 คะแนนสำหรับทุกลักษณะเชิงลบที่เลือกหลังจาก"
+        }
+      }
+    },
+    "MinutesPerPage": {
+      "label": "นาทีต่อหน้า"
+    },
+    "LiteratureCooldown": {
+      "label": "คูลดาวน์วรรณกรรม"
+    },
+    "LevelForMediaXPCutoff": {
+      "label": "Media XP Cutoff Level"
+    },
+    "LevelForDismantleXPCutoff": {
+      "label": "ถอดระดับตัด XP"
+    },
+    "BloodSplatLifespanDays": {
+      "label": "อายุขัยของเลือด"
+    },
+    "MetaKnowledge": {
+      "label": "Meta Knowledge",
+      "options": {
+        "1": {
+          "label": "เปิดเผยอย่างเต็มที่"
+        },
+        "2": {
+          "label": "แสดงเป็น ???"
+        },
+        "3": {
+          "label": "ซ่อนไว้อย่างสมบูรณ์"
+        }
+      }
+    },
+    "SeeNotLearntRecipe": {
+      "label": "ดูสูตรอาหาร"
+    },
+    "LightBulbLifespan": {
+      "label": "อายุการใช้งานหลอดไฟ"
+    },
+    "MaximumFireFuelHours": {
+      "label": "ชั่วโมงเชื้อเพลิงสูงสุด"
+    },
+    "Alarm": {
+      "label": "สัญญาณเตือนภัยบ้าน",
+      "options": {
+        "1": {
+          "label": "อย่า"
+        },
+        "2": {
+          "label": "หายากมาก"
+        },
+        "3": {
+          "label": "หายาก"
+        },
+        "4": {
+          "label": "บางครั้ง"
+        },
+        "5": {
+          "label": "บ่อยๆ"
+        },
+        "6": {
+          "label": "บ่อยมาก"
+        }
+      }
+    },
+    "LockedHouses": {
+      "label": "บ้านที่ถูกล็อค",
+      "options": {
+        "1": {
+          "label": "อย่า"
+        },
+        "2": {
+          "label": "หายากมาก"
+        },
+        "3": {
+          "label": "หายาก"
+        },
+        "4": {
+          "label": "บางครั้ง"
+        },
+        "5": {
+          "label": "บ่อยๆ"
+        },
+        "6": {
+          "label": "บ่อยมาก"
+        }
+      }
+    },
+    "Helicopter": {
+      "label": "Helicopter Events",
+      "options": {
+        "1": {
+          "label": "อย่า"
+        },
+        "2": {
+          "label": "ครั้งเดียว"
+        },
+        "3": {
+          "label": "บางครั้ง"
+        },
+        "4": {
+          "label": "บ่อยๆ"
+        }
+      }
+    },
+    "MetaEvent": {
+      "label": "เหตุการณ์เมตา",
+      "options": {
+        "1": {
+          "label": "อย่า"
+        },
+        "2": {
+          "label": "บางครั้ง"
+        },
+        "3": {
+          "label": "บ่อยๆ"
+        }
+      }
+    },
+    "SleepingEvent": {
+      "label": "เหตุการณ์การนอน",
+      "options": {
+        "1": {
+          "label": "อย่า"
+        },
+        "2": {
+          "label": "บางครั้ง"
+        },
+        "3": {
+          "label": "บ่อยๆ"
+        }
+      }
+    },
+    "NatureAbundance": {
+      "label": "ธรรมชาติอุดมสมบูรณ์",
+      "options": {
+        "1": {
+          "label": "ยากจนมาก"
+        },
+        "2": {
+          "label": "ยากจน"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "อุดมสมบูรณ์"
+        },
+        "5": {
+          "label": "อุดมสมบูรณ์มาก"
+        }
+      }
+    },
+    "FishAbundance": {
+      "label": "ปลาอุดมสมบูรณ์",
+      "options": {
+        "1": {
+          "label": "ยากจนมาก"
+        },
+        "2": {
+          "label": "ยากจน"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "อุดมสมบูรณ์"
+        },
+        "5": {
+          "label": "อุดมสมบูรณ์มาก"
+        }
+      }
+    },
+    "AnnotatedMapChance": {
+      "label": "โอกาสของแผนที่ที่มีคำอธิบายประกอบ",
+      "options": {
+        "1": {
+          "label": "อย่า"
+        },
+        "2": {
+          "label": "หายากมาก"
+        },
+        "3": {
+          "label": "หายาก"
+        },
+        "4": {
+          "label": "บางครั้ง"
+        },
+        "5": {
+          "label": "บ่อยๆ"
+        },
+        "6": {
+          "label": "บ่อยมาก"
+        }
+      }
+    },
+    "ConstructionBonusPoints": {
+      "label": "คะแนนโบนัสการก่อสร้าง"
+    },
+    "GeneratorSpawning": {
+      "label": "เครื่องกำเนิดไฟฟ้า",
+      "options": {
+        "1": {
+          "label": "ไม่มี (ไม่แนะนำ)"
+        },
+        "2": {
+          "label": "หายากมาก"
+        },
+        "3": {
+          "label": "หายากมาก"
+        },
+        "4": {
+          "label": "หายาก"
+        },
+        "5": {
+          "label": "ปกติ"
+        },
+        "6": {
+          "label": "สามัญ"
+        },
+        "7": {
+          "label": "อุดมสมบูรณ์"
+        }
+      }
+    },
+    "GeneratorFuelConsumption": {
+      "label": "เครื่องกำเนิดไฟฟ้าใช้เชื้อเพลิง"
+    },
+    "AllowExteriorGenerator": {
+      "label": "อนุญาตภายนอก"
+    },
+    "GeneratorTileRange": {
+      "label": "ช่วงกระเบื้องเครื่องกำเนิดไฟฟ้า"
+    },
+    "GeneratorVerticalPowerRange": {
+      "label": "เครื่องกำเนิดไฟฟ้า"
+    },
+    "CompostTime": {
+      "label": "เวลาปุ๋ยหมัก",
+      "options": {
+        "1": {
+          "label": "1 สัปดาห์"
+        },
+        "2": {
+          "label": "2 สัปดาห์"
+        },
+        "3": {
+          "label": "3 สัปดาห์"
+        },
+        "4": {
+          "label": "4 สัปดาห์"
+        },
+        "5": {
+          "label": "6 สัปดาห์"
+        },
+        "6": {
+          "label": "8 สัปดาห์"
+        },
+        "7": {
+          "label": "10 สัปดาห์"
+        },
+        "8": {
+          "label": "12 สัปดาห์"
+        }
+      }
+    },
+    "AttackBlockMovements": {
+      "label": "การเคลื่อนไหวของบล็อกโจมตี"
+    },
+    "WorldItemRemovalList": {
+      "label": "รายการลบรายการโลก"
+    },
+    "HoursForWorldItemRemoval": {
+      "label": "ชั่วโมงลบรายการโลก"
+    },
+    "ItemRemovalListBlacklistToggle": {
+      "label": "รายการลบบัญชีดำ"
+    }
+  },
+  "combat": {
+    "MultiHitZombies": {
+      "label": "ซอมบี้ตีหลาย"
+    },
+    "RearVulnerability": {
+      "label": "ช่องโหว่ด้านหลัง",
+      "options": {
+        "1": {
+          "label": "ต่ำ"
+        },
+        "2": {
+          "label": "ขนาดกลาง"
+        },
+        "3": {
+          "label": "สูง"
+        }
+      }
+    },
+    "FirearmUseDamageChance": {
+      "label": "อาวุธปืนใช้ความเสียหาย"
+    },
+    "FirearmNoiseMultiplier": {
+      "label": "ตัวคูณเสียงอาวุธปืน"
+    },
+    "FirearmJamMultiplier": {
+      "label": "อาวุธปืนแยม"
+    },
+    "FirearmMoodleMultiplier": {
+      "label": "ตัวคูณ Moodle Moodle"
+    },
+    "FirearmWeatherMultiplier": {
+      "label": "ตัวคูณสภาพอากาศ"
+    },
+    "FirearmHeadGearEffect": {
+      "label": "เอฟเฟ็กต์เกียร์หัวปืน"
+    }
+  },
+  "vehicles": {
+    "EnableVehicles": {
+      "label": "เปิดใช้งานยานพาหนะ"
+    },
+    "CarSpawnRate": {
+      "label": "อัตราการวางไข่ของรถ",
+      "options": {
+        "1": {
+          "label": "ไม่มี"
+        },
+        "2": {
+          "label": "ต่ำมาก"
+        },
+        "3": {
+          "label": "ต่ำ"
+        },
+        "4": {
+          "label": "ปกติ"
+        },
+        "5": {
+          "label": "สูง"
+        }
+      }
+    },
+    "VehicleEasyUse": {
+      "label": "รถใช้ง่าย"
+    },
+    "InitialGas": {
+      "label": "แก๊สรถยนต์",
+      "options": {
+        "1": {
+          "label": "ต่ำมาก"
+        },
+        "2": {
+          "label": "ต่ำ"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "สูง"
+        },
+        "5": {
+          "label": "สูงมาก"
+        },
+        "6": {
+          "label": "เต็ม"
+        }
+      }
+    },
+    "FuelStationGasInfinite": {
+      "label": "น้ำมันสถานีเติมน้ำมัน"
+    },
+    "FuelStationGasMin": {
+      "label": "สถานีเติมน้ำมันแก๊ส"
+    },
+    "FuelStationGasMax": {
+      "label": "สถานีเติมน้ำมัน น้ำมันสูงสุด"
+    },
+    "FuelStationGasEmptyChance": {
+      "label": "สถานีเติมน้ำมัน"
+    },
+    "LockedCar": {
+      "label": "ล็อครถโอกาส",
+      "options": {
+        "1": {
+          "label": "อย่า"
+        },
+        "2": {
+          "label": "หายากมาก"
+        },
+        "3": {
+          "label": "หายาก"
+        },
+        "4": {
+          "label": "บางครั้ง"
+        },
+        "5": {
+          "label": "บ่อยๆ"
+        },
+        "6": {
+          "label": "บ่อยมาก"
+        }
+      }
+    },
+    "CarGasConsumption": {
+      "label": "การบริโภคก๊าซ"
+    },
+    "CarGeneralCondition": {
+      "label": "รถสภาพทั่วไป",
+      "options": {
+        "1": {
+          "label": "ต่ำมาก"
+        },
+        "2": {
+          "label": "ต่ำ"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "สูง"
+        },
+        "5": {
+          "label": "สูงมาก"
+        }
+      }
+    },
+    "CarDamageOnImpact": {
+      "label": "รถเสียหายต่อแรงกระแทก",
+      "options": {
+        "1": {
+          "label": "ต่ำมาก"
+        },
+        "2": {
+          "label": "ต่ำ"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "สูง"
+        },
+        "5": {
+          "label": "สูงมาก"
+        }
+      }
+    },
+    "DamageToPlayerFromHitByACar": {
+      "label": "รถเสียหายต่อผู้เล่น",
+      "options": {
+        "1": {
+          "label": "ไม่มี"
+        },
+        "2": {
+          "label": "ต่ำ"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "สูง"
+        },
+        "5": {
+          "label": "สูงมาก"
+        }
+      }
+    },
+    "TrafficJam": {
+      "label": "รถติด"
+    },
+    "CarAlarm": {
+      "label": "รถปลุก",
+      "options": {
+        "1": {
+          "label": "อย่า"
+        },
+        "2": {
+          "label": "หายากมาก"
+        },
+        "3": {
+          "label": "หายาก"
+        },
+        "4": {
+          "label": "บางครั้ง"
+        },
+        "5": {
+          "label": "บ่อยๆ"
+        },
+        "6": {
+          "label": "บ่อยมาก"
+        }
+      }
+    },
+    "PlayerDamageFromCrash": {
+      "label": "เสียหายต่อผู้เล่น"
+    },
+    "SirenShutoffHours": {
+      "label": "ไซเรนชั่วโมงปิด"
+    },
+    "ChanceHasGas": {
+      "label": "มีโอกาสติดแก๊ส",
+      "options": {
+        "1": {
+          "label": "ต่ำ"
+        },
+        "2": {
+          "label": "ปกติ"
+        },
+        "3": {
+          "label": "สูง"
+        }
+      }
+    },
+    "RecentlySurvivorVehicles": {
+      "label": "ยานพาหนะผู้รอดชีวิตล่าสุด",
+      "options": {
+        "1": {
+          "label": "ไม่มี"
+        },
+        "2": {
+          "label": "ต่ำ"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "สูง"
+        }
+      }
+    },
+    "ZombieAttractionMultiplier": {
+      "label": "รถซอมบี้ดึงดูด"
+    },
+    "SirenEffectsZombies": {
+      "label": "ผลไซเรน"
+    }
+  },
+  "animals": {
+    "AnimalStatsModifier": {
+      "label": "ความเร็วสถิติสัตว์",
+      "options": {
+        "1": {
+          "label": "เร็วมาก"
+        },
+        "2": {
+          "label": "เร็วมาก"
+        },
+        "3": {
+          "label": "เร็ว"
+        },
+        "4": {
+          "label": "ปกติ"
+        },
+        "5": {
+          "label": "ช้า"
+        },
+        "6": {
+          "label": "ช้ามาก"
+        }
+      }
+    },
+    "AnimalMetaStatsModifier": {
+      "label": "สถิติเมตาดาต้าของสัตว์",
+      "options": {
+        "1": {
+          "label": "เร็วมาก"
+        },
+        "2": {
+          "label": "เร็วมาก"
+        },
+        "3": {
+          "label": "เร็ว"
+        },
+        "4": {
+          "label": "ปกติ"
+        },
+        "5": {
+          "label": "ช้า"
+        },
+        "6": {
+          "label": "ช้ามาก"
+        }
+      }
+    },
+    "AnimalPregnancyTime": {
+      "label": "ระยะเวลาการตั้งครรภ์ของสัตว์",
+      "options": {
+        "1": {
+          "label": "เร็วมาก"
+        },
+        "2": {
+          "label": "เร็วมาก"
+        },
+        "3": {
+          "label": "เร็ว"
+        },
+        "4": {
+          "label": "ปกติ"
+        },
+        "5": {
+          "label": "ช้า"
+        },
+        "6": {
+          "label": "ช้ามาก"
+        }
+      }
+    },
+    "AnimalAgeModifier": {
+      "label": "ความเร็วของสัตว์",
+      "options": {
+        "1": {
+          "label": "เร็วมาก"
+        },
+        "2": {
+          "label": "เร็วมาก"
+        },
+        "3": {
+          "label": "เร็ว"
+        },
+        "4": {
+          "label": "ปกติ"
+        },
+        "5": {
+          "label": "ช้า"
+        },
+        "6": {
+          "label": "ช้ามาก"
+        }
+      }
+    },
+    "AnimalMilkIncModifier": {
+      "label": "ความเร็วในการผลิตนม",
+      "options": {
+        "1": {
+          "label": "เร็วมาก"
+        },
+        "2": {
+          "label": "เร็วมาก"
+        },
+        "3": {
+          "label": "เร็ว"
+        },
+        "4": {
+          "label": "ปกติ"
+        },
+        "5": {
+          "label": "ช้า"
+        },
+        "6": {
+          "label": "ช้ามาก"
+        }
+      }
+    },
+    "AnimalWoolIncModifier": {
+      "label": "ความเร็วในการผลิตขนสัตว์",
+      "options": {
+        "1": {
+          "label": "เร็วมาก"
+        },
+        "2": {
+          "label": "เร็วมาก"
+        },
+        "3": {
+          "label": "เร็ว"
+        },
+        "4": {
+          "label": "ปกติ"
+        },
+        "5": {
+          "label": "ช้า"
+        },
+        "6": {
+          "label": "ช้ามาก"
+        }
+      }
+    },
+    "AnimalRanchChance": {
+      "label": "โอกาสฟาร์มสัตว์",
+      "options": {
+        "1": {
+          "label": "อย่า"
+        },
+        "2": {
+          "label": "หายากมาก"
+        },
+        "3": {
+          "label": "หายาก"
+        },
+        "4": {
+          "label": "บางครั้ง"
+        },
+        "5": {
+          "label": "บ่อยๆ"
+        },
+        "6": {
+          "label": "บ่อยมาก"
+        },
+        "7": {
+          "label": "เสมอ"
+        }
+      }
+    },
+    "AnimalGrassRegrowTime": {
+      "label": "เวลาปลูกหญ้า"
+    },
+    "AnimalMetaPredator": {
+      "label": "นักล่าเมตา"
+    },
+    "AnimalMatingSeason": {
+      "label": "ฤดูผสมพันธุ์"
+    },
+    "AnimalEggHatch": {
+      "label": "เวลาฟักไข่",
+      "options": {
+        "1": {
+          "label": "เร็วมาก"
+        },
+        "2": {
+          "label": "เร็วมาก"
+        },
+        "3": {
+          "label": "เร็ว"
+        },
+        "4": {
+          "label": "ปกติ"
+        },
+        "5": {
+          "label": "ช้า"
+        },
+        "6": {
+          "label": "ช้ามาก"
+        }
+      }
+    },
+    "AnimalSoundAttractZombies": {
+      "label": "เสียงสัตว์ดึงดูดซอมบี้"
+    },
+    "AnimalTrackChance": {
+      "label": "โอกาสติดตามสัตว์",
+      "options": {
+        "1": {
+          "label": "อย่า"
+        },
+        "2": {
+          "label": "หายากมาก"
+        },
+        "3": {
+          "label": "หายาก"
+        },
+        "4": {
+          "label": "บางครั้ง"
+        },
+        "5": {
+          "label": "บ่อยๆ"
+        },
+        "6": {
+          "label": "บ่อยมาก"
+        }
+      }
+    },
+    "AnimalPathChance": {
+      "label": "โอกาสทางสัตว์",
+      "options": {
+        "1": {
+          "label": "อย่า"
+        },
+        "2": {
+          "label": "หายากมาก"
+        },
+        "3": {
+          "label": "หายาก"
+        },
+        "4": {
+          "label": "บางครั้ง"
+        },
+        "5": {
+          "label": "บ่อยๆ"
+        },
+        "6": {
+          "label": "บ่อยมาก"
+        }
+      }
+    },
+    "MaximumRatIndex": {
+      "label": "ดัชนีหนูสูงสุด"
+    },
+    "DaysUntilMaximumRatIndex": {
+      "label": "วันจนถึงดัชนีหนูสูงสุด"
+    },
+    "Farming": {
+      "label": "ความเร็วในการทำฟาร์ม (Legacy)",
+      "options": {
+        "1": {
+          "label": "เร็วมาก"
+        },
+        "2": {
+          "label": "เร็ว"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "ช้า"
+        },
+        "5": {
+          "label": "ช้ามาก"
+        }
+      }
+    },
+    "PlantResilience": {
+      "label": "ความยืดหยุ่นของพืช",
+      "options": {
+        "1": {
+          "label": "สูงมาก"
+        },
+        "2": {
+          "label": "สูง"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "ต่ำ"
+        },
+        "5": {
+          "label": "ต่ำมาก"
+        }
+      }
+    },
+    "PlantAbundance": {
+      "label": "ความอุดมสมบูรณ์ของพืช",
+      "options": {
+        "1": {
+          "label": "ยากจนมาก"
+        },
+        "2": {
+          "label": "ยากจน"
+        },
+        "3": {
+          "label": "ปกติ"
+        },
+        "4": {
+          "label": "อุดมสมบูรณ์"
+        },
+        "5": {
+          "label": "อุดมสมบูรณ์มาก"
+        }
+      }
+    },
+    "KillInsideCrops": {
+      "label": "ฆ่าพืชผลในร่ม"
+    },
+    "PlantGrowingSeasons": {
+      "label": "ฤดูปลูกพืช"
+    },
+    "PlaceDirtAboveground": {
+      "label": "วางสิ่งสกปรกเหนือพื้นดิน"
+    },
+    "FarmingSpeedNew": {
+      "label": "ความเร็วในการทำนา"
+    },
+    "FarmingAmountNew": {
+      "label": "ปริมาณการทำฟาร์ม"
+    },
+    "ClayLakeChance": {
+      "label": "Clay Lake Chance"
+    },
+    "ClayRiverChance": {
+      "label": "Clay River Chance"
+    }
+  },
+  "world": {
+    "SurvivorHouseChance": {
+      "label": "Survivor House Chance",
+      "options": {
+        "1": {
+          "label": "อย่า"
+        },
+        "2": {
+          "label": "หายากมาก"
+        },
+        "3": {
+          "label": "หายาก"
+        },
+        "4": {
+          "label": "บางครั้ง"
+        },
+        "5": {
+          "label": "บ่อยๆ"
+        },
+        "6": {
+          "label": "บ่อยมาก"
+        },
+        "7": {
+          "label": "พยายามเสมอ"
+        }
+      }
+    },
+    "VehicleStoryChance": {
+      "label": "โอกาสเรื่องรถ",
+      "options": {
+        "1": {
+          "label": "อย่า"
+        },
+        "2": {
+          "label": "หายากมาก"
+        },
+        "3": {
+          "label": "หายาก"
+        },
+        "4": {
+          "label": "บางครั้ง"
+        },
+        "5": {
+          "label": "บ่อยๆ"
+        },
+        "6": {
+          "label": "บ่อยมาก"
+        },
+        "7": {
+          "label": "พยายามเสมอ"
+        }
+      }
+    },
+    "ZoneStoryChance": {
+      "label": "Zone Story Chance",
+      "options": {
+        "1": {
+          "label": "อย่า"
+        },
+        "2": {
+          "label": "หายากมาก"
+        },
+        "3": {
+          "label": "หายาก"
+        },
+        "4": {
+          "label": "บางครั้ง"
+        },
+        "5": {
+          "label": "บ่อยๆ"
+        },
+        "6": {
+          "label": "บ่อยมาก"
+        },
+        "7": {
+          "label": "พยายามเสมอ"
+        }
+      }
+    }
+  },
+  "zombieLore": {
+    "Speed": {
+      "label": "Zombie Speed",
+      "options": {
+        "1": {
+          "label": "Sprinters"
+        },
+        "2": {
+          "label": "Fast Shamblers"
+        },
+        "3": {
+          "label": "Shamblers"
+        },
+        "4": {
+          "label": "Random"
+        }
+      }
+    },
+    "Strength": {
+      "label": "ความแข็งแรง",
+      "options": {
+        "1": {
+          "label": "Superhuman"
+        },
+        "2": {
+          "label": "ปกติ"
+        },
+        "3": {
+          "label": "อ่อนแอ"
+        },
+        "4": {
+          "label": "Random"
+        }
+      }
+    },
+    "Toughness": {
+      "label": "Toughness",
+      "options": {
+        "1": {
+          "label": "Tough"
+        },
+        "2": {
+          "label": "ปกติ"
+        },
+        "3": {
+          "label": "Fragile"
+        },
+        "4": {
+          "label": "Random"
+        }
+      }
+    },
+    "Transmission": {
+      "label": "Transmission",
+      "options": {
+        "1": {
+          "label": "Blood and Saliva"
+        },
+        "2": {
+          "label": "Saliva Only"
+        },
+        "3": {
+          "label": "Everyone's Infected"
+        },
+        "4": {
+          "label": "ไม่มี"
+        }
+      }
+    },
+    "Mortality": {
+      "label": "Infection Mortality",
+      "options": {
+        "1": {
+          "label": "ด่วน"
+        },
+        "2": {
+          "label": "0-30 Seconds"
+        },
+        "3": {
+          "label": "0-1 Minutes"
+        },
+        "4": {
+          "label": "0-12 Hours"
+        },
+        "5": {
+          "label": "2-3 Days"
+        },
+        "6": {
+          "label": "1-2 Weeks"
+        },
+        "7": {
+          "label": "อย่า"
+        }
+      }
+    },
+    "Cognition": {
+      "label": "Cognition",
+      "options": {
+        "1": {
+          "label": "Navigate and Use Doors"
+        },
+        "2": {
+          "label": "นำทาง"
+        },
+        "3": {
+          "label": "Basic Navigation"
+        },
+        "4": {
+          "label": "Random"
+        }
+      }
+    },
+    "Memory": {
+      "label": "หน่วยความจำ",
+      "options": {
+        "1": {
+          "label": "ยาว"
+        },
+        "2": {
+          "label": "ปกติ"
+        },
+        "3": {
+          "label": "สั้น"
+        },
+        "4": {
+          "label": "ไม่มี"
+        },
+        "5": {
+          "label": "Random"
+        },
+        "6": {
+          "label": "Random between Normal and None"
+        }
+      }
+    },
+    "Sight": {
+      "label": "สายตา",
+      "options": {
+        "1": {
+          "label": "นกอินทรี"
+        },
+        "2": {
+          "label": "ปกติ"
+        },
+        "3": {
+          "label": "ยากจน"
+        },
+        "4": {
+          "label": "Random"
+        },
+        "5": {
+          "label": "สุ่มระหว่างปกติและคนจน"
+        }
+      }
+    },
+    "Hearing": {
+      "label": "ได้ยิน",
+      "options": {
+        "1": {
+          "label": "Pinpoint"
+        },
+        "2": {
+          "label": "ปกติ"
+        },
+        "3": {
+          "label": "ยากจน"
+        },
+        "4": {
+          "label": "Random"
+        },
+        "5": {
+          "label": "สุ่มระหว่างปกติและคนจน"
+        }
+      }
+    },
+    "SpottedLogic": {
+      "label": "ระบบชิงทรัพย์ใหม่"
+    },
+    "ThumpNoChasing": {
+      "label": "โจมตีสิ่งแวดล้อม"
+    },
+    "ThumpOnConstruction": {
+      "label": "สร้างความเสียหาย"
+    },
+    "ActiveOnly": {
+      "label": "ผลความเร็วซอมบี้กลางวัน/กลางคืน",
+      "options": {
+        "1": {
+          "label": "ทั้ง"
+        },
+        "2": {
+          "label": "คืน"
+        },
+        "3": {
+          "label": "วัน"
+        }
+      }
+    },
+    "TriggerHouseAlarm": {
+      "label": "สัญญาณเตือนภัยบ้านผีดิบ"
+    },
+    "ZombiesDragDown": {
+      "label": "ซอมบี้ลากลงมา"
+    },
+    "ZombiesCrawlersDragDown": {
+      "label": "โปรแกรมรวบรวมข้อมูลลากลง"
+    },
+    "ZombiesFenceLunge": {
+      "label": "รั้ว"
+    },
+    "ZombiesArmorFactor": {
+      "label": "Zombies Armor Factor"
+    },
+    "ZombiesMaxDefense": {
+      "label": "ป้องกันเกราะซอมบี้สูงสุด"
+    },
+    "ChanceOfAttachedWeapon": {
+      "label": "โอกาสติดอาวุธ"
+    },
+    "ZombiesFallDamage": {
+      "label": "ตัวคูณความเสียหายของซอมบี้ตก"
+    },
+    "DisableFakeDead": {
+      "label": "การฟื้นฟูซอมบี้ตายปลอม",
+      "options": {
+        "1": {
+          "label": "ซอมบี้โลก"
+        },
+        "2": {
+          "label": "โลกและการต่อสู้ซอมบี้"
+        },
+        "3": {
+          "label": "อย่า"
+        }
+      }
+    },
+    "PlayerSpawnZombieRemoval": {
+      "label": "โซนวางไข่ชัดเจน",
+      "options": {
+        "1": {
+          "label": "ภายในอาคารและรอบ ๆ"
+        },
+        "2": {
+          "label": "ภายในอาคาร"
+        },
+        "3": {
+          "label": "ภายในห้อง"
+        },
+        "4": {
+          "label": "ซอมบี้สามารถวางไข่ได้ทุกที่"
+        }
+      }
+    },
+    "FenceThumpersRequired": {
+      "label": "ซอมบี้สร้างความเสียหายรั้ว"
+    },
+    "FenceDamageMultiplier": {
+      "label": "ตัวคูณความเสียหายรั้ว"
+    },
+    "DoorOpeningPercentage": {
+      "label": "สุ่มเปิดประตู"
+    },
+    "CrawlUnderVehicle": {
+      "label": "คลานใต้รถ",
+      "options": {
+        "1": {
+          "label": "โปรแกรมรวบรวมข้อมูลเท่านั้น"
+        },
+        "2": {
+          "label": "หายากมาก"
+        },
+        "3": {
+          "label": "หายาก"
+        },
+        "4": {
+          "label": "บางครั้ง"
+        },
+        "5": {
+          "label": "บ่อยๆ"
+        },
+        "6": {
+          "label": "บ่อยมาก"
+        },
+        "7": {
+          "label": "เสมอ"
+        }
+      }
+    },
+    "SprinterPercentage": {
+      "label": "สุ่มสปรินเตอร์"
+    },
+    "Reanimate": {
+      "label": "ฟื้นฟูเวลา",
+      "options": {
+        "1": {
+          "label": "ด่วน"
+        },
+        "2": {
+          "label": "0-30 Seconds"
+        },
+        "3": {
+          "label": "0-1 Minutes"
+        },
+        "4": {
+          "label": "0-12 Hours"
+        },
+        "5": {
+          "label": "2-3 Days"
+        },
+        "6": {
+          "label": "1-2 Weeks"
+        }
+      }
+    }
+  },
+  "zombiePopulation": {
+    "PopulationMultiplier": {
+      "label": "ตัวคูณประชากร"
+    },
+    "PopulationStartMultiplier": {
+      "label": "เริ่มคูณ"
+    },
+    "PopulationPeakMultiplier": {
+      "label": "ตัวคูณพีค"
+    },
+    "PopulationPeakDay": {
+      "label": "วันพีค"
+    },
+    "RespawnHours": {
+      "label": "ชั่วโมงเกิดใหม่"
+    },
+    "RespawnUnseenHours": {
+      "label": "ชั่วโมงที่มองไม่เห็น"
+    },
+    "RespawnMultiplier": {
+      "label": "ตัวคูณการเกิดใหม่"
+    },
+    "RedistributeHours": {
+      "label": "แจกชั่วโมง"
+    },
+    "FollowSoundDistance": {
+      "label": "ติดตามระยะเสียง"
+    },
+    "RallyGroupSize": {
+      "label": "ขนาดกลุ่มแรลลี่"
+    },
+    "RallyGroupSizeVariance": {
+      "label": "ความแปรปรวนของกลุ่มขนาดกลุ่มแรลลี่"
+    },
+    "RallyTravelDistance": {
+      "label": "ระยะการเดินทางแรลลี่"
+    },
+    "RallyGroupSeparation": {
+      "label": "การแยกกลุ่มแรลลี่"
+    },
+    "RallyGroupRadius": {
+      "label": "รัศมีกลุ่มแรลลี่"
+    },
+    "ZombiesCountBeforeDelete": {
+      "label": "นับซอมบี้ก่อนลบ"
+    }
+  },
+  "xpMultipliers": {
+    "Global": {
+      "label": "ตัวคูณ XP ทั่วโลก"
+    },
+    "GlobalToggle": {
+      "label": "ใช้ Global Multiplier สำหรับทุกทักษะ"
+    },
+    "Sprinting": {
+      "label": "การวิ่ง XP"
+    },
+    "Lightfoot": {
+      "label": "Lightfoot XP"
+    },
+    "Nimble": {
+      "label": "Nimble XP"
+    },
+    "Sneak": {
+      "label": "Sneaking XP"
+    },
+    "Axe": {
+      "label": "ขวาน XP"
+    },
+    "Blunt": {
+      "label": "ทื่อ XP"
+    },
+    "SmallBlade": {
+      "label": "ใบมีดขนาดเล็ก XP"
+    },
+    "LongBlade": {
+      "label": "ใบมีดยาว XP"
+    },
+    "SmallBlunt": {
+      "label": "xp ทื่อๆ เล็กๆ"
+    },
+    "Aiming": {
+      "label": "เล็ง XP"
+    },
+    "Reloading": {
+      "label": "กำลังโหลด XP"
+    },
+    "Fishing": {
+      "label": "ตกปลา XP"
+    },
+    "Trapping": {
+      "label": "การดักจับ XP"
+    },
+    "Woodwork": {
+      "label": "ช่างไม้ XP"
+    },
+    "Cooking": {
+      "label": "ทำอาหาร XP"
+    },
+    "Farming": {
+      "label": "การทำฟาร์ม XP"
+    },
+    "Doctor": {
+      "label": "ปฐมพยาบาล XP"
+    },
+    "Electricity": {
+      "label": "ไฟฟ้า XP"
+    },
+    "MetalWelding": {
+      "label": "XP งานโลหะ"
+    },
+    "Mechanics": {
+      "label": "กลศาสตร์ XP"
+    },
+    "Tailoring": {
+      "label": "ตัดเย็บเสื้อผ้า XP"
+    },
+    "Maintenance": {
+      "label": "การบำรุงรักษา XP"
+    },
+    "PlantScavenging": {
+      "label": "การหาอาหาร XP"
+    },
+    "Fitness": {
+      "label": "ฟิตเนส XP"
+    },
+    "Strength": {
+      "label": "ความแข็งแรง XP"
+    },
+    "FlintKnapping": {
+      "label": "knapping xp"
+    },
+    "Carving": {
+      "label": "แกะสลัก xp"
+    },
+    "Tracking": {
+      "label": "ติดตาม XP"
+    },
+    "Butchering": {
+      "label": "การฆ่าสัตว์ XP"
+    },
+    "Glassmaking": {
+      "label": "แก้ว XP"
+    },
+    "Husbandry": {
+      "label": "การเลี้ยงสัตว์ XP"
+    },
+    "Spear": {
+      "label": "หอก XP"
+    },
+    "Masonry": {
+      "label": "Masonry XP"
+    },
+    "Pottery": {
+      "label": "เครื่องปั้นดินเผา XP"
+    },
+    "Blacksmith": {
+      "label": "ช่างตีเหล็ก XP"
+    }
+  },
+  "map": {
+    "AllowMiniMap": {
+      "label": "อนุญาตมินิแผนที่"
+    },
+    "AllowWorldMap": {
+      "label": "อนุญาตแผนที่โลก"
+    },
+    "MapAllKnown": {
+      "label": "แผนที่ที่รู้จักทั้งหมด"
+    },
+    "MapNeedsLight": {
+      "label": "แผนที่ต้องการแสง"
+    }
+  },
+  "basement": {
+    "SpawnFrequency": {
+      "label": "ความถี่วางไข่ชั้นใต้ดิน",
+      "options": {
+        "1": {
+          "label": "อย่า"
+        },
+        "2": {
+          "label": "หายากมาก"
+        },
+        "3": {
+          "label": "หายาก"
+        },
+        "4": {
+          "label": "บางครั้ง"
+        },
+        "5": {
+          "label": "บ่อยๆ"
+        },
+        "6": {
+          "label": "บ่อยมาก"
+        },
+        "7": {
+          "label": "เสมอ"
+        }
+      }
+    }
+  }
+}

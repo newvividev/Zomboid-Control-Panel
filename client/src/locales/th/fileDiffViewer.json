@@ -1,0 +1,38 @@
+{
+  "overlapKindLabel": {
+    "lua-symbols": "ชื่อฟังก์ชัน/เหตุการณ์",
+    "lua-shadow": "สัญลักษณ์",
+    "script-defs": "สินค้า/สูตรอาหาร",
+    "clothing-items": "เสื้อผ้า",
+    "translation-keys": "translation keys"
+  },
+  "overlapKindShort": {
+    "lua-symbols": "symbol",
+    "lua-shadow": "symbol",
+    "script-defs": "definition",
+    "clothing-items": "item",
+    "translation-keys": "key"
+  },
+  "overlapClash_one": "{{count}} {{kind}} clash",
+  "overlapClash_other": "{{count}} {{kind}} clashes",
+  "overlapTooltip": "{{count}} overlapping {{label}}:\n{{items}}",
+  "moreItemsSuffix": "\n+{{count}} more",
+  "shadowedBadge": "shadowed",
+  "shadowedTooltip": "Both mods ship this Lua file but no symbol names overlap — the loser is fully shadowed but nothing fights for the same name.",
+  "winnerTooltip": "{{winner}} wins (loaded last) — {{loser}}'s version is ignored",
+  "fileTypeTooltip": "File type: {{category}}",
+  "failedToLoadDiff": "Failed to load diff",
+  "retry": "พยายามใหม่",
+  "retryFileComparisonAria": "Retry file comparison",
+  "overlappingHeader": "Overlapping {{label}} ({{count}})",
+  "moreItems": "+{{count}} เพิ่มเติม",
+  "translationKeysNote": "Translation files merge across mods — only these specific keys actually clash. Other keys in the diff coexist fine.",
+  "comparingFiles": "Comparing files...",
+  "linesCount": "({{count}} lines)",
+  "showMoreSections_one": "Show {{count}} more section...",
+  "showMoreSections_other": "Show {{count}} more sections...",
+  "imageComparison": "Image comparison",
+  "tooLargeToPreview": "Too large to preview",
+  "fileTooLargeInline": "File too large to compare inline",
+  "binaryFileInline": "ไฟล์ไบนารี — ไม่สามารถแสดงการเปรียบเทียบแบบอินไลน์"
+}

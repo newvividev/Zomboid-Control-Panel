@@ -1,0 +1,276 @@
+{
+  "sectionTitle": "วิธีการ PanelBridge",
+  "appliesTo": "Applies to {{server}}. To change another server, make it active on the Servers page.",
+  "serverChangedTitle": "เปลี่ยนเซิร์ฟเวอร์ที่ใช้งานอยู่",
+  "serverChangedBody": "The open PanelBridge dialog was for the previous server, so it was closed.",
+  "current": "ปัจจุบัน",
+  "recommended": "แนะนำ",
+  "preview": "ดูก่อนการแสดงภาพยนตร์",
+  "testOverride": "รายการทดสอบ",
+  "loading": "กำลังตรวจสอบวิธีการติดตั้ง PanelBridge…",
+  "loadFailed": "ไม่สามารถโหลดวิธีการติดตั้ง PanelBridge",
+  "unexpectedResponse": "แผงตอบกลับที่ไม่คาดคิด โหลดหน้าใหม่และอัปเดตแผงหากยังคงเกิดขึ้น",
+  "refreshFailed": "ไม่สามารถรีเฟรชสถานะนี้ได้ สิ่งที่แสดงอาจล้าสมัย",
+  "retry": "ลองอีกครั้ง",
+  "needsServerControl": "การเริ่มต้นหรือรีสตาร์ตเซิร์ฟเวอร์ต้องใช้สิทธิ์ server.control ซึ่งบทบาทนี้ไม่มี",
+  "pro": "ความได้เปรียบ",
+  "con": "อุปสรรค",
+  "local": {
+    "title": "ติดตั้งโดยแผง",
+    "lead": "แผงสำเนา PanelBridge ลงในโฟลเดอร์เกมของเซิร์ฟเวอร์นี้และคอยอัพเดทให้ทันสมัยก่อนเริ่มทุกครั้ง",
+    "pro1": "ทำงานกับเซิร์ฟเวอร์ที่เปิดใช้โดยไม่มี Steam",
+    "pro2": "การอัปเดตมาพร้อมการอัปเดตแผง ผู้เล่นดาวน์โหลดอะไร",
+    "con1": "Players can only join while the Lua integrity check (DoLuaChecksum) is off.",
+    "con2": "Hosted and SFTP servers need a manual re-upload after each panel update."
+  },
+  "workshop": {
+    "title": "Steam Workshop",
+    "lead": "The server downloads PanelBridge from the Steam Workshop when it starts. Players get it when they join.",
+    "pro1": "ให้คุณเปิดการตรวจสอบความสมบูรณ์ของ Lua อีกครั้ง",
+    "pro2": "เซิร์ฟเวอร์ที่โฮสต์ไม่จำเป็นต้องอัปโหลดไฟล์ มีเพียงสองรายการในการตั้งค่าเซิร์ฟเวอร์",
+    "con1": "เซิร์ฟเวอร์ต้องทำงานในโหมด Steam (Build 42)",
+    "con2": "หลังจากอัพเดตแต่ละ PanelBridge ในเวิร์กชอป ผู้เล่นใหม่จะไม่สามารถเข้าร่วมได้จนกว่าเซิร์ฟเวอร์จะรีสตาร์ต",
+    "con3": "หาก Steam ไม่สามารถส่ง PanelBridge เซิร์ฟเวอร์จะไม่เริ่มทำงาน คุณสามารถเปลี่ยนกลับมาที่นี่ได้ตลอดเวลา",
+    "players": "Players see “Zomboid Control Panel Bridge” in the server's mod list and install it with one click when they join."
+  },
+  "security": {
+    "sentence": "เปิดการตรวจสอบความสมบูรณ์ของ LUA อีกครั้ง: ผู้เล่นที่ไฟล์ LUA สคริปต์หรือแอนิเมชั่นแตกต่างจากเซิร์ฟเวอร์จะถูกปฏิเสธ ไม่หยุดไคลเอนต์เกมที่แก้ไข และบัญชีผู้ดูแลระบบจะข้ามการตรวจสอบนี้"
+  },
+  "checksumOff": {
+    "title": "การตรวจสอบความสมบูรณ์ของ Lua ปิดอยู่",
+    "body": "ด้วยบริดจ์ที่ติดตั้งแบบแผงควบคุม จะต้องปิด ดังนั้นเซิร์ฟเวอร์นี้จึงไม่สามารถเปรียบเทียบไฟล์ Lua สคริปต์และแอนิเมชั่นของผู้เล่นได้ และโปรแกรมเล่นที่มีไฟล์ LUA ที่แก้ไขแล้วสามารถเข้าร่วมได้ Steam Workshop การจัดส่งช่วยให้คุณเปิดการตรวจสอบอีกครั้ง"
+  },
+  "playersBlocked": {
+    "title": "ผู้เล่นไม่สามารถเข้าร่วมเซิร์ฟเวอร์นี้ได้ในขณะนี้",
+    "body": "The Lua integrity check (DoLuaChecksum) is on, and the panel-installed PanelBridge adds server-side Lua files players don't have. Turn the check off, or switch to Steam Workshop delivery.",
+    "turnOff": "ปิดเช็ค"
+  },
+  "unavailable": {
+    "notPublished": "Not available yet: the PanelBridge Workshop item hasn't been published, so this panel version doesn't know its ID. A panel update will turn this on.",
+    "idInvalid": "รหัสรายการเวิร์กชอปของแผงนี้ไม่ถูกต้อง ติดตั้งใหม่หรืออัปเดตแผง",
+    "noSteam": "เซิร์ฟเวอร์นี้เปิดตัวโดยไม่มี Steam (GOG/LAN) รายการเวิร์กชอปไม่สามารถดาวน์โหลดในโหมดนั้นได้",
+    "noSteamShared": "This server or one that shares its game folder ({{servers}}) launches without Steam (GOG/LAN). Workshop items can't download in that mode.",
+    "gameVersionUnsupported": "The PanelBridge Workshop item is for Build 42. This server reports {{version}}.",
+    "iniNotFound": "เริ่มเซิร์ฟเวอร์หนึ่งครั้งเพื่อให้สร้างไฟล์การตั้งค่า จากนั้นเปลี่ยน",
+    "iniDuplicateKeys": "The settings file has Mods= or WorkshopItems= twice. Fix it in Server Configuration › Server Settings (Raw) first.",
+    "sameMethod": "เซิร์ฟเวอร์นี้ใช้วิธีนี้แล้ว"
+  },
+  "warn": {
+    "serverRunning": "มีผลเมื่อเซิร์ฟเวอร์รีสตาร์ต",
+    "customLauncher": "This server uses its own launch script. If that script starts the server without Steam (no -Dzomboid.steam=1 on its java line, or -nosteam), PanelBridge won't download.",
+    "customLauncherShared": "This server or one that shares its game folder ({{servers}}) uses its own launch script. If that script starts the server without Steam (no -Dzomboid.steam=1 on its java line, or -nosteam), PanelBridge won't download.",
+    "steamFlagMissing": "This server's launch script doesn't pass -Dzomboid.steam=1 to Java, so the server runs without Steam and PanelBridge won't download. Add it to the script's java line first.",
+    "steamFlagMissingShared": "This server or one that shares its game folder ({{servers}}) has a launch script that doesn't pass -Dzomboid.steam=1 to Java, so that server runs without Steam and PanelBridge won't download. Add it to the script's java line first.",
+    "sharedInstall": "เซิร์ฟเวอร์ที่ใช้ร่วมกันสลับโฟลเดอร์เกมนี้ด้วย: {{servers}}.",
+    "gameVersionUnknown": "แผงควบคุมยังไม่สามารถยืนยันได้ว่าเซิร์ฟเวอร์นี้ทำงาน Build 42 เชื่อมต่อ PanelBridge ครั้งเดียวหรือตรวจสอบให้แน่ใจ",
+    "previewItem": "ดูตัวอย่าง: ยังไม่ได้ตรวจสอบบนเซิร์ฟเวอร์สดโดยผู้ดูแล",
+    "envOverride": "การทดสอบการแทนที่รายการทดสอบ (PANEL_BRIDGE_WORKSHOP_ID)",
+    "siblingIniMissing": "เซิร์ฟเวอร์ที่แชร์โฟลเดอร์เกมนี้ยังไม่มีไฟล์การตั้งค่า แผงเพิ่มรายการในครั้งต่อไปที่เริ่มเซิร์ฟเวอร์นั้น",
+    "unrecognizedLooseFile": "A PanelBridge file in the game folder wasn't written by this panel. It's moved out too and kept in the panel's data folder.",
+    "checksumWillBeTurnedOff": "การตรวจสอบความสมบูรณ์ของ LUA จะถูกปิด: ผู้เล่นไม่สามารถเข้าร่วมกับบริดจ์ที่ติดตั้งแผงในขณะที่เปิดอยู่"
+  },
+  "state": {
+    "local-ok": {
+      "title": "ติดตั้งในโฟลเดอร์เกม",
+      "body": "Installed by the panel: v{{version}}.",
+      "bodyNoVersion": "ติดตั้งโดยแผง",
+      "titleGuided": "PanelBridge is reporting in",
+      "bodyGuided": "PanelBridge v{{version}} is running on this server.",
+      "bodyGuidedNoVersion": "PanelBridgeกำลังทำงานบนเซิร์ฟเวอร์นี้",
+      "restartToLoad": "The running server still reports v{{running}}. It loads v{{version}} when it restarts."
+    },
+    "local-update-pending": {
+      "title": "อัพเดทรออยู่",
+      "body": "The game folder has an older PanelBridge than this panel's. Update it now, or let the next start copy it in (only while “Keep the panel-installed PanelBridge up to date” is on)."
+    },
+    "local-newer": {
+      "title": "ใหม่กว่าแผงนี้",
+      "body": "The game folder has a newer PanelBridge than the v{{version}} this panel ships. The panel leaves it as it is; update the panel so the two match.",
+      "bodyNoVersion": "The game folder has a newer PanelBridge than the one this panel ships. The panel leaves it as it is; update the panel so the two match."
+    },
+    "local-not-installed": {
+      "title": "ไม่ได้ติดตั้ง",
+      "body": "PanelBridge isn't installed in this game folder yet."
+    },
+    "local-unverified": {
+      "title": "ยังไม่ยืนยัน",
+      "body": "PanelBridge hasn't reported in from this server yet. Copy PanelBridge.lua to the server with the setup steps on this tab (or your host's file manager), then restart the server."
+    },
+    "local-workshop-loaded": {
+      "title": "โหลดจาก Steam Workshop",
+      "body": "This server loads PanelBridge from the Steam Workshop, but it's set to panel-installed.",
+      "manualHint": "To keep the panel-installed bridge instead, remove <code>{{modId}}</code> from <code>Mods=</code> and the PanelBridge item ID from <code>WorkshopItems=</code> in the server's settings file (Server Configuration › Server Settings), then restart the server."
+    },
+    "workshop-restart-needed": {
+      "title": "จำเป็นต้องรีสตาร์ต",
+      "body": "มีผลในการเริ่มต้นครั้งต่อไป เซิร์ฟเวอร์ดาวน์โหลดประมาณ 430 KB จาก Steam"
+    },
+    "workshop-waiting": {
+      "title": "เซิฟเวอร์เริ่มแล้ว",
+      "body": "รอ PanelBridgeรายงาน…"
+    },
+    "workshop-confirmed": {
+      "title": "ยืนยันแล้ว",
+      "body": "Loaded from the Steam Workshop: v{{version}}.",
+      "bodyNoVersion": "Loaded from the Steam Workshop."
+    },
+    "workshop-not-loaded": {
+      "title": "ไม่ได้โหลดจากเวิร์กช็อป",
+      "body": "The server started, but PanelBridge didn't load from the Workshop."
+    },
+    "workshop-stopped": {
+      "title": "เซิร์ฟเวอร์หยุด",
+      "body": "The server is stopped. PanelBridge downloads from the Workshop when it starts."
+    },
+    "workshop-start-failed": {
+      "title": "เซิร์ฟเวอร์ไม่เริ่มทำงาน",
+      "body": "The server stopped while getting PanelBridge from the Steam Workshop.",
+      "bodySteamUnreachable": "The server couldn't connect to Steam and stopped before downloading anything. Any server in Steam mode stops this way, however PanelBridge is installed."
+    },
+    "workshop-id-unknown": {
+      "title": "ไม่ทราบรายการเวิร์กชอป",
+      "body": "This panel version doesn't know the PanelBridge Workshop item ID."
+    },
+    "causes": {
+      "notLoaded": "Possible causes: the settings were changed outside the panel (restarting from the panel adds the entries back), the server was launched without Steam (Java needs -Dzomboid.steam=1), or another mod ships media/lua/server/PanelBridge.lua.",
+      "startFailed": "สาเหตุที่เป็นไปได้: ไอน้ำหยุดทำงานหรือถูกบล็อก หรือรายการเวิร์กช็อปถูกซ่อนหรือลบออก",
+      "steamUnreachable": "สาเหตุที่เป็นไปได้: ไอน้ำหยุดทำงาน หรือปัญหาไฟร์วอลล์ พร็อกซี หรือเครือข่ายบล็อกเครื่องที่รันเซิร์ฟเวอร์ เริ่มต้นใหม่อีกครั้งเมื่อถึงไอน้ำได้แล้ว"
+    },
+    "evidence": "จากบันทึกคอนโซลของเซิร์ฟเวอร์:",
+    "restartAfterLocalSwitch": "The switch to panel-installed takes effect when the server restarts. Until then, it keeps running the PanelBridge it loaded at start."
+  },
+  "banner": {
+    "steamUnavailable": "Steam reports the PanelBridge Workshop item as unavailable. The server won't start until it's back or you switch to panel-installed.",
+    "workshopItemModified": "The PanelBridge {{version}} files the server downloaded from the Steam Workshop don't match what was published for that version (folder: {{folder}}). The Workshop item or the downloaded files may have been changed. Until you've checked, switch to panel-installed, which uses the copy that ships with the panel.",
+    "steamModeOff": "This server runs without Steam, so it can't download PanelBridge from the Workshop. The game turns Steam on only when Java starts with -Dzomboid.steam=1 and the server isn't started with -nosteam: add -Dzomboid.steam=1 to the java line of this server's launch script or start command, remove -nosteam if it's there, then restart the server.",
+    "steamListingHidden": "Steam's public Workshop page doesn't show the PanelBridge item right now. This can happen while Steam reviews a new or updated item, or for an unlisted one, and servers can still download it. If a start fails because of it, this page will say so.",
+    "autoRestartOn": "PanelBridge updates restart this server automatically (Settings › Mods & Workshop).",
+    "autoRestartOff": "หลังจากอัปเดตแต่ละครั้ง PanelBridge ผู้เล่นใหม่จะเข้าร่วมไม่ได้จนกว่าคุณจะรีสตาร์ต เปิดการรีสตาร์ตอัตโนมัติในการตั้งค่า › Mods & Workshop",
+    "leftovers": "เก่าPanelBridgeไฟล์ยังอยู่ในโฟลเดอร์เกม: {{files}}. ด้วยการตรวจสอบความสมบูรณ์ของ Lua ผู้เล่นจะถูกปฏิเสธ การเริ่มต้นหรือรีสตาร์ตเซิร์ฟเวอร์จากแผงควบคุมจะย้ายออก"
+  },
+  "action": {
+    "switchToWorkshop": "เปลี่ยนเป็น Steam Workshop",
+    "switchToLocal": "เปลี่ยนเป็นแผงติดตั้ง",
+    "switchToLocalAndStart": "เปลี่ยนเป็นแผงติดตั้งและเริ่ม",
+    "restartNow": "รีสตาร์ตทันที",
+    "startServer": "เริ่มเซิร์ฟเวอร์",
+    "installNow": "ติดตั้งตอนนี้",
+    "updateNow": "อัพเดทตอนนี้",
+    "copy": "คัดลอก",
+    "copied": "คัดลอกแล้ว",
+    "copyValueAria": "คัดลอก {{value}}",
+    "copyFailed": "คัดลอกไม่ได้ เลือกข้อความและคัดลอกด้วยตัวคุณเอง",
+    "restartWarningNote": "ผู้เล่นออนไลน์จะได้รับคำเตือน 5 นาทีก่อน",
+    "remoteLifecycleNote": "แผงควบคุมไม่สามารถเริ่มหรือรีสตาร์ตเซิร์ฟเวอร์ระยะไกลได้ ทำได้จากทุกที่ที่เซิร์ฟเวอร์โฮสต์"
+  },
+  "confirmRestart": {
+    "title": "Restart {{server}}?",
+    "playersOnline": "ผู้เล่นออนไลน์จะได้รับคำเตือน 5 นาที จากนั้นเซิร์ฟเวอร์จะรีสตาร์ต",
+    "nobodyOnline": "ไม่มีใครออนไลน์ ดังนั้นเซิร์ฟเวอร์จึงรีสตาร์ตทันที",
+    "playersUnknown": "แผงควบคุมไม่สามารถดูว่าใครออนไลน์อยู่ในขณะนี้ ดังนั้นผู้เล่นจะได้รับคำเตือน 5 นาทีก่อน จากนั้นเซิร์ฟเวอร์จะรีสตาร์ต",
+    "confirm": "รีสตาร์ต"
+  },
+  "dialog": {
+    "titleToWorkshop": "สวิตช์ {{server}} เป็น Steam Workshop จัดส่ง?",
+    "titleToLocal": "เปลี่ยน {{server}} เป็นการจัดส่งแบบติดตั้งโดยแผงหรือไม่?",
+    "intro": "แผงทำการเปลี่ยนแปลงเหล่านี้ตามลำดับนี้:",
+    "backupNote": "การสำรองข้อมูลของไฟล์การตั้งค่าแต่ละไฟล์จะถูกบันทึกไว้ก่อน",
+    "planning": "ดำเนินการเปลี่ยนแปลง…",
+    "planFailed": "ไม่สามารถเตรียมการเปลี่ยนแปลงได้",
+    "blockedTitle": "การเปลี่ยนแปลงนี้ไม่พร้อมใช้งานในขณะนี้",
+    "warningsTitle": "ก่อนที่คุณจะเปลี่ยน",
+    "staleNotice": "How PanelBridge is installed on this server changed since you opened this window. Review the updated steps.",
+    "serverChanged": "เซิร์ฟเวอร์ที่ใช้งานอยู่มีการเปลี่ยนแปลง ดังนั้นหน้าต่างนี้จึงถูกปิด",
+    "applyRestartPlayers": "เปลี่ยนและรีสตาร์ตทันที (ผู้เล่นจะได้รับคำเตือน 5 นาที)",
+    "applyRestartEmpty": "เปลี่ยนและรีสตาร์ตทันที",
+    "applyStart": "สลับและเริ่มเซิร์ฟเวอร์",
+    "applyOnly": "เปลี่ยน รีสตาร์ตในภายหลัง",
+    "cancel": "ยกเลิก"
+  },
+  "step": {
+    "iniAdd": "เพิ่ม <code>{{value}}</code>ถึง <code>{{iniKey}}=</code>ใน <code>{{file}}</code>",
+    "iniRemove": "<code>{{value}}</code>จาก <code>{{iniKey}}=</code>ใน <code>{{file}}</code>",
+    "iniSet": "Set <code>DoLuaChecksum=false</code> in <code>{{file}}</code> (required: with the panel-installed bridge, players can't join while it's on)",
+    "archiveFile": "ย้าย <code>{{file}}</code>ออกจากโฟลเดอร์เกม (เก็บไว้ในโฟลเดอร์ข้อมูลของแผง)",
+    "archiveFileUnrecognized": "ย้าย <code>{{file}}</code>ออกจากโฟลเดอร์เกม (เก็บไว้ในโฟลเดอร์ข้อมูลของแผง ไม่ได้เขียนโดยแผงนี้)",
+    "installFile": "คัดลอก PanelBridge V{{version}} เข้า <code>{{file}}</code>",
+    "installFileNoVersion": "คัดลอก PanelBridge เข้า <code>{{file}}</code>",
+    "recordMethodWorkshop": "หยุดคัดลอกPanelBridgeลงในโฟลเดอร์เกมนี้",
+    "recordMethodLocal": "คัดลอกPanelBridgeลงในโฟลเดอร์เกมนี้ก่อนเริ่มทุก"
+  },
+  "guided": {
+    "title": "ทำการเปลี่ยนแปลงเหล่านี้บนเซิร์ฟเวอร์",
+    "intro": "แผงควบคุมไม่สามารถเปลี่ยนไฟล์ของเซิร์ฟเวอร์นี้ได้ ทำการเปลี่ยนแปลงเหล่านี้ด้วยตัวจัดการไฟล์ของโฮสต์หรือบนเครื่องที่รันเซิร์ฟเวอร์โดยตรง:",
+    "iniFallback": "ไฟล์.iniของเซิร์ฟเวอร์",
+    "toWorkshop": {
+      "step1": "ใน <file>{{file}}</file>เพิ่ม <code>{{value}}</code> จนถึงจุดสิ้นสุดของ <code>mods=</code> สาย.",
+      "step2": "Add <code>{{value}}</code> to the end of <code>WorkshopItems=</code> (add the line if it's missing).",
+      "step3": "ลบไฟล์เหล่านี้ออกจากโฟลเดอร์เกมของเซิร์ฟเวอร์หากคุณอัปโหลด:",
+      "step4": "Make sure the server runs in Steam mode: not started with <code>-nosteam</code>, and with <code>-Dzomboid.steam=1</code> on its java line if you start Java yourself.",
+      "step5": "รีสตาร์ตเซิร์ฟเวอร์"
+    },
+    "toLocal": {
+      "step1": "In <file>{{file}}</file>, remove these PanelBridge entries from the <code>Mods=</code> and <code>WorkshopItems=</code> lines:",
+      "step2": "อัพโหลด <code>PanelBridge.lua</code>ถึง <code>Media/LUA/Server/</code> ในโฟลเดอร์เกมของเซิร์ฟเวอร์",
+      "step3": "Set <code>DoLuaChecksum=false</code> in <file>{{file}}</file>.",
+      "step4": "รีสตาร์ตเซิร์ฟเวอร์"
+    },
+    "keepChecksumOff": "Leave DoLuaChecksum=false until this page confirms the switch.",
+    "done": "ฉันได้ทำการเปลี่ยนแปลงเหล่านี้แล้ว"
+  },
+  "checksumOffer": {
+    "title": "เปิดการตรวจสอบความสมบูรณ์ของ Lua อีกครั้งหรือไม่",
+    "body": "PanelBridge now loads from the Steam Workshop, so the Lua integrity check can be turned back on.",
+    "ackNonAdmin": "ฉันจะทดสอบด้วยบัญชีผู้เล่นปกติ บัญชีผู้ดูแลระบบข้ามการตรวจสอบนี้ ดังนั้นผู้ดูแลระบบจึงไม่สามารถพิสูจน์ได้ว่าใช้งานได้",
+    "ackLinux": "Earlier game builds (41.77, 42.13–42.14) refused Windows and Mac players on Linux servers with this check on, even with identical files. It isn't confirmed fixed on this build. If players can't join, turn it off here.",
+    "ackLinuxGuided": "Earlier game builds (41.77, 42.13–42.14) refused Windows and Mac players on Linux servers with this check on, even with identical files. It isn't confirmed fixed on this build. If players can't join, set DoLuaChecksum=false in the server's .ini file again and restart the server.",
+    "ackRemoteFiles": "I deleted the PanelBridge files I uploaded to the server's game folder.",
+    "ackRequired": "ติ๊กทุกช่องด้านบนก่อน",
+    "turnOn": "เปิดการตรวจสอบความสมบูรณ์ของ Lua…",
+    "confirm": "เปิดเครื่อง",
+    "turnOff": "ปิดอีกครั้ง",
+    "isOn": "การตรวจสอบความสมบูรณ์ของ Lua เปิดอยู่",
+    "onUnconfirmedBody": "PanelBridge isn't confirmed to load from the Steam Workshop yet. If it still loads from the game folder, players can't join with this check on.",
+    "guidedInstructions": "Set DoLuaChecksum=true in the server's .ini file, then restart the server.",
+    "guidedTurnOffHint": "The panel can't read this server's settings file. If you turned the check on and players are refused, set DoLuaChecksum=false in the server's .ini file and restart the server.",
+    "openServerConfig": "เปิดการกำหนดค่าเซิร์ฟเวอร์ › การตั้งค่าเซิร์ฟเวอร์",
+    "needsServerFiles": "Changing DoLuaChecksum requires the serverfiles.manage permission, which this role doesn't have.",
+    "restartPrompt": "DoLuaChecksum=true is saved. It takes effect when the server restarts.",
+    "later": "ตอนหลัง",
+    "noLongerAvailable": "สถานะของเซิร์ฟเวอร์นี้เปลี่ยนไป จึงไม่เปิดการตรวจสอบ ตรวจสอบหน้านี้และลองอีกครั้ง",
+    "blockers": {
+      "notWorkshop": "ใช้ได้กับ Steam Workshop",
+      "notConfirmed": "รอจนกว่าหน้านี้จะยืนยัน PanelBridge โหลดจาก Steam Workshop",
+      "looseFilesPresent": "ไฟล์เก่า PanelBridge ยังคงอยู่ในโฟลเดอร์เกม เริ่มหรือรีสตาร์ตเซิร์ฟเวอร์จากแผงควบคุมเพื่อย้ายออกก่อน",
+      "alreadyOn": "การตรวจสอบความสมบูรณ์ของ Lua เปิดอยู่แล้ว"
+    }
+  },
+  "toast": {
+    "switchedToWorkshop": "{{server}}ได้รับ PanelBridge จาก Steam Workshop",
+    "switchedToLocal": "The panel now installs PanelBridge on {{server}}",
+    "guidedRecorded": "บันทึกไว้ หน้านี้ยืนยันการเปลี่ยนแปลงเมื่อ PanelBridge รายงานจาก {{server}}",
+    "switchFailed": "ไม่สามารถเปลี่ยนวิธีการติดตั้ง PanelBridge",
+    "notRestored": "แผงควบคุมไม่สามารถยกเลิกทุกการเปลี่ยนแปลงที่ได้ทำไปแล้ว ก่อนเริ่มเซิร์ฟเวอร์ ให้ตรวจสอบไฟล์การตั้งค่าในการกำหนดค่าเซิร์ฟเวอร์ › การตั้งค่าเซิร์ฟเวอร์ สำรองข้อมูลไว้ก่อนการเปลี่ยนแปลง",
+    "notRestoredFile": "Couldn't change {{fileName}}, and the panel couldn't undo every change it had already made. Before starting the server, check its settings file in Server Configuration › Server Settings; a backup of it was saved before the change.",
+    "lifecycleFailed": "เปลี่ยนแล้ว แต่เซิร์ฟเวอร์ไม่ได้เริ่มหรือรีสตาร์ต",
+    "lifecycleSkipped": "Switched, but the active server changed meanwhile, so {{server}} wasn't started or restarted.",
+    "installed": "PanelBridge อัพเดทในโฟลเดอร์เกม",
+    "installFailed": "ไม่สามารถคัดลอกPanelBridgeลงในโฟลเดอร์เกม",
+    "installStillRunning": "PanelBridge ยังคงติดตั้งอยู่",
+    "checksumOn": "DoLuaChecksum=true saved",
+    "checksumOff": "DoLuaChecksum=false saved. Restart the server to apply it.",
+    "checksumFailed": "Couldn't change DoLuaChecksum",
+    "restartStarted": "รีสตาร์ตที่ร้องขอ",
+    "startStarted": "เริ่มร้องขอ",
+    "actionFailed": "ไม่สามารถดำเนินการนั้นให้เสร็จสิ้นได้",
+    "restartSkipped": "{{server}}ไม่ใช่เซิร์ฟเวอร์ที่ใช้งานอยู่อีกต่อไป ดังนั้นจึงไม่มีการรีสตาร์ตใดๆ"
+  },
+  "setupNote": {
+    "workshop": "This server gets PanelBridge from the Steam Workshop, so there's nothing to upload. Keep DoLuaChecksum=false until “How PanelBridge is installed” above confirms the switch.",
+    "waitingWorkshop": "The panel is ready. When the PZ server starts, it downloads PanelBridge from the Steam Workshop and reports in once the world has loaded. See “How PanelBridge is installed” above."
+  },
+  "mods": {
+    "badge": "สะพานแผง",
+    "badgeTooltip": "จัดการในการตั้งค่า › PanelBridge. เปลี่ยนเป็นแผงติดตั้งที่นั่นเพื่อลบออก"
+  }
+}

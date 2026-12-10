@@ -1,0 +1,13 @@
+{
+  "writesBlockedTitle": "الكتابة إلى اللوحة محظورة",
+  "writesBlockedMessage": "فشل في الكتابة إلى وحدة التخزين",
+  "saveVolumeCriticalTitle": "حجم الحفظ في حالة حرجة",
+  "saveVolumeWarningTitle": "تحذير بشأن حجم الحفظ",
+  "usedPercent": "المستخدم {{percent}}%",
+  "diagnostics": "التشخيص",
+  "dismiss": "تجاهل",
+  "dismissAria": "تجاهل تحذير التخزين",
+  "plainHttpTitle": "اللوحة مفتوحة على الإنترنت عبر HTTP غير مشفّر",
+  "plainHttpMessage": "تنتقل عمليات تسجيل الدخول والجلسات دون تشفير. ضع اللوحة خلف وكيل عكسي بـ HTTPS (اضبط TRUST_PROXY وHTTPS=true)، أو استخدم VPN أو نفق SSH، وأغلق المنفذ 3001 في جدار الحماية.",
+  "plainHttpDismissAria": "تجاهل تحذير HTTP"
+}

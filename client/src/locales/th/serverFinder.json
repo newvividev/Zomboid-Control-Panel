@@ -1,0 +1,109 @@
+{
+  "pageHeader": {
+    "title": "เซิร์ฟเวอร์สาธารณะ",
+    "description": "ค้นหาสาธารณะProject Zomboidรายชื่อเซิร์ฟเวอร์และคัดลอกที่อยู่เซิร์ฟเวอร์เพื่อเข้าร่วมอย่างรวดเร็ว",
+    "refreshList": "รายการรีเฟรช",
+    "reloadFromSteam": "โหลดซ้ำจาก Steam",
+    "reloadFromSteamTip": "รายการรีเฟรชจะแสดงผลลัพธ์จากแคชของแผงเองอีกครั้ง ซึ่งอาจมีอายุไม่เกินหนึ่งนาที โหลดซ้ำจาก Steam ถาม Steam โดยตรงเสมอ - ใช้มันหากคุณเพิ่งเปลี่ยนบางอย่างบนเซิร์ฟเวอร์ของคุณเองและยังไม่เห็นมันสะท้อนออกมา",
+    "refreshMenuAria": "วิธีเพิ่มเติมในการรีเฟรช"
+  },
+  "apiKeyWarning": {
+    "title": "คีย์ API ของ Steam หายไป",
+    "description": "เพิ่มคีย์ Steam API ของคุณในการตั้งค่าก่อนที่หน้านี้จะสามารถโหลดรายการเซิร์ฟเวอร์สาธารณะได้",
+    "step1": "ไปที่ <1>Steam API คีย์<2> (เปิดในแท็บใหม่)</2></1>",
+    "step2": "ไปที่ <1>Settings</1>และวางคีย์ API ของคุณในฟิลด์",
+    "step3": "คลิก \"บันทึกการตั้งค่า\" และรีเฟรชหน้านี้",
+    "action": "เพิ่มคีย์ในการตั้งค่า"
+  },
+  "stats": {
+    "totalServers": "เซิร์ฟเวอร์รวม",
+    "viaSteamApi": "ผ่าน Steam API",
+    "viaMasterServer": "ผ่านเซิร์ฟเวอร์หลัก",
+    "cachedSuffix": " · แคช",
+    "activeServers": "เซิร์ฟเวอร์ที่ใช้งาน",
+    "withPlayersOnline": "กับผู้เล่นออนไลน์",
+    "totalPlayers": "ผู้เล่นทั้งหมด",
+    "playingNow": "เล่นตอนนี้",
+    "showing": "การแสดง",
+    "filteredOf": "ของ {{count}} · กรองแล้ว",
+    "matchingFilters": "ตัวกรองที่ตรงกัน"
+  },
+  "searchFilters": {
+    "hideFilters": "ซ่อนตัวกรอง",
+    "showFilters": "แสดงตัวกรอง",
+    "searchPlaceholder": "ค้นหาตามชื่อ IP แผนที่ หรือคำหลัก...",
+    "searchAria": "ค้นหาเซิร์ฟเวอร์สาธารณะ",
+    "hideEmpty": "ซ่อนเซิร์ฟเวอร์ที่ว่างเปล่า",
+    "hideFull": "ซ่อนเซิร์ฟเวอร์แบบเต็ม",
+    "hidePrivate": "ซ่อนเซิร์ฟเวอร์ส่วนตัว",
+    "vacOnly": "VAC ปลอดภัยเท่านั้น",
+    "versionLabel": "เวอร์ชั่น:",
+    "allVersions": "ทุกรุ่น",
+    "sortName": "ชื่อ",
+    "sortPlayers": "ผู้เล่น",
+    "sortPing": "ping",
+    "sortMaxPlayers": "ผู้เล่นสูงสุด"
+  },
+  "error": {
+    "title": "ไม่สามารถโหลดเซิร์ฟเวอร์สาธารณะ",
+    "retry": "ลองอีกครั้ง"
+  },
+  "toasts": {
+    "loadedCachedTitle": "โหลดเซิร์ฟเวอร์ (แคช)",
+    "loadedTitle": "โหลดเซิร์ฟเวอร์แล้ว",
+    "loadedDesc_one": "พบ {{count}}เซิร์ฟเวอร์ที่มีผู้เล่น{{players}}ออนไลน์",
+    "loadedDesc_other": "พบเซิร์ฟเวอร์{{count}}ที่มีผู้เล่น{{players}}ออนไลน์",
+    "fetchFailedFallback": "ไม่สามารถดึงเซิร์ฟเวอร์",
+    "unknownError": "ข้อผิดพลาดที่ไม่รู้จัก",
+    "apiKeyMissing": "คีย์ API ของ Steam หายไป"
+  },
+  "serverList": {
+    "title": "รายชื่อเซิร์ฟเวอร์",
+    "description": "คัดลอกที่อยู่เพื่อเข้าร่วม หรือ ping เซิร์ฟเวอร์เพื่อตรวจสอบว่าคำตอบนั้น",
+    "loading": "กำลังโหลดเซิร์ฟเวอร์...",
+    "sortAria": "เรียงตาม {{label}}",
+    "sortAriaWithDirection": "{{label}}, {{direction}}",
+    "directionAscending": "จากน้อยไปมาก",
+    "directionDescending": "การลงมา"
+  },
+  "emptyState": {
+    "noServersTitle": "ไม่พบเซิร์ฟเวอร์สาธารณะ",
+    "noServersDesc": "ลองรีเฟรชรายการในอีกสักครู่",
+    "noServersDescUnreachable": "แผงควบคุมไม่สามารถเข้าถึงรายการเซิร์ฟเวอร์ได้เลย ตรวจสอบการเชื่อมต่อเครือข่ายของแผงควบคุม จากนั้นลองรีเฟรช",
+    "noServersDescNoneResponded": "รายการเซิร์ฟเวอร์กลับมา แต่ไม่มีเซิร์ฟเวอร์ใดตอบทันเวลา ซึ่งเป็นเรื่องปกติในการสแกนที่ไม่ว่าง ลองรีเฟรช",
+    "noServersDescGenuinelyEmpty": "รายการเซิร์ฟเวอร์ตอบและตอนนี้ว่างเปล่าจริงๆ ลองสดชื่นในชั่วขณะหนึ่ง",
+    "noApiKeyTitle": "คีย์ API ของ Steam หายไป",
+    "noApiKeyDesc": "เพิ่มคีย์ Steam API ของคุณในการตั้งค่าเพื่อโหลดรายการเซิร์ฟเวอร์ Project Zomboid",
+    "noMatchTitle": "ไม่มีเซิร์ฟเวอร์ที่ตรงกับตัวกรองของคุณ",
+    "noMatchDesc": "ลองปรับตัวกรองการค้นหาหรือรีเฟรชรายการเซิร์ฟเวอร์",
+    "clearFilters": "ล้างตัวกรองทั้งหมด"
+  },
+  "serverItem": {
+    "passwordProtected": "ป้องกันด้วยพาสเวิร์ด",
+    "vacSecured": "Vac ปลอดภัย",
+    "pingNa": "N/A",
+    "pingFailUnparseable": "เซิร์ฟเวอร์ตอบ แต่ในรูปแบบที่แผงไม่สามารถอ่านได้ — น่าจะเป็นเวอร์ชันหรือโปรโตคอลที่ไม่ตรงกัน มันทำงานและเข้าถึงได้",
+    "pingFailUnreachable": "เซิร์ฟเวอร์ไม่เคยตอบ ตรวจสอบว่ากำลังทำงาน พอร์ตถูกต้อง และไม่มีสิ่งใด (ไฟร์วอลล์ การตัดการเชื่อมต่อแบบเต็ม) ปิดกั้นการเชื่อมต่อ",
+    "pingMs": "{{ping}}MS",
+    "pingButton": "ping",
+    "connect": "ต่อ",
+    "connectTooltip": "เปิดเกมและเชื่อมต่อกับเซิร์ฟเวอร์",
+    "copyAddress": "สำเนาที่อยู่",
+    "copyAddressAria": "คัดลอกที่อยู่เซิร์ฟเวอร์ {{address}}",
+    "addressCopiedTitle": "Address copied",
+    "addressCopyFailedTitle": "Couldn't copy address"
+  },
+  "pagination": {
+    "showing": "Showing {{from}} - {{to}} of {{total}} servers",
+    "nav": "Server list pagination",
+    "first": "ครั้งแรก",
+    "prev": "Prev",
+    "next": "ถัดไป",
+    "last": "สุดท้าย",
+    "pageOf": "Page {{current}} of {{total}}",
+    "firstAria": "Go to first page",
+    "prevAria": "Go to previous page",
+    "nextAria": "Go to next page",
+    "lastAria": "Go to last page"
+  }
+}

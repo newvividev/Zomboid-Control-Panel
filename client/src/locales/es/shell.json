@@ -1,0 +1,214 @@
+{
+  "skipToContent": "Saltar al contenido",
+  "notFound": {
+    "title": "Página no encontrada",
+    "description": "La página solicitada no existe o ya no está disponible en esta versión del panel.",
+    "goDashboard": "Ir al tablero",
+    "openServers": "Abrir servidores"
+  },
+  "brand": {
+    "title": "Project Zomboid",
+    "subtitle": "Control Panel",
+    "shortTitle": "Zomboid",
+    "shortSubtitle": "Control Panel",
+    "documentTitle": "Zomboid Control Panel"
+  },
+  "nav": {
+    "ariaLabel": "Navegación principal",
+    "sidebarAriaLabel": "Barra lateral",
+    "dashboard": "Tablero",
+    "sections": {
+      "server": "Servidor",
+      "world": "Mundo",
+      "players": "Jugadores",
+      "panel": "Panel"
+    },
+    "items": {
+      "serverConsole": "Consola",
+      "onlinePlayers": "Jugadores",
+      "inGameChat": "Chat",
+      "eventsWeather": "Eventos y clima",
+      "worldMap": "Mapa del mundo",
+      "serverConfiguration": "Configuración",
+      "serverFiles": "Archivos",
+      "modManager": "Mods",
+      "templates": "Plantillas",
+      "scheduledTasks": "Programador",
+      "worldBackups": "Copias de seguridad",
+      "mapCleanup": "Limpieza del mapa",
+      "myServers": "Servidores",
+      "serverSetup": "Añadir un servidor",
+      "browsePublic": "Servidores públicos",
+      "discord": "Discord",
+      "panelSettings": "Ajustes",
+      "debugLogs": "Diagnóstico",
+      "leaderboard": "Clasificación"
+    },
+    "notAvailableRemote": "No disponible para servidores remotos (solo RCON)",
+    "localBadge": "Local",
+    "requiresServer": "Añade un servidor primero: esta página lo necesita para funcionar",
+    "noServerBanner": {
+      "title": "Aún no hay servidor",
+      "description": "La mayor parte del panel se desbloquea al añadir uno.",
+      "cta": "Añadir un servidor"
+    }
+  },
+  "mobileMenu": {
+    "open": "Abrir menú",
+    "close": "Cerrar menú"
+  },
+  "activeServer": {
+    "label": "Servidor activo",
+    "none": "Ningún servidor seleccionado",
+    "remoteBadge": "RM",
+    "remoteBadgeFull": "Remoto",
+    "remoteTitle": "Servidor remoto (solo RCON)",
+    "activeBadge": "Activo",
+    "addServer": "Añadir un servidor…",
+    "manageServers": "Administrar servidores",
+    "playersOnline_one": "{{count}} jugador conectado",
+    "playersOnline_other": "{{count}} jugadores conectados",
+    "statusRunning": "El servidor está en ejecución",
+    "statusStopped": "El servidor está detenido",
+    "statusTransitioning": "El servidor se está iniciando o deteniendo",
+    "statusUnresponsive": "El servidor se inició pero no responde",
+    "statusUnknown": "Estado del servidor desconocido",
+    "playersOnline_many": "{{count}} jugadores conectados"
+  },
+  "modBadge": {
+    "updatesAvailable_one": "{{count}} actualización de mod disponible",
+    "updatesAvailable_other": "{{count}} actualizaciones de mods disponibles",
+    "updatesAvailable_many": "{{count}} actualizaciones de mods disponibles"
+  },
+  "panelUpdateBadge": {
+    "titleWithVersion": "Actualización del panel disponible: v{{version}}",
+    "titleNoVersion": "Actualización del panel disponible",
+    "titleWithVersionOpenSettings": "Actualización del panel disponible: v{{version}}. Abre Ajustes.",
+    "titleNoVersionOpenSettings": "Actualización del panel disponible. Abre Ajustes.",
+    "update": "Actualizar"
+  },
+  "footer": {
+    "signOut": "Cerrar sesión",
+    "opensInNewTab": "(se abre en una pestaña nueva)",
+    "supportMeKofi": "Apóyame en Ko-fi",
+    "githubRepo": "Repositorio de GitHub (se abre en una pestaña nueva)",
+    "keyboardShortcuts": "Atajos de teclado",
+    "keyboardShortcutsTitle": "Atajos de teclado (?)",
+    "expandSidebar": "Expandir barra lateral",
+    "collapseSidebar": "Contraer barra lateral"
+  },
+  "serverListErrors": {
+    "listUnavailableTitle": "Lista de servidores no disponible",
+    "listUnavailableDesc": "El panel no pudo cargar los perfiles de servidor.",
+    "refreshFailedTitle": "Error al actualizar los servidores",
+    "refreshFailedDesc": "No se pudo actualizar la lista de servidores activos.",
+    "switchFailedTitle": "Error al cambiar",
+    "switchFailedDesc": "No se pudo establecer {{name}} como servidor activo."
+  },
+  "updateBanner": {
+    "label": "Actualización del servidor",
+    "newBuildOn": "Nueva compilación en la rama <b>{{branch}}</b>",
+    "dismiss": "Descartar",
+    "updateServer": "Actualizar servidor"
+  },
+  "panelStatus": {
+    "checking": "Contactando con el servicio del panel",
+    "online": "Servicio del panel en línea",
+    "unreachable": "Servicio del panel inaccesible"
+  },
+  "languageSwitcher": {
+    "label": "Idioma"
+  },
+  "authSession": {
+    "signOutFailedTitle": "El cierre de sesión no llegó al panel",
+    "signOutFailedDescription": "Sigues con la sesión iniciada en este navegador. Comprueba la conexión con el panel e inténtalo de nuevo.",
+    "statusCheckFailedTitle": "No se pudo comprobar el inicio de sesión",
+    "statusCheckFailedDescription": "El panel, o un proxy delante de él, no respondió a la comprobación de inicio de sesión. Espera un momento e inténtalo de nuevo.",
+    "retry": "Reintentar"
+  },
+  "connection": {
+    "reconnectedTitle": "Reconectado",
+    "reconnectedDescription": "Se restableció la conexión con el servidor",
+    "lostTitle": "Conexión perdida",
+    "lostDescription": "No se pudo reconectar automáticamente. Se volverá a intentar cuando esta pestaña esté visible o vuelva la red — o usa «Reintentar ahora» en el indicador de estado de la conexión.",
+    "serverClosed": "El servidor cerró la conexión",
+    "error": "Error de conexión",
+    "reconnectFailed": "No se pudo reconectar tras varios intentos"
+  },
+  "confirmDialog": {
+    "defaultTitle": "¿Estás seguro?",
+    "confirm": "Confirmar",
+    "cancel": "Cancelar"
+  },
+  "pageSkeleton": {
+    "defaultTitle": "Cargando la página",
+    "defaultDescription": "Preparando los datos y controles del panel.",
+    "labels": {
+      "dashboard": "Cargando el tablero",
+      "named": "Cargando {{title}}",
+      "list": "Cargando la página de lista",
+      "console": "Cargando la página de la consola",
+      "form": "Cargando la página de formulario",
+      "map": "Cargando la página del mapa",
+      "page": "Cargando la página"
+    }
+  },
+  "buildGate": {
+    "checking": "Comprobando la compatibilidad del panel",
+    "eyebrow": "Se requiere recuperar la actualización",
+    "title": "Las versiones del frontend y del backend no coinciden",
+    "description": "El panel se detuvo antes de inicializar la autenticación y las conexiones en vivo. Reinícialo con Start.bat para que el actualizador termine o revierta el paquete incompleto.",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "unknown": "desconocido",
+    "checkAgain": "Comprobar de nuevo"
+  },
+  "serverHeader": {
+    "more": "Más acciones para {{name}}"
+  },
+  "subNav": {
+    "unsaved": "cambios sin guardar"
+  },
+  "toolbar": {
+    "clearSearch": "Borrar la búsqueda"
+  },
+  "stepper": {
+    "ariaLabel": "Progreso",
+    "position": "Paso {{current}} de {{total}}",
+    "status": {
+      "done": "hecho",
+      "current": "paso actual",
+      "upcoming": "sin empezar",
+      "locked": "bloqueado"
+    }
+  },
+  "pageAlerts": {
+    "dismiss": "Descartar",
+    "showMore": "Mostrar {{count}} más",
+    "showFewer": "Mostrar menos"
+  },
+  "saveBar": {
+    "unsaved": "Cambios sin guardar",
+    "changeCount": "Cambios sin guardar: {{count}}",
+    "saving": "Guardando…",
+    "discard": "Descartar",
+    "save": "Guardar cambios"
+  },
+  "unsavedChanges": {
+    "title": "¿Salir sin guardar?",
+    "description": "Esta página tiene cambios que aún no se han guardado. Si sales ahora, se perderán.",
+    "leave": "Descartar y salir",
+    "stay": "Seguir editando"
+  },
+  "search": {
+    "label": "Buscar páginas y secciones",
+    "placeholder": "Buscar…"
+  },
+  "routes": {
+    "dashboardDescription": "Estado del servidor en vivo, jugadores y lo próximo que necesita tu atención."
+  },
+  "pageHeader": {
+    "breadcrumb": "Ruta de navegación"
+  },
+  "lifecycleBusy": { "title": "Un momento", "waitingForRcon": "{{server}} se está iniciando: esperando a que responda RCON.", "withServer": "{{operation}} de {{server}} en curso.", "noServer": "{{operation}} en curso.", "operations": {"start":"Inicio","stop":"Parada","forceStop":"Parada forzada","restart":"Reinicio","update":"Actualización","restore":"Restauración de copia de seguridad","wipe":"Borrado","delete":"Eliminación de archivos","template":"Aplicación de plantilla","profile":"Cambio de servidor","autoStart":"Inicio automático","bridge":"Cambio de entrega de PanelBridge","docker":"Acción de Docker","other":"Otra operación del servidor"} }
+}

@@ -1,0 +1,233 @@
+{
+  "skipToContent": "ข้ามไปยังเนื้อหา",
+  "notFound": {
+    "title": "ไม่พบหน้า",
+    "description": "ไม่พบหน้าที่ขอ หรือหน้านี้ไม่มีในแผงควบคุมรุ่นนี้แล้ว",
+    "goDashboard": "ไปที่แดชบอร์ด",
+    "openServers": "เปิดหน้าเซิร์ฟเวอร์"
+  },
+  "brand": {
+    "title": "Project Zomboid",
+    "subtitle": "แผงควบคุม",
+    "shortTitle": "Zomboid",
+    "shortSubtitle": "แผงควบคุม",
+    "documentTitle": "แผงควบคุม Zomboid"
+  },
+  "nav": {
+    "ariaLabel": "เมนูหลัก",
+    "sidebarAriaLabel": "แถบด้านข้าง",
+    "dashboard": "แดชบอร์ด",
+    "sections": {
+      "server": "เซิร์ฟเวอร์",
+      "world": "โลกเกม",
+      "players": "ผู้เล่น",
+      "panel": "แผงควบคุม"
+    },
+    "items": {
+      "serverConsole": "คอนโซล",
+      "onlinePlayers": "ผู้เล่น",
+      "inGameChat": "แชต",
+      "eventsWeather": "เหตุการณ์และสภาพอากาศ",
+      "worldMap": "แผนที่โลก",
+      "serverConfiguration": "การกำหนดค่า",
+      "serverFiles": "ไฟล์",
+      "modManager": "ม็อด",
+      "templates": "เทมเพลต",
+      "scheduledTasks": "กำหนดเวลางาน",
+      "worldBackups": "ข้อมูลสำรอง",
+      "mapCleanup": "ล้างข้อมูลแผนที่",
+      "myServers": "เซิร์ฟเวอร์",
+      "serverSetup": "เพิ่มเซิร์ฟเวอร์",
+      "browsePublic": "เซิร์ฟเวอร์สาธารณะ",
+      "discord": "Discord",
+      "panelSettings": "ตั้งค่า",
+      "debugLogs": "วินิจฉัยปัญหา",
+      "leaderboard": "อันดับผู้เล่น"
+    },
+    "notAvailableRemote": "ใช้ไม่ได้กับเซิร์ฟเวอร์ระยะไกลที่เข้าถึงผ่าน RCON เท่านั้น",
+    "localBadge": "ในเครื่อง",
+    "requiresServer": "เพิ่มเซิร์ฟเวอร์ก่อนเปิดหน้านี้",
+    "noServerBanner": {
+      "title": "ยังไม่มีเซิร์ฟเวอร์",
+      "description": "เพิ่มเซิร์ฟเวอร์เพื่อใช้ฟังก์ชันส่วนใหญ่ของแผงควบคุม",
+      "cta": "เพิ่มเซิร์ฟเวอร์"
+    }
+  },
+  "mobileMenu": {
+    "open": "เปิดเมนู",
+    "close": "ปิดเมนู"
+  },
+  "activeServer": {
+    "label": "เซิร์ฟเวอร์ที่เลือก",
+    "none": "ยังไม่ได้เลือกเซิร์ฟเวอร์",
+    "remoteBadge": "RM",
+    "remoteBadgeFull": "ระยะไกล",
+    "remoteTitle": "เซิร์ฟเวอร์ระยะไกล (ใช้ RCON เท่านั้น)",
+    "activeBadge": "เลือกอยู่",
+    "addServer": "เพิ่มเซิร์ฟเวอร์…",
+    "manageServers": "จัดการเซิร์ฟเวอร์",
+    "playersOnline_one": "ผู้เล่นออนไลน์ {{count}} คน",
+    "playersOnline_other": "ผู้เล่นออนไลน์ {{count}} คน",
+    "statusRunning": "เซิร์ฟเวอร์กำลังทำงาน",
+    "statusStopped": "เซิร์ฟเวอร์หยุดทำงาน",
+    "statusTransitioning": "เซิร์ฟเวอร์กำลังเริ่มหรือหยุดทำงาน",
+    "statusUnresponsive": "เซิร์ฟเวอร์เริ่มทำงานแล้วแต่ไม่ตอบสนอง",
+    "statusUnknown": "ไม่ทราบสถานะเซิร์ฟเวอร์"
+  },
+  "modBadge": {
+    "updatesAvailable_one": "มีม็อดให้อัปเดต {{count}} รายการ",
+    "updatesAvailable_other": "มีม็อดให้อัปเดต {{count}} รายการ"
+  },
+  "panelUpdateBadge": {
+    "titleWithVersion": "แผงควบคุมมีอัปเดต v{{version}}",
+    "titleNoVersion": "แผงควบคุมมีอัปเดต",
+    "titleWithVersionOpenSettings": "แผงควบคุมมีอัปเดต v{{version}} เปิดหน้าตั้งค่า",
+    "titleNoVersionOpenSettings": "แผงควบคุมมีอัปเดต เปิดหน้าตั้งค่า",
+    "update": "อัปเดต"
+  },
+  "footer": {
+    "signOut": "ออกจากระบบ",
+    "opensInNewTab": "(เปิดในแท็บใหม่)",
+    "supportMeKofi": "สนับสนุนผู้พัฒนาผ่าน Ko-fi",
+    "githubRepo": "ที่เก็บโค้ดบน GitHub (เปิดในแท็บใหม่)",
+    "keyboardShortcuts": "แป้นพิมพ์ลัด",
+    "keyboardShortcutsTitle": "แป้นพิมพ์ลัด (?)",
+    "expandSidebar": "ขยายแถบด้านข้าง",
+    "collapseSidebar": "ย่อแถบด้านข้าง"
+  },
+  "serverListErrors": {
+    "listUnavailableTitle": "เปิดรายการเซิร์ฟเวอร์ไม่ได้",
+    "listUnavailableDesc": "แผงควบคุมโหลดโปรไฟล์เซิร์ฟเวอร์ไม่ได้",
+    "refreshFailedTitle": "รีเฟรชรายการเซิร์ฟเวอร์ไม่สำเร็จ",
+    "refreshFailedDesc": "รีเฟรชรายการเซิร์ฟเวอร์ที่ใช้งานอยู่ไม่ได้",
+    "switchFailedTitle": "สลับเซิร์ฟเวอร์ไม่สำเร็จ",
+    "switchFailedDesc": "สลับไปยัง {{name}} ไม่ได้"
+  },
+  "updateBanner": {
+    "label": "อัปเดตเซิร์ฟเวอร์",
+    "newBuildOn": "มีบิลด์ใหม่ในสาขา <b>{{branch}}</b>",
+    "dismiss": "ปิด",
+    "updateServer": "อัปเดตเซิร์ฟเวอร์"
+  },
+  "panelStatus": {
+    "checking": "กำลังเชื่อมต่อกับบริการแผงควบคุม",
+    "online": "บริการแผงควบคุมออนไลน์",
+    "unreachable": "เชื่อมต่อกับบริการแผงควบคุมไม่ได้"
+  },
+  "languageSwitcher": {
+    "label": "ภาษา"
+  },
+  "authSession": {
+    "signOutFailedTitle": "คำขอออกจากระบบไปไม่ถึงแผงควบคุม",
+    "signOutFailedDescription": "คุณยังอยู่ในระบบบนเบราว์เซอร์นี้ ตรวจสอบการเชื่อมต่อกับแผงควบคุมแล้วลองอีกครั้ง",
+    "statusCheckFailedTitle": "ตรวจสอบสถานะการเข้าสู่ระบบไม่ได้",
+    "statusCheckFailedDescription": "แผงควบคุมหรือพร็อกซีไม่ตอบคำขอตรวจสอบสถานะการเข้าสู่ระบบ รอสักครู่แล้วลองอีกครั้ง",
+    "retry": "ลองอีกครั้ง"
+  },
+  "connection": {
+    "reconnectedTitle": "เชื่อมต่ออีกครั้งแล้ว",
+    "reconnectedDescription": "เชื่อมต่อกับเซิร์ฟเวอร์ได้อีกครั้ง",
+    "lostTitle": "การเชื่อมต่อขาดหาย",
+    "lostDescription": "เชื่อมต่อใหม่โดยอัตโนมัติไม่สำเร็จ ระบบจะลองอีกครั้งเมื่อกลับมายังแท็บนี้หรือเครือข่ายกลับมา คุณสามารถกด ‘ลองอีกครั้ง’ ที่ตัวแสดงสถานะการเชื่อมต่อได้",
+    "serverClosed": "เซิร์ฟเวอร์ปิดการเชื่อมต่อ",
+    "error": "การเชื่อมต่อผิดพลาด",
+    "reconnectFailed": "เชื่อมต่อใหม่ไม่สำเร็จหลังจากลองหลายครั้ง"
+  },
+  "confirmDialog": {
+    "defaultTitle": "ยืนยันการดำเนินการหรือไม่",
+    "confirm": "ยืนยัน",
+    "cancel": "ยกเลิก"
+  },
+  "pageSkeleton": {
+    "defaultTitle": "กำลังโหลดหน้า",
+    "defaultDescription": "กำลังเตรียมข้อมูลและเครื่องมือของแผงควบคุม",
+    "labels": {
+      "dashboard": "กำลังโหลดแดชบอร์ด",
+      "named": "กำลังโหลด {{title}}",
+      "list": "กำลังโหลดหน้ารายการ",
+      "console": "กำลังโหลดหน้าคอนโซล",
+      "form": "กำลังโหลดหน้าแบบฟอร์ม",
+      "map": "กำลังโหลดหน้าแผนที่",
+      "page": "กำลังโหลดหน้า"
+    }
+  },
+  "buildGate": {
+    "checking": "กำลังตรวจสอบความเข้ากันได้ของแผงควบคุม",
+    "eyebrow": "ต้องแก้ไขการอัปเดต",
+    "title": "เวอร์ชัน Frontend และ Backend ไม่ตรงกัน",
+    "description": "แผงควบคุมหยุดทำงานก่อนเริ่มระบบยืนยันตัวตนและการเชื่อมต่อแบบเรียลไทม์ ให้เปิดใหม่ด้วย Start.bat เพื่อให้ตัวอัปเดตทำงานให้เสร็จหรือย้อนกลับชุดอัปเดตที่ติดตั้งไม่สมบูรณ์",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "unknown": "ไม่ทราบ",
+    "checkAgain": "ตรวจสอบอีกครั้ง"
+  },
+  "serverHeader": {
+    "more": "การดำเนินการเพิ่มเติมสำหรับ {{name}}"
+  },
+  "subNav": {
+    "unsaved": "การเปลี่ยนแปลงที่ยังไม่ได้บันทึก"
+  },
+  "toolbar": {
+    "clearSearch": "ล้างคำค้นหา"
+  },
+  "stepper": {
+    "ariaLabel": "ความคืบหน้า",
+    "position": "ขั้นตอนที่ {{current}} จาก {{total}}",
+    "status": {
+      "done": "เสร็จแล้ว",
+      "current": "ขั้นตอนปัจจุบัน",
+      "upcoming": "ยังไม่เริ่ม",
+      "locked": "ล็อกอยู่"
+    }
+  },
+  "pageAlerts": {
+    "dismiss": "ปิด",
+    "showMore": "แสดงอีก {{count}} รายการ",
+    "showFewer": "แสดงน้อยลง"
+  },
+  "saveBar": {
+    "unsaved": "ยังไม่ได้บันทึกการเปลี่ยนแปลง",
+    "changeCount": "ยังไม่ได้บันทึก {{count}} รายการ",
+    "saving": "กำลังบันทึก…",
+    "discard": "ละทิ้ง",
+    "save": "บันทึกการเปลี่ยนแปลง"
+  },
+  "unsavedChanges": {
+    "title": "ออกโดยไม่บันทึกหรือไม่",
+    "description": "หน้านี้มีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก หากออกตอนนี้ การเปลี่ยนแปลงจะหายไป",
+    "leave": "ละทิ้งและออก",
+    "stay": "แก้ไขต่อ"
+  },
+  "search": {
+    "label": "ค้นหาหน้าและหัวข้อ",
+    "placeholder": "ค้นหา…"
+  },
+  "routes": {
+    "dashboardDescription": "ดูสถานะเซิร์ฟเวอร์และผู้เล่นแบบเรียลไทม์ รวมถึงเรื่องที่ต้องจัดการ"
+  },
+  "pageHeader": {
+    "breadcrumb": "เส้นทางไปยังหน้าปัจจุบัน"
+  },
+  "lifecycleBusy": {
+    "title": "โปรดรอสักครู่",
+    "waitingForRcon": "{{server}} กำลังเริ่มทำงาน รอการตอบกลับจาก RCON",
+    "withServer": "{{operation}} สำหรับ {{server}} กำลังดำเนินการ",
+    "noServer": "{{operation}} กำลังดำเนินการ",
+    "operations": {
+      "start": "การเริ่มเซิร์ฟเวอร์",
+      "stop": "การหยุดเซิร์ฟเวอร์",
+      "forceStop": "การบังคับหยุดเซิร์ฟเวอร์",
+      "restart": "การเริ่มเซิร์ฟเวอร์ใหม่",
+      "update": "การอัปเดต",
+      "restore": "การกู้คืนจากข้อมูลสำรอง",
+      "wipe": "การล้างข้อมูล",
+      "delete": "การลบไฟล์",
+      "template": "การใช้เทมเพลต",
+      "profile": "การสลับเซิร์ฟเวอร์",
+      "autoStart": "การเริ่มเซิร์ฟเวอร์อัตโนมัติ",
+      "bridge": "การเปลี่ยนวิธีส่งมอบ PanelBridge",
+      "docker": "คำสั่ง Docker",
+      "other": "การดำเนินการอื่นบนเซิร์ฟเวอร์"
+    }
+  }
+}

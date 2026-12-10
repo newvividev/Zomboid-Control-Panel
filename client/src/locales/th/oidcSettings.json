@@ -1,0 +1,101 @@
+{
+  "pageHeader": {
+    "eyebrow": "เอกลักษณ์",
+    "title": "ลงชื่อเข้าใช้ครั้งเดียว",
+    "description": "ให้ผู้ใช้ลงชื่อเข้าใช้ด้วยบัญชีที่มีอยู่จากผู้ให้บริการข้อมูลประจำตัว (Google Workspace, Okta, Authentik และที่คล้ายกัน) แทนที่จะเป็น — ไม่เคยใช้ชื่อผู้ใช้และรหัสผ่านแทน การลงชื่อเข้าใช้ในพื้นที่ทำงานอยู่เสมอ"
+  },
+  "loading": "กำลังโหลดการตั้งค่าการลงชื่อเข้าใช้…",
+  "permissionDenied": {
+    "title": "คุณไม่สามารถจัดการการตั้งค่าการลงชื่อเข้าใช้",
+    "description": "บทบาทของบัญชีของคุณไม่มี \"การจัดการการตั้งค่าทั่วทั้งแผง\" ขอให้ผู้ดูแลระบบอนุญาตหากคุณต้องการเข้าถึงหน้าจอนี้"
+  },
+  "loadError": {
+    "title": "ไม่สามารถโหลดการตั้งค่าการลงชื่อเข้าใช้",
+    "retry": "ลองอีกครั้ง"
+  },
+  "status": {
+    "configured": "มีการกำหนดค่าการลงชื่อเพียงครั้งเดียว",
+    "notConfigured": "ยังไม่ได้กำหนดค่าการลงชื่อเพียงครั้งเดียว",
+    "notConfiguredHint": "กรอกรายละเอียดผู้ให้บริการด้านล่างและบันทึกเพื่อเปิด"
+  },
+  "envPinnedNote": "ตั้งค่าผ่านตัวแปรสภาพแวดล้อมในการติดตั้งนี้ — แก้ไขที่นั่น ไม่ใช่ที่นี่",
+  "providerAdminOnlyNote": "เฉพาะผู้ดูแลระบบเท่านั้นที่สามารถเปลี่ยนฟิลด์ผู้ให้บริการ ไคลเอ็นต์ และเปลี่ยนเส้นทางได้ คุณสามารถเปลี่ยนชื่อที่แสดงและขอบเขตได้",
+  "sections": {
+    "provider": "ผู้ให้บริการ",
+    "providerDescription": "แผงนี้เชื่อมต่อกับผู้ให้บริการข้อมูลประจำตัวของคุณอย่างไร และต้องลงทะเบียนอย่างไร",
+    "advanced": "ขั้นสูง",
+    "advancedDescription": "ขอบเขตและตัวเลือกการขนส่ง — ปล่อยให้เป็นอยู่เว้นแต่ผู้ให้บริการของคุณต้องการสิ่งที่แตกต่างออกไป"
+  },
+  "providerPresets": {
+    "label": "ผู้ให้บริการที่ตั้งไว้ล่วงหน้า",
+    "custom": "กำหนดเอง/อื่นๆ",
+    "help": "กรอกข้อมูลในตัวผู้ออก URLและขอบเขตที่แนะนำสำหรับผู้ให้บริการที่รู้จัก เปลี่ยนทุกอย่างในวงเล็บมุมด้วยค่าของคุณเองก่อนทดสอบหรือบันทึก",
+    "google": {
+      "label": "Google"
+    },
+    "authentik": {
+      "label": "Authentik"
+    },
+    "keycloak": {
+      "label": "กุญแจ"
+    },
+    "azuread": {
+      "label": "Azure AD (Microsoft Entra ID)"
+    },
+    "okta": {
+      "label": "กท."
+    },
+    "auth0": {
+      "label": "auth0"
+    }
+  },
+  "fields": {
+    "issuerUrl": "ผู้ออก URL",
+    "issuerUrlPlaceholder": "https://accounts.example.com",
+    "issuerUrlHelp": "The base URL your identity provider gave you for OpenID Connect — the panel discovers everything else from it.",
+    "clientId": "รหัสลูกค้า",
+    "clientIdHelp": "ตัวระบุสาธารณะที่ผู้ให้บริการข้อมูลประจำตัวของคุณกำหนดให้กับแผงนี้เมื่อคุณลงทะเบียนเป็นแอปพลิเคชันที่นั่น — จับคู่กับความลับของไคลเอ็นต์ด้านล่าง แต่ไม่ละเอียดอ่อนในตัวเอง คัดลอกจากหน้าลงทะเบียนแอปของผู้ให้บริการของคุณ",
+    "clientSecret": "ความลับของลูกค้า",
+    "clientSecretPlaceholderConfigured": "ปล่อยไว้ไม่เปลี่ยนแปลงเพื่อเก็บความลับปัจจุบัน",
+    "clientSecretPlaceholderEmpty": "ป้อนความลับของลูกค้า",
+    "clientSecretConfiguredHelp": "ความลับถูกเก็บไว้แล้ว — จุดเหล่านี้ไม่ใช่มูลค่าที่แท้จริง ปล่อยให้เป็นตามเดิม พิมพ์ค่าใหม่เพื่อแทนที่ หรือล้างฟิลด์และบันทึกเพื่อลบการลงชื่อเข้าใช้ด้วยผู้ให้บริการรายนี้",
+    "providerName": "ชื่อที่แสดง",
+    "providerNamePlaceholder": "e.g. Google, Okta, Authentik",
+    "providerNameHelp": "แสดงบนปุ่มของหน้าจอเข้าสู่ระบบ — \"ดำเนินการต่อด้วย {{name}}\"",
+    "redirectUri": "เปลี่ยนเส้นทาง uri",
+    "redirectUriHelp": "วางสิ่งนี้ URL ลงในการลงทะเบียนแอปของผู้ให้บริการข้อมูลประจำตัวของคุณ:",
+    "redirectUriConfirmNote": "ตรวจสอบอีกครั้งว่าตรงกับที่อยู่เว็บที่คุณใช้จริงเพื่อเข้าถึงแผงนี้ — โดยเฉพาะ HTTP กับ HTTPS เบื้องหลังพร็อกซีย้อนกลับ แผงควบคุมไม่สามารถบอกได้ว่าเบราว์เซอร์ของคุณใช้เบราว์เซอร์ใด",
+    "useAndCopy": "ใช้และคัดลอก",
+    "scope": "ขอบเขต",
+    "scopeHelp": "ขั้นสูง. ปล่อยให้เป็นอยู่เว้นแต่ผู้ให้บริการของคุณต้องการสิ่งที่แตกต่างออกไป",
+    "allowInsecureHttp": "อนุญาตธรรมดาHTTPสำหรับผู้ให้บริการรายนี้",
+    "allowInsecureHttpHelp": "Only for a self-hosted identity provider reachable solely over a private, HTTP-only address (e.g. behind a VPN). Never enable this for a provider reachable from the internet."
+  },
+  "actions": {
+    "save": "บันทึก",
+    "saving": "ออมทรัพย์…",
+    "testConnection": "ทดสอบการเชื่อมต่อ",
+    "testing": "การทดสอบ…"
+  },
+  "toasts": {
+    "settingsSavedTitle": "บันทึกการตั้งค่าการลงชื่อเข้าใช้แล้ว",
+    "settingsSavedDescription": "แผงควบคุมจะใช้การตั้งค่าใหม่สำหรับการพยายามลงชื่อเข้าใช้ครั้งต่อไป",
+    "testSuccessTitle": "การเชื่อมต่อสำเร็จ",
+    "testSuccessDescription": "คณะกรรมการไปถึงผู้ให้บริการข้อมูลประจำตัวและยืนยันว่ายอมรับข้อมูลประจำตัวเหล่านี้",
+    "testFailedTitle": "การเชื่อมต่อล้มเหลว",
+    "testUndeterminedTitle": "ยืนยันไม่ได้",
+    "actionFailedTitle": "การกระทำล้มเหลว",
+    "unknownError": "ข้อผิดพลาดที่ไม่รู้จัก"
+  },
+  "discoveryResult": {
+    "title": "สิ่งที่ผู้ให้บริการกลับมา",
+    "issuer": "ผู้ออกหนังสือ",
+    "authorizationEndpoint": "ปลายทางการอนุญาต",
+    "tokenEndpoint": "ปลายทางโทเค็น",
+    "userinfoEndpoint": "ปลายทางผู้ใช้",
+    "jwksUri": "JWKS URI",
+    "scopesSupported": "โฆษณาขอบเขต",
+    "scopesNone": "ไม่ได้โฆษณา",
+    "notAvailable": "ไม่ได้โฆษณา"
+  }
+}

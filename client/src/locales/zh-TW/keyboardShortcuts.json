@@ -1,0 +1,19 @@
+{
+  "dialogTitle": "鍵盤快捷鍵",
+  "dialogDescription": "用於瀏覽和操作面板的可用鍵盤快捷鍵。",
+  "disabledInInput": "在輸入框中輸入時快捷鍵已停用。",
+  "groups": {
+    "navigation": "導覽",
+    "pageActions": "頁面操作",
+    "general": "一般"
+  },
+  "page": {
+    "save": "儲存",
+    "focusSearch": "聚焦搜尋",
+    "refreshDashboard": "重新整理（儀表板）",
+    "switchConsoleTab": "切換主控台分頁",
+    "toggleAutoScroll": "切換自動捲動（主控台）"
+  },
+  "openPalette": "開啟命令面板",
+  "showShortcuts": "顯示鍵盤快捷鍵"
+}

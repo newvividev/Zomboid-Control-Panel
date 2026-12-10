@@ -1,0 +1,19 @@
+{
+  "appliedTitle": "แม่แบบ",
+  "iniKeysUpdated_one": "อัปเดตคีย์ {{count}} ini ",
+  "iniKeysUpdated_other": "{{count}}‍‍‍♀‍♀ ",
+  "sandboxSettingsUpdated_one": "อัปเดตการตั้งค่าแซนด์บ็อกซ์ {{count}} ",
+  "sandboxSettingsUpdated_other": "อัปเดตการตั้งค่าแซนด์บ็อกซ์ {{count}} ",
+  "backupFilesCreated_one": "สร้างไฟล์สำรอง {{count}} ",
+  "backupFilesCreated_other": "สร้างไฟล์สำรอง {{count}} ",
+  "effectNextRestart": "การเปลี่ยนแปลงจะมีผลในครั้งต่อไปที่เซิร์ฟเวอร์รีสตาร์ต",
+  "serverRunning": "เซิร์ฟเวอร์กำลังทำงาน",
+  "serverStateUnavailable": "สถานะเซิร์ฟเวอร์ไม่พร้อมใช้งาน",
+  "stopBeforeApplying": "หยุดเซิร์ฟเวอร์ก่อนใช้เทมเพลตนี้",
+  "confirmStoppedRetry": "ยืนยันว่าเซิร์ฟเวอร์หยุดทำงานแล้วลองอีกครั้ง",
+  "applySandboxChanges": "ใช้การเปลี่ยนแปลงแซนด์บ็อกซ์",
+  "applyIniChanges": "สมัคร server.ini การเปลี่ยนแปลง",
+  "applyFailedTitle": "สมัครล้มเหลว",
+  "cancel": "ยกเลิก",
+  "applyTemplate": "ใช้เทมเพลต"
+}

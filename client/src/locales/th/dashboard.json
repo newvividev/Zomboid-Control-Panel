@@ -1,0 +1,473 @@
+{
+  "autoUpdateResult": {
+    "scheduledTitle": "ตั้งเวลาอัปเดตอัตโนมัติแล้ว",
+    "scheduledDescription_one": "เซิร์ฟเวอร์จะเริ่มใหม่ในอีก {{count}} นาที",
+    "scheduledDescription_other": "เซิร์ฟเวอร์จะเริ่มใหม่ในอีก {{count}} นาที",
+    "scheduledDescriptionNow": "เซิร์ฟเวอร์กำลังเริ่มใหม่",
+    "successTitle": "อัปเดตอัตโนมัติเสร็จแล้ว",
+    "successDescription": "อัปเดตเซิร์ฟเวอร์อัตโนมัติสำเร็จ",
+    "successDescriptionVersioned": "อัปเดตเซิร์ฟเวอร์อัตโนมัติสำเร็จ (กำลังใช้ {{version}})",
+    "failedTitle": "อัปเดตอัตโนมัติไม่สำเร็จ",
+    "dismiss": "ปิด",
+    "dismissAria": "ปิดประกาศการอัปเดตอัตโนมัติ",
+    "dismissFailedTitle": "ปิดประกาศไม่ได้",
+    "dismissFailedFallback": "ปิดประกาศไม่ได้ ลองอีกครั้ง",
+    "serverUp": "เซิร์ฟเวอร์กำลังทำงาน",
+    "serverDown": "เซิร์ฟเวอร์หยุดอยู่",
+    "serverUnaffected": "สถานะเซิร์ฟเวอร์ยังเหมือนเดิม",
+    "reasons": {
+      "MANAGED_CONTAINER": "เซิร์ฟเวอร์นี้อยู่ในคอนเทนเนอร์ Docker ที่แผงควบคุมจัดการ ให้อัปเดตอิมเมจคอนเทนเนอร์ แผงควบคุมไม่เรียก SteamCMD กับคอนเทนเนอร์ที่จัดการ",
+      "NOT_CONFIGURED": "ยังไม่ได้ตั้งค่าพาธของ SteamCMD หรือโฟลเดอร์ติดตั้งเซิร์ฟเวอร์",
+      "INITIAL_SCAN_FAILED": "ตรวจสอบไม่ได้ว่าเซิร์ฟเวอร์กำลังทำงานหรือไม่ จึงยกเลิกการอัปเดตเพื่อความปลอดภัย",
+      "RCON_NOT_CONNECTED": "RCON ขาดการเชื่อมต่อ จึงหยุดเซิร์ฟเวอร์อย่างปลอดภัยไม่ได้ หากเซิร์ฟเวอร์ค้าง ให้เลือก «บังคับหยุด» บนแดชบอร์ด แล้วอัปเดตอีกครั้ง การเปลี่ยนแปลงหลังบันทึกสำเร็จครั้งล่าสุดจะหายไป เพราะขณะนี้บันทึกผ่าน RCON ไม่ได้",
+      "SAVE_FAILED": "บันทึกโลกไม่ได้ ({{reason}}) จึงยกเลิกการอัปเดตเพื่อป้องกันความคืบหน้าสูญหาย หากเซิร์ฟเวอร์ค้าง ให้เลือก «บังคับหยุด» บนแดชบอร์ด แล้วอัปเดตอีกครั้ง ความคืบหน้าหลังบันทึกสำเร็จครั้งล่าสุดอาจสูญหาย",
+      "STOP_SCAN_FAILED": "ยืนยันไม่ได้ว่าเซิร์ฟเวอร์หยุดแล้ว จึงยกเลิกการอัปเดตเพื่อความปลอดภัย",
+      "STOP_TIMEOUT": "เซิร์ฟเวอร์หยุดไม่ทันภายใน 5 นาที",
+      "STEAMCMD_NOT_FOUND": "ไม่พบ SteamCMD ที่ {{path}}",
+      "STEAMCMD_EXIT_CODE": "SteamCMD จบการทำงานด้วยรหัส {{code}}",
+      "STEAM_OPERATION_IN_PROGRESS": "Steam กำลังติดตั้งหรืออัปเดตที่ {{path}} อยู่แล้ว จึงยกเลิกการอัปเดตอัตโนมัติเพื่อเลี่ยงการทำงานซ้อนกัน",
+      "UNKNOWN": "เกิดข้อผิดพลาดที่ไม่คาดคิดระหว่างอัปเดตอัตโนมัติ"
+    }
+  },
+  "errors": {
+    "failedToConnect": "เชื่อมต่อเซิร์ฟเวอร์ไม่ได้",
+    "failedToLoad": "โหลดสถานะแดชบอร์ดไม่สำเร็จ",
+    "takingLongerThanExpected": "แดชบอร์ดตอบสนองช้ากว่าที่คาด"
+  },
+  "header": {
+    "ariaLabel": "สถานะเซิร์ฟเวอร์",
+    "mapTooltip": "แผนที่จาก PanelBridge",
+    "remoteBadge": "ระยะไกล",
+    "noActiveServer": "ยังไม่ได้เลือกเซิร์ฟเวอร์",
+    "state": {
+      "running": "ทำงานอยู่",
+      "stopped": "หยุดแล้ว",
+      "unknown": "ไม่ทราบสถานะ",
+      "starting": "กำลังเริ่ม…",
+      "stopping": "กำลังหยุด…",
+      "none": "ไม่มีเซิร์ฟเวอร์",
+      "rconOffline": "RCON ออฟไลน์"
+    }
+  },
+  "addresses": {
+    "lan": {
+      "label": "LAN",
+      "tooltip": "เชื่อมต่อจากเครือข่ายที่บ้าน",
+      "copyAria": "คัดลอกที่อยู่ LAN {{address}}",
+      "copyLabel": "ที่อยู่ LAN"
+    },
+    "wan": {
+      "label": "WAN",
+      "tooltip": "แชร์ที่อยู่นี้ให้ผู้เล่นทางอินเทอร์เน็ต",
+      "copyAria": "คัดลอกที่อยู่ WAN {{address}}",
+      "copyLabel": "ที่อยู่ WAN"
+    },
+    "panel": {
+      "label": "แผงควบคุม",
+      "tooltip": "เปิดหรือคัดลอกที่อยู่แผงควบคุม",
+      "copyAria": "คัดลอกที่อยู่แผงควบคุม {{address}}",
+      "copyLabel": "ที่อยู่แผงควบคุม"
+    },
+    "join": {
+      "label": "เข้าร่วม",
+      "aria": "เข้าร่วมผ่าน Steam ที่ {{address}}",
+      "tooltip": "เชื่อมต่อผ่าน Steam"
+    }
+  },
+  "toasts": {
+    "copied": "คัดลอกแล้ว",
+    "copiedDesc": "คัดลอก{{label}}ลงคลิปบอร์ดแล้ว",
+    "copyFailedTitle": "คัดลอกไม่สำเร็จ",
+    "copyFailedDesc": "คัดลอกลงคลิปบอร์ดไม่ได้",
+    "autoStartEnabledTitle": "เปิดการเริ่มอัตโนมัติแล้ว",
+    "autoStartDisabledTitle": "ปิดการเริ่มอัตโนมัติแล้ว",
+    "autoStartEnabledDesc": "เซิร์ฟเวอร์จะเริ่มอัตโนมัติเมื่อเปิดแผงควบคุม",
+    "autoStartDisabledDesc": "เซิร์ฟเวอร์จะไม่เริ่มอัตโนมัติ",
+    "autoStartSaveFailed": "บันทึกการตั้งค่าเริ่มอัตโนมัติไม่สำเร็จ",
+    "errorTitle": "ข้อผิดพลาด",
+    "actionFailedFallback": "ดำเนินการไม่สำเร็จ ลองอีกครั้ง",
+    "rconAuthFailed": {
+      "openServers": "เปิดหน้าเซิร์ฟเวอร์",
+      "openServersAlt": "เปิดหน้าเซิร์ฟเวอร์เพื่อแก้รหัสผ่าน RCON"
+    }
+  },
+  "actions": {
+    "start": "เริ่ม",
+    "addServer": "เพิ่มเซิร์ฟเวอร์",
+    "stop": "หยุด",
+    "forceStop": "บังคับหยุด",
+    "forceStopTooltip": "ลองบันทึกแบบรวดเร็ว แล้วหยุดทันทีไม่ว่าบันทึกสำเร็จหรือไม่",
+    "restart": "เริ่มใหม่",
+    "restartNow": "เริ่มใหม่ทันที",
+    "saveWorld": "บันทึกโลก",
+    "refreshStatus": "รีเฟรชสถานะ",
+    "createBackup": "สร้างข้อมูลสำรอง",
+    "connectRcon": "เชื่อมต่อ RCON",
+    "wipeServer": "ล้างข้อมูลเซิร์ฟเวอร์",
+    "addServerFirst": "เพิ่มหรือเลือกเซิร์ฟเวอร์ก่อน",
+    "notAvailableRemote": "ใช้ไม่ได้กับเซิร์ฟเวอร์ระยะไกลที่เชื่อมต่อผ่าน RCON เท่านั้น",
+    "connectRconNeedsHostRunning": "เริ่มเซิร์ฟเวอร์ก่อน",
+    "noPermissionControl": "บทบาทของคุณไม่มีสิทธิ์ควบคุมเซิร์ฟเวอร์",
+    "noPermissionWipe": "บทบาทของคุณไม่มีสิทธิ์ล้างข้อมูลโลก",
+    "noPermissionAutoStart": "บทบาทของคุณไม่มีสิทธิ์แก้การตั้งค่าเริ่มอัตโนมัติ",
+    "noPermissionCreateBackup": "บทบาทของคุณไม่มีสิทธิ์สร้างข้อมูลสำรอง",
+    "wipeMustStopFirst": "หยุดเซิร์ฟเวอร์ก่อนล้างข้อมูล",
+    "saveNeedsRcon": "เชื่อมต่อ RCON เพื่อบันทึกโลก"
+  },
+  "confirm": {
+    "cancel": "ยกเลิก",
+    "startUnknownState": {
+      "title": "ยืนยันการเริ่ม",
+      "description": "แผงควบคุมตรวจหาโปรเซสไม่สำเร็จซ้ำ ๆ จึงบอกไม่ได้ว่าเซิร์ฟเวอร์ทำงานอยู่บนเครื่องนี้หรือไม่ ต้องการเริ่มต่อหรือไม่ การเปิดเซิร์ฟเวอร์เดียวกันสองชุดอาจทำให้ข้อมูลโลกเสียหาย"
+    },
+    "stopServer": {
+      "title": "หยุดเซิร์ฟเวอร์",
+      "description": "ต้องการหยุดเซิร์ฟเวอร์หรือไม่ ผู้เล่นทุกคนจะถูกตัดการเชื่อมต่อ"
+    },
+    "forceStopServer": {
+      "title": "บังคับหยุดเซิร์ฟเวอร์",
+      "description": "ระบบจะลองบันทึกภายใน 3 วินาที แล้วหยุดเกมทันทีไม่ว่าบันทึกสำเร็จหรือไม่",
+      "descriptionPlayers": " ผู้เล่น {{count}} คนจะถูกตัดการเชื่อมต่อ!"
+    },
+    "restartServer": {
+      "title": "เริ่มเซิร์ฟเวอร์ใหม่",
+      "description": "ระบบจะแจ้งผู้เล่นทุกคนล่วงหน้า 5 นาที แล้วเริ่มเซิร์ฟเวอร์ใหม่"
+    },
+    "restartServerNow": {
+      "title": "เริ่มเซิร์ฟเวอร์ใหม่ทันที",
+      "description": "เซิร์ฟเวอร์จะเริ่มใหม่ทันทีโดยไม่มีการแจ้งเตือน",
+      "descriptionPlayers": " ผู้เล่น {{count}} คนจะถูกตัดการเชื่อมต่อ!"
+    }
+  },
+  "successCopy": {
+    "startServer": {
+      "title": "กำลังเริ่มเซิร์ฟเวอร์",
+      "description": "ดูสถานะล่าสุดได้บนแดชบอร์ด"
+    },
+    "startServerScriptBackup": {
+      "title": "กำลังเริ่มเซิร์ฟเวอร์และสำรองสคริปต์เริ่มระบบแล้ว",
+      "description": "แผงควบคุมพบว่าสคริปต์เริ่มระบบถูกแก้ไข จึงสำรองฉบับของคุณก่อนสร้างใหม่"
+    },
+    "startServerFolderWarning": {
+      "title": "กำลังเริ่มเซิร์ฟเวอร์โดยไม่ได้อัปเดตการตั้งค่า RCON"
+    },
+    "stopServer": {
+      "title": "หยุดเซิร์ฟเวอร์แล้ว",
+      "description": "ปิดการทำงานเรียบร้อย"
+    },
+    "stopServerRequested": {
+      "title": "ส่งคำขอปิดเซิร์ฟเวอร์แล้ว",
+      "description": "เซิร์ฟเวอร์กำลังบันทึกและปิดตามขั้นตอน หากโลกมีขนาดใหญ่อาจใช้เวลาสักครู่ ป้ายสถานะจะเปลี่ยนเมื่อยืนยันว่าหยุดแล้ว"
+    },
+    "forceStopRequested": {
+      "title": "ส่งคำขอบังคับหยุดแล้ว",
+      "description": "ส่งสัญญาณให้หยุดแล้ว ติดตามผลได้บนแดชบอร์ด"
+    },
+    "forceStopServer": {
+      "title": "บังคับหยุดเซิร์ฟเวอร์แล้ว",
+      "description": "บันทึกโลกแล้วจึงปิดโปรเซสเกม"
+    },
+    "forceStopSaveFailed": {
+      "title": "บังคับหยุดเซิร์ฟเวอร์แล้ว แต่บันทึกไม่สำเร็จ",
+      "description": "คำขอบันทึกก่อนหยุดถูกปฏิเสธ ความคืบหน้าล่าสุดอาจสูญหาย"
+    },
+    "forceStopSaveTimedOut": {
+      "title": "บังคับหยุดเซิร์ฟเวอร์แล้ว แต่บันทึกหมดเวลา",
+      "description": "คำขอบันทึกก่อนหยุดไม่ตอบกลับภายใน 3 วินาที ความคืบหน้าล่าสุดอาจสูญหาย"
+    },
+    "forceStopSaveSkipped": {
+      "title": "บังคับหยุดเซิร์ฟเวอร์แล้วโดยไม่ได้บันทึก",
+      "description": "RCON ขาดการเชื่อมต่อ จึงไม่ได้ลองบันทึกก่อนหยุด ความคืบหน้าล่าสุดอาจสูญหาย"
+    },
+    "restartServer": {
+      "title": "ตั้งเวลาเริ่มใหม่แล้ว",
+      "description": "เซิร์ฟเวอร์จะเริ่มใหม่ในอีกสักครู่"
+    },
+    "restartServerNow": {
+      "title": "สั่งเริ่มใหม่แล้ว",
+      "description": "ส่งคำสั่งบังคับเริ่มใหม่แล้ว"
+    },
+    "saveWorld": {
+      "title": "บันทึกโลกแล้ว",
+      "description": "บันทึกสถานะปัจจุบันลงดิสก์แล้ว"
+    },
+    "createBackup": {
+      "title": "เริ่มสำรองข้อมูลแล้ว",
+      "description": "กำลังจัดเก็บข้อมูลสำหรับกู้คืน"
+    },
+    "connectRcon": {
+      "title": "เชื่อมต่อ RCON แล้ว",
+      "description": "พร้อมส่งคำสั่งระยะไกล"
+    },
+    "defaultTitle": "ดำเนินการเสร็จแล้ว",
+    "defaultDescription": "{{action}}สำเร็จ"
+  },
+  "verdict": {
+    "noServerConfigured": "ยังไม่ได้ตั้งค่าเซิร์ฟเวอร์",
+    "editServer": "แก้ไขเซิร์ฟเวอร์",
+    "panelCannotReach": "แผงควบคุมติดต่อเซิร์ฟเวอร์ไม่ได้",
+    "retry": "ลองอีกครั้ง",
+    "serverStatusUnknown": "ไม่ทราบสถานะเซิร์ฟเวอร์",
+    "serverStopped": "เซิร์ฟเวอร์หยุดแล้ว",
+    "rconDisconnected": "RCON ขาดการเชื่อมต่อ",
+    "rconHelpLabel": "RCON",
+    "rconHelpTip": "RCON คือโปรโตคอลคอนโซลระยะไกลที่แผงควบคุมใช้สั่งเกมที่กำลังทำงาน เช่น เตะผู้เล่น บันทึกโลก หรือส่งข้อความถึงทุกคน คำสั่งเหล่านี้จะใช้ได้อีกครั้งเมื่อ RCON เชื่อมต่อใหม่",
+    "hostMemory": "หน่วยความจำโฮสต์ {{percent}}%",
+    "diskAlmostFull": "ดิสก์ใกล้เต็ม เหลือ {{gb}} GB",
+    "diskPercent": "ใช้ดิสก์ {{percent}}% เหลือ {{gb}} GB",
+    "hostCpu": "CPU โฮสต์ {{percent}}%",
+    "bridgeOffline": "PanelBridge ออฟไลน์",
+    "bridgeSettingsLink": "ตั้งค่า PanelBridge",
+    "modUpdatesWaiting_one": "ม็อดรออัปเดต {{count}} รายการ",
+    "modUpdatesWaiting_other": "ม็อดรออัปเดต {{count}} รายการ",
+    "reviewMods": "ตรวจสอบม็อด",
+    "noBackups": "ไม่มีข้อมูลสำรอง",
+    "backupAttemptFailing": "สำรองข้อมูลตามกำหนดไม่สำเร็จ",
+    "backupSkippedForRestart": "ข้ามการสำรองตามกำหนดระหว่างเริ่มใหม่",
+    "backupSkippedForRestartHelp": "เซิร์ฟเวอร์กำลังเริ่มใหม่เมื่อถึงเวลาสำรองข้อมูล รอบต่อไปจะรอให้เซิร์ฟเวอร์เริ่มใหม่เสร็จแล้วจึงสำรองตามปกติและล้างคำเตือนนี้ หรือสร้างข้อมูลสำรองตอนนี้เพื่อล้างคำเตือน",
+    "reviewBackups": "ตรวจสอบข้อมูลสำรอง"
+  },
+  "panelUpdateBanner": {
+    "applyFailed": "ติดตั้งอัปเดตไม่สำเร็จ",
+    "updateStaged": "อัปเดตพร้อมติดตั้ง",
+    "panelUpdate": "อัปเดตแผงควบคุม",
+    "checkedAgo": "ตรวจสอบเมื่อ {{age}}",
+    "lastApplyFailedDesc": "ติดตั้งอัปเดตครั้งล่าสุดไม่สำเร็จ ดูรายละเอียดได้ที่หน้าตั้งค่า",
+    "stagedDesc": "ดาวน์โหลดแล้ว เริ่มแผงควบคุมใหม่เพื่อติดตั้ง",
+    "newVersionDesc": "มีแผงควบคุมเวอร์ชันใหม่",
+    "applyUpdate": "ติดตั้งอัปเดต",
+    "viewUpdate": "ดูอัปเดต"
+  },
+  "updateCheckError": {
+    "label": "ตรวจหาอัปเดตแผงควบคุมไม่ได้"
+  },
+  "connectionError": {
+    "label": "เกิดข้อผิดพลาดในการเชื่อมต่อ",
+    "suffix": " บางฟีเจอร์อาจใช้ไม่ได้",
+    "retry": "ลองอีกครั้ง"
+  },
+  "quickStart": {
+    "dismissAria": "ปิดคู่มือเริ่มต้นใช้งาน",
+    "title": "เพิ่มเซิร์ฟเวอร์",
+    "description": "เลือกวิธีเพิ่มเซิร์ฟเวอร์แรกในแผงควบคุม",
+    "foundHeading": "พบเซิร์ฟเวอร์ Project Zomboid ที่มีอยู่แล้ว",
+    "foundDesc": "พร้อมเพิ่มโดยใช้การตั้งค่า RCON จากไฟล์ของเซิร์ฟเวอร์",
+    "reviewAndConnect": "ตรวจสอบและเชื่อมต่อ",
+    "setUpDifferently": "ตั้งค่าด้วยวิธีอื่น"
+  },
+  "liveActivity": {
+    "heading": "กิจกรรมแบบเรียลไทม์",
+    "eventsCount_one": "{{count}} เหตุการณ์",
+    "eventsCount_other": "{{count}} เหตุการณ์",
+    "idle": "รอเหตุการณ์",
+    "offline": "ออฟไลน์",
+    "emptyOnline": "กำลังติดตามการเข้าเกม ออกจากเกม การตาย และการจัดการผู้เล่น",
+    "emptyConfiguredNotRunning": "เริ่มเซิร์ฟเวอร์เพื่อติดตามกิจกรรมผู้เล่น",
+    "emptyNotConfigured": "ตั้งค่าเซิร์ฟเวอร์เพื่อติดตามกิจกรรม",
+    "verbs": {
+      "joined": "เข้าร่วม",
+      "left": "ออกจากเกม",
+      "died": "ตาย",
+      "killed": "ฆ่า",
+      "banned": "ถูกแบน",
+      "kicked": "ถูกเตะ"
+    }
+  },
+  "telemetry": {
+    "heading": "สถิติเซิร์ฟเวอร์",
+    "sampling": "กำลังเก็บข้อมูล",
+    "standby": "รอทำงาน",
+    "live": "สด",
+    "lastSecondsLive": "{{seconds}} วินาทีล่าสุด · สด",
+    "lastMinutesLive": "{{minutes}} นาทีล่าสุด · สด",
+    "unconfirmed": "ยังไม่ยืนยัน",
+    "lastSecondsUnconfirmed": "{{seconds}} วินาทีล่าสุด · ยังไม่ยืนยัน",
+    "lastMinutesUnconfirmed": "{{minutes}} นาทีล่าสุด · ยังไม่ยืนยัน",
+    "placeholderOnline": "สถิติจะแสดงเมื่อเก็บข้อมูลรอบถัดไป",
+    "placeholderOffline": "เริ่มเซิร์ฟเวอร์เพื่อติดตาม CPU, RAM และสถิติผู้เล่น"
+  },
+  "connLine": {
+    "rcon": "RCON",
+    "bridge": "PanelBridge",
+    "connected": "เชื่อมต่อแล้ว",
+    "pending": "รอเชื่อมต่อ",
+    "offline": "ออฟไลน์"
+  },
+  "serversOverview": {
+    "heading": "เซิร์ฟเวอร์",
+    "runningCount": "ทำงานอยู่ {{running}} จาก {{total}}",
+    "activeBadge": "กำลังใช้งาน",
+    "state": {
+      "running": "ทำงานอยู่",
+      "stopped": "หยุดแล้ว",
+      "unknown": "ไม่ทราบ"
+    },
+    "playersTitle": "ผู้เล่นออนไลน์ {{players}} คน",
+    "playersUnknown": "ไม่ทราบจำนวนผู้เล่น (RCON ไม่ตอบกลับ)",
+    "gamePortTitle": "พอร์ตเกม",
+    "autoStartLabel": "เริ่มพร้อมแผงควบคุม",
+    "autoStartOnDesc": "{{name}} จะเริ่มเมื่อเปิดแผงควบคุม",
+    "autoStartOffDesc": "{{name}} จะไม่เริ่มพร้อมแผงควบคุมอีก",
+    "restartOnCrashLabel": "เริ่มใหม่เมื่อเซิร์ฟเวอร์หยุดเอง",
+    "restartOnCrashHint": "หากเซิร์ฟเวอร์หยุดโดยแผงควบคุมไม่ได้สั่ง เช่น เกมล่มหรือใช้ /quit ในเกม ระบบจะเริ่มใหม่หลัง 15 วินาที สูงสุด 3 ครั้งใน 30 นาที",
+    "restartOnCrashOnTitle": "เปิดการเริ่มใหม่เมื่อเซิร์ฟเวอร์หยุดเอง",
+    "restartOnCrashOffTitle": "ปิดการเริ่มใหม่เมื่อเซิร์ฟเวอร์หยุดเอง",
+    "restartOnCrashOnDesc": "{{name}} จะเริ่มใหม่หากหยุดเอง",
+    "restartOnCrashOffDesc": "{{name}} จะยังคงหยุดอยู่หากหยุดเอง",
+    "restartOnCrashSaveFailed": "บันทึกการตั้งค่าเริ่มใหม่ไม่สำเร็จ",
+    "memory": "{{gb}} GB",
+    "memoryTitle": "หน่วยความจำที่ใช้ (ฮีปสูงสุด {{max}} GB)",
+    "memoryTotal": "RAM {{used}} / {{host}} GB",
+    "memoryTotalTitle": "หน่วยความจำที่เซิร์ฟเวอร์ที่กำลังทำงานใช้ เทียบกับทั้งหมดที่เครื่องมี",
+    "heapOver": "เซิร์ฟเวอร์ที่เริ่มพร้อมแผงควบคุมอาจใช้ฮีปรวมสูงสุด {{heap}} GB ซึ่งเกิน {{host}} GB ที่เครื่องมี ลดขีดจำกัดหน่วยความจำหรือให้เซิร์ฟเวอร์เริ่มพร้อมแผงควบคุมน้อยลง",
+    "gamePortConflict": "{{first}} (พอร์ต {{firstPort}}) และ {{second}} (พอร์ต {{secondPort}}) ใช้พอร์ตเกมซ้ำกันและเริ่มพร้อมแผงควบคุม จึงทำงานได้เพียงเครื่องเดียว",
+    "rconPortConflict": "{{first}} และ {{second}} ใช้พอร์ต RCON {{port}} ร่วมกันและเริ่มพร้อมแผงควบคุม จึงทำงานได้เพียงเครื่องเดียว",
+    "modsOutdated": "ม็อดที่ยังไม่อัปเดต {{mods}}",
+    "gameUpdate": "อัปเดตเกม",
+    "gameUpdateTitle": "ติดตั้ง Build {{installed}} แล้ว โดย Steam มี {{latest}} เปิดเซิร์ฟเวอร์นี้บนแดชบอร์ดเพื่ออัปเดต",
+    "disk": "ใช้ดิสก์ {{percent}}%",
+    "diskTitle": "ดิสก์ที่เก็บโฟลเดอร์ข้อมูลเหลือ {{free}} GB",
+    "scheduledBackupLabel": "สำรองข้อมูลตามกำหนด",
+    "scheduledBackupsOff": "การสำรองข้อมูลตามกำหนดปิดอยู่ที่หน้าข้อมูลสำรอง",
+    "noPermissionBackups": "บทบาทของคุณไม่มีสิทธิ์แก้กำหนดการสำรองข้อมูล",
+    "lastBackup": "สำรองข้อมูลเมื่อ {{age}}",
+    "noBackup": "ยังไม่มีข้อมูลสำรอง",
+    "scheduledBackupOnTitle": "เปิดการสำรองข้อมูลตามกำหนด",
+    "scheduledBackupOffTitle": "ปิดการสำรองข้อมูลตามกำหนด",
+    "scheduledBackupOnDesc": "{{name}} จะสำรองข้อมูลตามกำหนด",
+    "scheduledBackupOffDesc": "{{name}} จะไม่สำรองข้อมูลตามกำหนดอีก",
+    "scheduledBackupSaveFailed": "บันทึกกำหนดการสำรองข้อมูลไม่สำเร็จ",
+    "startAria": "เริ่ม {{name}}",
+    "stopAria": "หยุด {{name}}",
+    "restartAria": "เริ่ม {{name}} ใหม่",
+    "startedTitle": "กำลังเริ่ม {{name}}",
+    "alreadyRunningTitle": "{{name}} กำลังทำงานอยู่แล้ว",
+    "stopRequestedTitle": "กำลังหยุด {{name}}",
+    "stopRequestedDesc": "บันทึกโลกแล้วและกำลังปิดเซิร์ฟเวอร์",
+    "alreadyStoppedTitle": "{{name}} หยุดอยู่แล้ว",
+    "restartRequestedTitle": "กำลังเริ่ม {{name}} ใหม่",
+    "restartRequestedDesc": "ผู้เล่นจะได้รับคำเตือนล่วงหน้า {{minutes}} นาที",
+    "startFailed": "เริ่ม {{name}} ไม่สำเร็จ",
+    "stopFailed": "หยุด {{name}} ไม่สำเร็จ",
+    "restartFailed": "เริ่ม {{name}} ใหม่ไม่สำเร็จ",
+    "confirmStopTitle": "หยุด {{name}}",
+    "confirmRestartTitle": "เริ่ม {{name}} ใหม่",
+    "show": "แสดง",
+    "showAria": "แสดง {{name}} บนแดชบอร์ด",
+    "noPermissionSwitch": "บทบาทของคุณไม่มีสิทธิ์สลับเซิร์ฟเวอร์ที่ใช้งาน",
+    "switchFailed": "สลับไปยัง {{name}} ไม่สำเร็จ"
+  },
+  "maintenance": {
+    "heading": "การบำรุงรักษา",
+    "createBackup": "สร้างข้อมูลสำรอง",
+    "autoStartLabel": "เริ่มอัตโนมัติเมื่อเปิดแผงควบคุม",
+    "autoStartDesc": "เริ่มเซิร์ฟเวอร์เมื่อเปิดแผงควบคุม"
+  },
+  "bridgeOfflineNotice": {
+    "title": "PanelBridge ออฟไลน์",
+    "description": "การควบคุมโลกขั้นสูงต้องใช้ PanelBridge",
+    "configureLink": "ตั้งค่า PanelBridge"
+  },
+  "workItems": {
+    "zombies": "ซอมบี้",
+    "heading": "ภาพรวม",
+    "errors": "ข้อผิดพลาด",
+    "rconReady": "RCON พร้อมใช้งาน",
+    "rconOffline": "RCON ออฟไลน์",
+    "modsToUpdate_one": "รออัปเดต {{count}} รายการ",
+    "modsToUpdate_other": "รออัปเดต {{count}} รายการ",
+    "modsTracked_one": "ติดตาม {{count}} รายการ",
+    "modsTracked_other": "ติดตาม {{count}} รายการ",
+    "errorsNone": "ไม่มี",
+    "errorsLogged": "บันทึก {{count}} รายการ",
+    "backupsNoneYet": "ยังไม่มี",
+    "backupsStored_one": "เก็บไว้ {{count}} รายการ",
+    "backupsStored_other": "เก็บไว้ {{count}} รายการ",
+    "backupsStoredLast_one": "เก็บไว้ {{count}} รายการ ล่าสุดเมื่อ {{age}}",
+    "backupsStoredLast_other": "เก็บไว้ {{count}} รายการ ล่าสุดเมื่อ {{age}}",
+    "backupsAttemptFailed": "สำรองไม่สำเร็จเมื่อ {{age}}",
+    "backupsSkippedForRestart": "ข้ามระหว่างเริ่มใหม่เมื่อ {{age}}",
+    "scheduleNoneActive": "ไม่ได้เปิดใช้งาน",
+    "scheduleActive_one": "เปิดใช้งาน {{count}} รายการ",
+    "scheduleActive_other": "เปิดใช้งาน {{count}} รายการ"
+  },
+  "age": {
+    "justNow": "เมื่อสักครู่",
+    "minutesAgo_one": "{{count}} นาทีก่อน",
+    "minutesAgo_other": "{{count}} นาทีก่อน",
+    "hoursAgo_one": "{{count}} ชั่วโมงก่อน",
+    "hoursAgo_other": "{{count}} ชั่วโมงก่อน",
+    "daysAgo_one": "{{count}} วันก่อน",
+    "daysAgo_other": "{{count}} วันก่อน",
+    "justJoined": "เพิ่งเข้าร่วม",
+    "forMinutes_one": "เป็นเวลา {{count}} นาที",
+    "forMinutes_other": "เป็นเวลา {{count}} นาที",
+    "forHours_one": "เป็นเวลา {{count}} ชั่วโมง",
+    "forHours_other": "เป็นเวลา {{count}} ชั่วโมง",
+    "forDays_one": "เป็นเวลา {{count}} วัน",
+    "forDays_other": "เป็นเวลา {{count}} วัน"
+  },
+  "eta": {
+    "anyMoment": "อีกสักครู่",
+    "inMinutes_one": "อีก {{count}} นาที",
+    "inMinutes_other": "อีก {{count}} นาที",
+    "inHours_one": "อีก {{count}} ชั่วโมง",
+    "inHours_other": "อีก {{count}} ชั่วโมง",
+    "inHoursMinutes": "อีก {{hours}} ชั่วโมง {{minutes}} นาที",
+    "inDays_one": "อีก {{count}} วัน",
+    "inDays_other": "อีก {{count}} วัน"
+  },
+  "wipeDialog": {
+    "title": "ล้างข้อมูลเซิร์ฟเวอร์",
+    "serverChangedSinceOpen": "เซิร์ฟเวอร์ที่ใช้งานเปลี่ยนระหว่างเปิดหน้าต่างนี้ ให้ยกเลิกแล้วเปิดเมนูล้างข้อมูลเซิร์ฟเวอร์อีกครั้งเพื่อเลือกเครื่องที่ใช้งานอยู่",
+    "description": "เลือกข้อมูลที่จะลบจาก <b>{{serverName}}</b> ต้องหยุดเซิร์ฟเวอร์ก่อน",
+    "defaultServerName": "เซิร์ฟเวอร์ที่ใช้งานอยู่",
+    "targets": {
+      "map": {
+        "label": "แผนที่และภูมิประเทศ",
+        "desc": "ชังก์ ภูมิประเทศ อาคาร จำนวนซอมบี้ และภูมิภาค ISO"
+      },
+      "players": {
+        "label": "ผู้เล่นและยานพาหนะ",
+        "desc": "เซฟผู้เล่น ช่องเก็บของ ตำแหน่ง และข้อมูลยานพาหนะ"
+      },
+      "world": {
+        "label": "สถานะโลก",
+        "desc": "พจนานุกรมโลก เมทาดาทา การเสื่อมสภาพ สถานะวัตถุในเกม และวิทยุ"
+      },
+      "accounts": {
+        "label": "บัญชีและการแบน",
+        "desc": "บัญชีผู้ใช้ รหัสผ่าน บทบาท รายชื่อผู้เล่นที่อนุญาต และรายชื่อผู้ถูกแบน ทุกคนต้องลงทะเบียนใหม่เมื่อเข้าเกมครั้งถัดไป"
+      }
+    },
+    "notice": "การเลือกแผนที่ ผู้เล่น หรือโลกจะลบข้อมูลนั้นถาวร กู้คืนได้เฉพาะเมื่อสำรองไว้ก่อนด้านล่าง การเลือกบัญชีจะลบรายชื่อผู้เล่นที่อนุญาตและรายชื่อผู้ถูกแบนถาวร ทุกคนต้องลงทะเบียนใหม่เมื่อเข้าเกมครั้งถัดไป ส่วนไฟล์ .ini ของเซิร์ฟเวอร์และการตั้งค่าแซนด์บ็อกซ์เก็บแยกไว้และจะอยู่ครบ",
+    "backupLabel": "สำรองข้อมูลก่อนล้าง",
+    "backupDesc": "สำรองเซฟปัจจุบันทั้งหมดก่อนลบข้อมูล รวมฐานข้อมูลบัญชีถ้าเลือกไว้ กู้คืนได้จากหน้าข้อมูลสำรอง",
+    "noBackupTitle": "จะไม่มีการสร้างข้อมูลสำรอง",
+    "noBackupDesc": "ข้อมูลที่ล้างจะถูกลบถาวรและกู้คืนผ่านแผงควบคุมไม่ได้",
+    "backupStarting": "กำลังเริ่มสำรองข้อมูล...",
+    "noFilesFound": "ไม่พบไฟล์สำหรับรายการที่เลือก",
+    "willDelete": "ข้อมูลต่อไปนี้จะถูกลบถาวร",
+    "categoryLabels": {
+      "map": "แผนที่และภูมิประเทศ",
+      "players": "ผู้เล่นและยานพาหนะ",
+      "world": "สถานะโลก",
+      "leftovers": "ข้อมูลตกค้างอื่น ๆ",
+      "accounts": "ฐานข้อมูลบัญชี"
+    },
+    "filesCount": "ไฟล์หมวด{{category}} {{count}} ไฟล์ ({{mb}} MB)",
+    "noCategoryFilesFound": "ไม่พบไฟล์หมวด{{category}}",
+    "total": "รวม {{count}} ไฟล์ ({{mb}} MB)",
+    "truncatedWarning": "การสแกนหยุดก่อนตรวจเซฟขนาดใหญ่เสร็จ จำนวนจริงอาจมากกว่าที่แสดง",
+    "cancel": "ยกเลิก",
+    "preview": "ดูรายการก่อนลบ",
+    "wipeNow": "ล้างข้อมูลทันที",
+    "previewFailedTitle": "แสดงรายการก่อนลบไม่สำเร็จ",
+    "previewFailedFallback": "ตรวจสอบโฟลเดอร์เซฟไม่ได้",
+    "wipedTitle": "ล้างข้อมูลเซิร์ฟเวอร์แล้ว",
+    "wipedDesc": "ลบแล้ว {{targets}}",
+    "wipedDescWithBackup": "ลบแล้ว {{targets}} โดยสำรองไว้ก่อนในชื่อ {{name}}",
+    "wipeFailedTitle": "ล้างข้อมูลไม่สำเร็จ",
+    "wipeFailedFallback": "ข้อผิดพลาดที่ไม่ทราบสาเหตุ"
+  }
+}

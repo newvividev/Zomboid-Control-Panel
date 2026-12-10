@@ -1,0 +1,39 @@
+{
+  "pageHeader": {
+    "title": "Modèl",
+    "description": "Seri règ ou ka aplike sou nenpòt sèvè; yon foto konfigirasyon sèlman retabli fichye yon sèl sèvè.",
+    "snapshotsLink": "Foto konfigirasyon yo nan Konfigirasyon Sèvè",
+    "import": "Enpòte",
+    "saveCurrentConfig": "Sove konfigirasyon aktyèl la"
+  },
+  "loading": "Ap chaje modèl yo",
+  "emptyState": {
+    "loadErrorTitle": "Pa t kapab chaje modèl yo",
+    "retry": "Eseye ankò",
+    "noTemplatesTitle": "Poko gen modèl",
+    "noTemplatesDesc": "Sove konfigirasyon sèvè aktyèl ou a kòm yon modèl, oswa enpòte youn nan yon dosye."
+  },
+  "hiddenSection": {
+    "toggle": "Modèl entegre kache ({{n}})",
+    "description": "Kache nan lis anwo a men yo pa efase. Restore youn pou pote l tounen.",
+    "restoreButton": "Restore",
+    "restoreAria": "Restore {{name}}"
+  },
+  "toasts": {
+    "exportFailedTitle": "Ekspòtasyon echwe",
+    "exportFailedFallback": "Ekspòtasyon modèl la echwe",
+    "deleteTemplateTitle": "Efase modèl",
+    "deleteTemplateDesc": "Efase \"{{name}}\"? Aksyon sa a pa ka anile.",
+    "hideBuiltinTemplateTitle": "Kache modèl entegre",
+    "hideBuiltinTemplateDesc": "Kache \"{{name}}\" nan lis ou a? Li entegre, kidonk pa gen anyen ki efase -- ou ka restore l pita nan seksyon modèl kache yo.",
+    "hideBuiltinTemplateConfirm": "Kache",
+    "templateDeletedTitle": "Modèl Efase",
+    "templateHiddenTitle": "Modèl Kache",
+    "templateRestoredTitle": "Modèl Restore",
+    "restoreFailedTitle": "Restorasyon echwe",
+    "restoreFailedFallback": "Restorasyon modèl la echwe",
+    "deleteFailedTitle": "Efasman echwe",
+    "deleteFailedFallback": "Efase modèl la echwe",
+    "loadFailedFallback": "Chaje modèl yo echwe."
+  }
+}

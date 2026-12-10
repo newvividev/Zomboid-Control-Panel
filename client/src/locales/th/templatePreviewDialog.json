@@ -1,0 +1,16 @@
+{
+  "failedToPreview": "ล้มเหลวในการดูตัวอย่างเทมเพลต",
+  "failedToApply": "ล้มเหลวในการใช้เทมเพลต",
+  "toastAppliedTitle": "แม่แบบ",
+  "toastAppliedDesc": "\"{{name}}\" was applied.",
+  "noActiveServerTitle": "ไม่มีเซิร์ฟเวอร์ที่ใช้งานอยู่",
+  "noActiveServerDesc": "ตั้งค่าเซิร์ฟเวอร์ก่อนดูตัวอย่างหรือใช้เทมเพลต",
+  "remoteServerTitle": "เซิร์ฟเวอร์ระยะไกล",
+  "remoteServerDesc": "ยังไม่รองรับการใช้เทมเพลตกับเซิร์ฟเวอร์ระยะไกล",
+  "previewFailedTitle": "ตัวอย่างล้มเหลว",
+  "previewNoAccessTitle": "ไม่มีการเปรียบเทียบ",
+  "previewNoAccessDesc": "การเปรียบเทียบเทมเพลตกับการตั้งค่าปัจจุบันของเซิร์ฟเวอร์จะได้รับอนุญาต \"จัดการเทมเพลตเซิร์ฟเวอร์\" ซึ่งบทบาทนี้ไม่มี",
+  "applyConfirmTitle": "Apply \"{{name}}\"?",
+  "applyConfirmDescription": "This overwrites the server's current config with this template's {{count}} change(s). Players won't see the difference until the server restarts, and you can undo it by applying a different template.",
+  "applyConfirmButton": "ใช้เทมเพลต"
+}

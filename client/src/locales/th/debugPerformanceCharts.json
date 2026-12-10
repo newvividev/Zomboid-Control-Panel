@@ -1,0 +1,16 @@
+{
+  "pzServerMemoryTitle": "PZ เซิฟเวอร์หน่วยความจำ (JVM)",
+  "hostMemoryTitle": "หน่วยความจำโฮสต์",
+  "hostCpuUsageTitle": "โฮสต์CPU",
+  "playerCountTitle": "จำนวนผู้เล่น",
+  "pzServer": "PZ เซิฟเวอร์",
+  "hostUsed": "โฮสต์ที่ใช้",
+  "cpu": "CPU",
+  "players": "ผู้เล่น",
+  "warnLabel": "เตือน 6 GB",
+  "limitLabel": "จำกัด 7.6 GB",
+  "pzServerMb": "เซิร์ฟเวอร์ PZ (MB)",
+  "hostUsedGb": "โฮสต์ที่ใช้ (GB)",
+  "cpuPercent": "CPU %",
+  "noDataYet": "ยังไม่มีข้อมูลประสิทธิภาพ ข้อมูลจะรวบรวมทุกๆ 60 วินาที"
+}

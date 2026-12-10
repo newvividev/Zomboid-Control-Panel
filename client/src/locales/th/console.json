@@ -1,0 +1,217 @@
+{
+  "pageHeader": {
+    "title": "คอนโซล",
+    "description": "ดูบันทึกของเซิร์ฟเวอร์ที่เลือกและส่งคำสั่ง RCON",
+    "target": "ส่งคำสั่งไปยัง {{server}}"
+  },
+  "checkingServerTarget": "กำลังตรวจสอบเซิร์ฟเวอร์ที่เลือก…",
+  "emptyState": {
+    "title": "ยังไม่ได้เลือกเซิร์ฟเวอร์",
+    "description": "เพิ่มหรือเลือกเซิร์ฟเวอร์จากหน้าเซิร์ฟเวอร์เพื่อใช้คอนโซล",
+    "action": "เพิ่มเซิร์ฟเวอร์"
+  },
+  "tabs": {
+    "serverLog": "บันทึกเซิร์ฟเวอร์",
+    "rconConsole": "คอนโซล RCON"
+  },
+  "actions": {
+    "editServer": "แก้ไขเซิร์ฟเวอร์",
+    "openRcon": "เปิดคอนโซล RCON"
+  },
+  "unavailable": {
+    "remoteTitle": "ดูบันทึกของเซิร์ฟเวอร์ระยะไกลไม่ได้",
+    "remoteDesc": "เซิร์ฟเวอร์ระยะไกลรองรับเฉพาะ RCON ใช้แท็บ RCON เพื่อส่งคำสั่ง",
+    "notConfiguredTitle": "ยังไม่ได้ตั้งค่าพาธบันทึกเซิร์ฟเวอร์",
+    "notConfiguredDesc": "ตั้งค่าพาธติดตั้งหรือพาธข้อมูล Zomboid ในหน้าเซิร์ฟเวอร์ก่อน",
+    "noPermissionTitle": "บทบาทนี้ไม่มีสิทธิ์ดูบันทึกเซิร์ฟเวอร์",
+    "noPermissionDesc": "การอ่านบันทึกเซิร์ฟเวอร์ต้องใช้สิทธิ์ server.world_events ติดต่อผู้ดูแลระบบเพื่อขอสิทธิ์"
+  },
+  "serverLog": {
+    "pathLabel": "ไฟล์บันทึก",
+    "loadingPath": "กำลังโหลด…",
+    "resumeAria": "อัปเดตอัตโนมัติต่อ",
+    "pauseAria": "พักการอัปเดตอัตโนมัติ",
+    "resume": "ดูต่อ",
+    "pause": "พัก",
+    "showAllAria": "แสดงข้อความทั้งหมด รวมข้อความซ้ำ",
+    "filterAria": "กรองข้อความซ้ำออก",
+    "hidingTooltip_one": "ซ่อนข้อความซ้ำ {{count}} บรรทัด กดเพื่อแสดงทั้งหมด",
+    "hidingTooltip_other": "ซ่อนข้อความซ้ำ {{count}} บรรทัด กดเพื่อแสดงทั้งหมด",
+    "filterOffTooltip": "กรองข้อความที่เกิดซ้ำ เช่น การเข้าเกมหรือ tick ขณะว่าง",
+    "filterWithCount": "กรอง −{{count}}",
+    "filter": "กรอง",
+    "all": "ทุกบรรทัด",
+    "disableAutoScrollAria": "ปิดการเลื่อนอัตโนมัติ",
+    "enableAutoScrollAria": "เปิดการเลื่อนอัตโนมัติ",
+    "autoScrollOnTooltip": "เลื่อนอัตโนมัติไปยังบรรทัดล่าสุด",
+    "autoScrollOffTooltip": "ปิดการเลื่อนอัตโนมัติ กดเพื่อเลื่อนไปยังบรรทัดล่าสุด",
+    "followOn": "ติดตามล่าสุด",
+    "followOff": "หยุดติดตาม",
+    "refreshAria": "รีเฟรชบันทึก",
+    "download": "ดาวน์โหลด",
+    "downloadAria": "ดาวน์โหลด server-console.txt",
+    "clear": "ล้างบันทึก",
+    "clearTooltip": "ล้างไฟล์บันทึกคอนโซลของเซิร์ฟเวอร์อย่างถาวร",
+    "clearConfirmTitle": "ล้างบันทึกคอนโซลของ {{server}} หรือไม่",
+    "clearConfirmDesc": "การดำเนินการนี้จะล้างไฟล์ server-console.txt บนดิสก์อย่างถาวรและย้อนกลับไม่ได้",
+    "clearConfirmButton": "ล้างไฟล์บันทึก",
+    "clearNoPermission": "การล้างบันทึกคอนโซลต้องใช้สิทธิ์ server.configure",
+    "streamUnavailable": "รับบันทึกแบบสดไม่ได้ เซิร์ฟเวอร์อาจออฟไลน์",
+    "retry": "ลองใหม่",
+    "notFoundTitle": "ไม่พบไฟล์บันทึกคอนโซลเซิร์ฟเวอร์",
+    "unavailableTitle": "ไม่สามารถดูบันทึกคอนโซลเซิร์ฟเวอร์",
+    "notFoundDesc": "ตรวจสอบว่าเซิร์ฟเวอร์กำลังทำงาน",
+    "streamLabel": "สตรีม",
+    "paused": "พักอยู่",
+    "live": "สด",
+    "streaming": "กำลังรับข้อมูล",
+    "serverOutputAria": "ผลลัพธ์คอนโซลเซิร์ฟเวอร์",
+    "linesHidden_one": "ตัวกรองซ่อน {{count}} บรรทัด · ",
+    "linesHidden_other": "ตัวกรองซ่อน {{count}} บรรทัด · ",
+    "showAll": "แสดงทั้งหมด",
+    "noStreamOutput": "เซิร์ฟเวอร์ยังไม่ได้เขียนบันทึกตั้งแต่เปิดหน้านี้",
+    "noOutputStreamDown": "ระบบรับบันทึกไม่ได้ ดูข้อผิดพลาดด้านบน",
+    "shown": "แสดงอยู่",
+    "hidden": "ซ่อนอยู่",
+    "loaded": "โหลดแล้ว",
+    "updatesSuspended": "พักการอัปเดต",
+    "pollInterval": "ทุก 2 วินาที"
+  },
+  "rcon": {
+    "linkLabel": "การเชื่อมต่อ",
+    "checking": "กำลังตรวจสอบ RCON…",
+    "notConfigured": "ยังไม่ได้ตั้งค่า RCON",
+    "unknown": "ไม่ทราบสถานะ RCON",
+    "online": "RCON ออนไลน์",
+    "offline": "RCON ออฟไลน์",
+    "recheck": "ตรวจสอบ RCON อีกครั้ง",
+    "recheckAria": "ตรวจสอบการเชื่อมต่อ RCON อีกครั้ง",
+    "notConfiguredTitle": "ยังไม่ได้ตั้งค่า RCON",
+    "notConfiguredDesc": "ตั้งค่าโฮสต์ พอร์ต และรหัสผ่าน RCON ของเซิร์ฟเวอร์นี้ในหน้าเซิร์ฟเวอร์เพื่อส่งคำสั่ง",
+    "hostUnreachableTitle": "เข้าถึงโฮสต์ RCON ไม่ได้",
+    "hostUnreachableDesc": "เปิดเซิร์ฟเวอร์แล้วตรวจสอบโฮสต์ พอร์ต และรหัสผ่าน RCON ในหน้าเซิร์ฟเวอร์",
+    "authFailedTitle": "ยืนยันตัวตนผ่าน RCON ไม่สำเร็จ",
+    "authFailedDesc": "โฮสต์ตอบสนองแต่ปฏิเสธรหัสผ่าน RCON ตรวจสอบรหัสผ่านในหน้าเซิร์ฟเวอร์",
+    "droppedTitle": "การเชื่อมต่อ RCON ขาด",
+    "droppedDesc": "RCON หลุดขณะเรียกใช้คำสั่ง ระบบเพิ่งยืนยันว่าโฮสต์ พอร์ต และรหัสผ่านถูกต้อง กดตรวจสอบอีกครั้งเมื่อคาดว่าเชื่อมต่อได้แล้ว",
+    "outputLabel": "ผลลัพธ์",
+    "entries_one": "{{count}} รายการ",
+    "entries_other": "{{count}} รายการ",
+    "clear": "ล้างผลลัพธ์",
+    "clearTooltip": "ล้างผลลัพธ์ที่แสดง ประวัติคำสั่งยังอยู่",
+    "outputAria": "ผลลัพธ์คำสั่ง RCON",
+    "noCommandsTitle": "ยังไม่มีคำสั่ง",
+    "noCommandsDesc": "ส่งคำสั่ง RCON เพื่อดูผลลัพธ์ที่นี่",
+    "quickLabel": "คำสั่งด่วน",
+    "quickTip": "เติมคำสั่งในช่องด้านล่าง กดเรียกใช้หรือ Enter เพื่อส่งคำสั่ง",
+    "commandLabel": "คำสั่ง",
+    "commandTip": "คำสั่งจะทำงานบนเซิร์ฟเวอร์จริงทันทีโดยอาจไม่มีการยืนยัน รวมถึงคำสั่งหยุดเซิร์ฟเวอร์หรือเตะผู้เล่น หากไม่แน่ใจว่าคำสั่งทำอะไร ให้ตรวจสอบก่อนเรียกใช้ เพราะส่วนใหญ่ย้อนกลับไม่ได้",
+    "promptPrefix": "rcon $",
+    "placeholder": "พิมพ์คำสั่ง…",
+    "inputAria": "ช่องป้อนคำสั่ง RCON",
+    "executeAria": "เรียกใช้คำสั่ง",
+    "run": "เรียกใช้",
+    "keyboardHint": "Enter เพื่อเรียกใช้ · ↑ ↓ เพื่อดูประวัติ",
+    "noResponseFallback": "ไม่มีการตอบกลับ",
+    "noPermission": "บทบาทนี้ไม่มีสิทธิ์เรียกใช้คำสั่ง RCON",
+    "disconnectedUseRecheck": "เข้าถึง RCON ไม่ได้ กดตรวจสอบอีกครั้งด้านบนก่อนลองใหม่",
+    "recheckNoPermission": "การตรวจสอบการเชื่อมต่อ RCON ต้องใช้สิทธิ์ server.configure",
+    "destructiveConfirmTitle": "เรียกใช้ “{{command}}” บน {{server}} หรือไม่",
+    "destructiveConfirmDesc": "เมื่อยืนยัน ระบบจะส่งคำสั่งนี้ตรงไปยังเซิร์ฟเวอร์ที่กำลังทำงาน คำสั่งอาจตัดการเชื่อมต่อผู้เล่น เปลี่ยนสิทธิ์การเข้าเซิร์ฟเวอร์ แก้การตั้งค่า หรือปิดเซิร์ฟเวอร์ ผลส่วนใหญ่ย้อนกลับจากคอนโซลนี้ไม่ได้",
+    "destructiveConfirmButton": "เรียกใช้คำสั่ง"
+  },
+  "quickCommands": {
+    "players": "ผู้เล่น",
+    "save": "บันทึก",
+    "showOptions": "แสดงตัวเลือก",
+    "checkMods": "ตรวจสอบม็อด",
+    "help": "วิธีใช้"
+  },
+  "broadcast": {
+    "toggleLabel": "ประกาศ",
+    "toggleSubtitle": "ส่งข้อความถึงผู้เล่นออนไลน์ทุกคน",
+    "templates": {
+      "restart15": {
+        "label": "เริ่มใหม่ใน 15 นาที",
+        "message": "เซิร์ฟเวอร์จะเริ่มใหม่ใน 15 นาที โปรดหาที่ปลอดภัย!"
+      },
+      "restart5": {
+        "label": "เริ่มใหม่ใน 5 นาที",
+        "message": "เซิร์ฟเวอร์จะเริ่มใหม่ใน 5 นาที โปรดบันทึกความคืบหน้า!"
+      },
+      "restart1": {
+        "label": "เริ่มใหม่ใน 1 นาที",
+        "message": "เซิร์ฟเวอร์จะเริ่มใหม่ใน 1 นาที ระบบจะตัดการเชื่อมต่อเร็ว ๆ นี้!"
+      },
+      "maintenance": {
+        "label": "บำรุงรักษา",
+        "message": "เซิร์ฟเวอร์กำลังเข้าสู่โหมดบำรุงรักษา โปรดออกจากเซิร์ฟเวอร์"
+      },
+      "backOnline": {
+        "label": "กลับมาออนไลน์",
+        "message": "บำรุงรักษาเซิร์ฟเวอร์เสร็จแล้ว ยินดีต้อนรับกลับ!"
+      },
+      "saveWarning": {
+        "label": "แจ้งเตือนการบันทึก",
+        "message": "เซิร์ฟเวอร์กำลังบันทึก อาจหน่วงชั่วครู่"
+      }
+    },
+    "channelTagAria": "แท็กช่องแชต",
+    "channels": {
+      "all": {
+        "label": "ผู้เล่นทุกคน",
+        "description": "ส่งประกาศแบบไม่มีแท็ก"
+      },
+      "admin": {
+        "label": "แท็ก [ADMIN]",
+        "description": "ระบุว่าเป็นข้อความจากผู้ดูแลระบบ"
+      },
+      "say": {
+        "label": "แท็ก [SAY]",
+        "description": "ป้ายกำกับแชตในพื้นที่"
+      },
+      "faction": {
+        "label": "แท็ก [FACTION]",
+        "description": "ป้ายกำกับกลุ่มผู้เล่น"
+      },
+      "safehouse": {
+        "label": "แท็ก [SAFEHOUSE]",
+        "description": "ป้ายกำกับเซฟเฮาส์"
+      }
+    },
+    "messageAria": "ข้อความประกาศ",
+    "placeholderAll": "พิมพ์ข้อความที่ต้องการให้ผู้เล่นเห็น…",
+    "placeholderTagged": "แท็ก [{{tag}}] พิมพ์ข้อความ…",
+    "sendsVia": "ส่งผ่าน <code>servermsg</code> แท็กใช้แสดงกำกับข้อความเท่านั้น เพราะ RCON ส่งเข้าช่องแชตจริงไม่ได้",
+    "send": "ส่ง"
+  },
+  "history": {
+    "toggleLabel": "ประวัติคำสั่ง",
+    "entries_one": "{{count}} รายการ",
+    "entries_other": "{{count}} รายการ",
+    "truncatedHint": "(รายการล่าสุด คำสั่งเก่าอาจไม่ปรากฏ)",
+    "searchPlaceholder": "ค้นหาประวัติคำสั่ง...",
+    "searchAria": "ค้นหาประวัติคำสั่ง",
+    "emptyTitle": "ยังไม่มีประวัติคำสั่ง",
+    "emptyDesc": "คำสั่งที่เรียกใช้จะถูกบันทึกที่นี่",
+    "noMatchesTitle": "ไม่พบคำสั่งที่ตรงกัน",
+    "noMatchesDesc": "ไม่มีรายการที่ตรงกับ “{{query}}”",
+    "clearSearch": "ล้างการค้นหา"
+  },
+  "toasts": {
+    "historyUnavailableTitle": "ดูประวัติไม่ได้",
+    "historyUnavailableDesc": "โหลดประวัติคำสั่ง RCON ล่าสุดไม่สำเร็จ",
+    "logClearedTitle": "ล้างบันทึกแล้ว",
+    "logClearedDesc": "ล้างบันทึกคอนโซลเซิร์ฟเวอร์แล้ว",
+    "errorTitle": "ข้อผิดพลาด",
+    "clearLogFailed": "ล้างบันทึกเซิร์ฟเวอร์ไม่สำเร็จ",
+    "downloadLogFailed": "ดาวน์โหลดบันทึกเซิร์ฟเวอร์ไม่สำเร็จ",
+    "commandFailedFallback": "เรียกใช้คำสั่งไม่สำเร็จ",
+    "broadcastSentTitle": "ส่งประกาศแล้ว",
+    "broadcastSentAll": "ส่งข้อความประกาศถึงผู้เล่นทุกคนแล้ว",
+    "broadcastSentTagged": "ส่งข้อความพร้อมแท็ก [{{tag}}] แล้ว",
+    "broadcastFailedFallback": "ส่งประกาศไม่สำเร็จ",
+    "serverChangedSinceLoadTitle": "เปลี่ยนเซิร์ฟเวอร์ที่เลือกแล้ว",
+    "serverChangedSinceLoadDesc": "ระบบกำลังโหลดคอนโซลของเซิร์ฟเวอร์ที่เพิ่งเลือก ลองอีกครั้งหลังโหลดเสร็จเพื่อส่งคำสั่งไปยังเซิร์ฟเวอร์ที่ถูกต้อง"
+  }
+}

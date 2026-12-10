@@ -1,0 +1,109 @@
+{
+  "pageHeader": {
+    "title": "แชทในเกม",
+    "description": "ออกอากาศข้อความไปยังผู้เล่นที่เชื่อมต่อทั้งหมดและดูแชทของพวกเขาแบบเรียลไทม์",
+    "refresh": "รีเฟรชผู้เล่น"
+  },
+  "chatWindow": {
+    "streamLabel": "สตรีมแชท",
+    "msgCount_one": "{{count}}ข้อความ",
+    "msgCount_other": "{{count}} msgs",
+    "live": "สด",
+    "offline": "ออฟไลน์",
+    "messagesAria": "ข้อความแชท"
+  },
+  "emptyState": {
+    "title": "ยังไม่มีข้อความแชท",
+    "description": "ข้อความของผู้เล่นและการออกอากาศของคุณจะปรากฏที่นี่แบบเรียลไทม์"
+  },
+  "channel": {
+    "aria": "ช่องแชท",
+    "server": "เซิฟเวอร์ออกอากาศ",
+    "admin": "แชทแอดมิน",
+    "general": "แชททั่วไป",
+    "tip": "Server broadcast shows a banner every player sees immediately. Admin chat is visible only to other admins — players never see it. General chat posts a normal-looking message from \"{{adminLabel}}\" into everyone's regular chat, easy to miss and indistinguishable from a real player named {{adminLabel}}."
+  },
+  "deliveryStatus": {
+    "native": "ส่งแชท: เนทีฟ",
+    "rconFallback": "แชทส่ง: RCON ทางเลือก (ไม่พร้อมใช้งาน API แชทเนทีฟ)"
+  },
+  "input": {
+    "aria": "ข้อความแชท",
+    "placeholderAdmin": "แอดมินเท่านั้น…",
+    "placeholderGeneral": "โพสต์เป็นแอดมิน…",
+    "placeholderServer": "ถ่ายทอดให้ผู้เล่นทุกคน…",
+    "sendButton": "ส่ง",
+    "noPermission": "คุณไม่ได้รับอนุญาตให้ส่งข้อความแชท"
+  },
+  "footer": {
+    "adminOnly": "ผู้ดูแลระบบเท่านั้น - ซ่อนจากผู้เล่นทั่วไป",
+    "noPlayersOnline": "ไม่มีผู้เล่นออนไลน์ — บันทึกเซิร์ฟเวอร์เท่านั้น",
+    "broadcastingTo_one": "ออกอากาศไปยัง {{count}} ผู้เล่น",
+    "broadcastingTo_other": "ออกอากาศไปยังผู้เล่น {{count}}"
+  },
+  "playersPanel": {
+    "label": "ผู้เล่น",
+    "onlineCount": "{{count}} ออนไลน์",
+    "noPlayersConnected": "ไม่มีผู้เล่นเชื่อมต่อ",
+    "openPlayer": "เปิด{{name}}ในเครื่องเล่น"
+  },
+  "bridgeOffline": {
+    "title": "PanelBridge ไม่ทำงาน",
+    "description": "เซิร์ฟเวอร์ออกอากาศยังเกิน RCON ผู้ดูแลระบบและการแชททั่วไปก็เช่นกัน เป็นข้อความธรรมดาที่ผู้เล่นทุกคนเห็น",
+    "action": "PanelBridge การตั้งค่า"
+  },
+  "quickBroadcasts": {
+    "label": "ออกอากาศด่วน",
+    "description": "รายการเดียวสำหรับทั้งแผง: ผู้ดูแลระบบทุกคนเห็นค่าที่ตั้งไว้เดียวกัน เลือกหนึ่งรายการเพื่อใส่ลงในกล่องข้อความ",
+    "edit": "แก้ไข",
+    "done": "เสร็จสิ้น",
+    "editAria": "แก้ไขการออกอากาศด่วน",
+    "doneAria": "แก้ไขการออกอากาศด่วน",
+    "noPresets": "ยังไม่มีการออกอากาศด่วน เลือก แก้ไข เพื่อเพิ่มอย่างใดอย่างหนึ่ง",
+    "addPlaceholder": "เพิ่มการออกอากาศใหม่อย่างรวดเร็ว…",
+    "addAria": "เพิ่มการออกอากาศอย่างรวดเร็ว",
+    "saveAria": "บันทึก",
+    "cancelAria": "ยกเลิก",
+    "deleteAria": "ลบการออกอากาศด่วน {{index}}",
+    "deleteConfirmTitle": "ลบการออกอากาศอย่างรวดเร็วนี้?",
+    "deleteConfirmDescription": "\"{{preset}}\" is shared -- every admin who uses quick broadcasts loses it too. You can always re-add it.",
+    "deleteConfirmButton": "ลบการออกอากาศด่วน",
+    "noPermission": "คุณไม่ได้รับอนุญาตให้จัดการการออกอากาศอย่างรวดเร็ว"
+  },
+  "toasts": {
+    "adminSentTitle": "ข้อความผู้ดูแลระบบที่ส่ง",
+    "adminSentDesc": "มองเห็นได้เฉพาะผู้ดูแลระบบในเกม",
+    "generalSentTitle": "โพสต์เพื่อแชท",
+    "generalSentDesc": "โพสต์ลงในสตรีมแชทสาธารณะ",
+    "rconFallbackTitle": "ส่งไปยังผู้เล่นทุกคน",
+    "adminRconFallbackDesc": "แชทของผู้ดูแลระบบไม่พร้อมใช้งาน ดังนั้นมันจึงออกไป RCON เป็นข้อความ [ผู้ดูแลระบบ] ที่ผู้เล่นทุกคนเห็น",
+    "generalRconFallbackDesc": "แชททั่วไปไม่พร้อมใช้งาน ดังนั้นมันจึงออกไป RCONเป็นข้อความเซิร์ฟเวอร์ที่ผู้เล่นทุกคนเห็น",
+    "broadcastSentTitle": "ส่งการออกอากาศ",
+    "broadcastSentDesc": "ข้อความที่ส่งไปยังผู้เล่นที่เชื่อมต่อทั้งหมด",
+    "errorTitle": "ข้อผิดพลาด",
+    "sendFailedFallback": "ล้มเหลวในการส่งข้อความ",
+    "presetsSaveFailedTitle": "ไม่สามารถบันทึกค่าที่ตั้งไว้",
+    "unknownError": "ข้อผิดพลาดที่ไม่รู้จัก"
+  },
+  "labels": {
+    "server": "เซิร์ฟเวอร์",
+    "admin": "ผู้ดูแล",
+    "player": "ตัวละคร"
+  },
+  "channelTags": {
+    "whisper": "[กระซิบ]",
+    "faction": "[ฝ่าย]",
+    "safehouse": "[Safehouse]",
+    "radio": "[วิทยุ]",
+    "shout": "[ตะโกน]"
+  },
+  "presets": {
+    "default": [
+      "เซิร์ฟเวอร์จะรีสตาร์ตใน 5 นาที!",
+      "ยินดีต้อนรับสู่เซิร์ฟเวอร์!",
+      "โปรดอ่านกฎที่ /rules",
+      "การบำรุงรักษาเซิร์ฟเวอร์เริ่มเร็ว ๆ นี้",
+      "ขอให้สนุกและปลอดภัย!"
+    ]
+  }
+}

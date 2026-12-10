@@ -1,0 +1,12 @@
+{
+  "sandboxChanges": "การเปลี่ยนแปลงแซนด์บ็อกซ์",
+  "noSandboxChanges": "ไม่มีการเปลี่ยนแปลงการตั้งค่าแซนด์บ็อกซ์",
+  "serverIniChanges": "การเปลี่ยนแปลงของเซิร์ฟเวอร์ ini",
+  "noIniChanges": "No server.ini changes.",
+  "mods": "ม็อด",
+  "noModsReferenced": "เทมเพลตนี้ไม่ได้อ้างอิงม็อดใดๆ",
+  "modsNotInstalledAutomatically": "ไม่ได้ติดตั้งม็อดอ้างอิงโดยอัตโนมัติ - เพิ่มจากตัวจัดการม็อด",
+  "on": "เปิด",
+  "off": "ปิด",
+  "notSet": "(ไม่ได้ตั้งค่า)"
+}

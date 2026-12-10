@@ -1,0 +1,15 @@
+{
+  "eyebrows": {
+    "noData": "ไม่มีข้อมูล",
+    "noResults": "ไม่มีอะไรตรงกัน",
+    "serverOffline": "เซิร์ฟเวอร์ออฟไลน์",
+    "noPlayers": "ไม่มีผู้เล่นออนไลน์",
+    "noFile": "ไฟล์หาย",
+    "disconnected": "ไม่ได้เชื่อมต่อ",
+    "noSchedule": "ไม่มีงานติดอาวุธ",
+    "noMods": "ไม่มีการติดตาม mods",
+    "noMessages": "ไม่มีข้อความ",
+    "empty": "ว่างเปล่า",
+    "accessDenied": "ปฏิเสธการเข้าใช้"
+  }
+}

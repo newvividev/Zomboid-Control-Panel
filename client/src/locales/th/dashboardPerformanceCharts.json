@@ -1,0 +1,10 @@
+{
+  "pzMemory": "หน่วยความจำPZ",
+  "players": "ผู้เล่น",
+  "hostCpu": "โฮสต์ CPU",
+  "hostMemory": "หน่วยความจำโฮสต์",
+  "hostSwap": "โฮสต์สลับ",
+  "disk": "ดิสก์",
+  "onlineUnit": "ออนไลน์",
+  "normal": "ปกติ"
+}

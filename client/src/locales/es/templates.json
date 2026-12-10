@@ -1,0 +1,39 @@
+{
+  "pageHeader": {
+    "title": "Plantillas",
+    "description": "Conjuntos de reglas que puedes aplicar a cualquier servidor; una instantánea de configuración solo restaura los archivos de un servidor.",
+    "snapshotsLink": "Las instantáneas de configuración están en Configuración del servidor",
+    "import": "Importar",
+    "saveCurrentConfig": "Guardar configuración actual"
+  },
+  "loading": "Cargando plantillas",
+  "emptyState": {
+    "loadErrorTitle": "No se pudieron cargar las plantillas",
+    "retry": "Reintentar",
+    "noTemplatesTitle": "Aún no hay plantillas",
+    "noTemplatesDesc": "Guarda la configuración actual del servidor como plantilla, o importa una desde un archivo."
+  },
+  "hiddenSection": {
+    "toggle": "Plantillas integradas ocultas ({{n}})",
+    "description": "Ocultas de la lista superior, pero no eliminadas. Restaura una para recuperarla.",
+    "restoreButton": "Restaurar",
+    "restoreAria": "Restaurar {{name}}"
+  },
+  "toasts": {
+    "exportFailedTitle": "Error al exportar",
+    "exportFailedFallback": "No se pudo exportar la plantilla",
+    "deleteTemplateTitle": "Eliminar plantilla",
+    "deleteTemplateDesc": "¿Eliminar \"{{name}}\"? Esta acción no se puede deshacer.",
+    "hideBuiltinTemplateTitle": "Ocultar plantilla integrada",
+    "hideBuiltinTemplateDesc": "¿Ocultar \"{{name}}\" de tu lista? Es una plantilla integrada, así que no se elimina nada -- puedes restaurarla luego desde la sección de plantillas ocultas.",
+    "hideBuiltinTemplateConfirm": "Ocultar",
+    "templateDeletedTitle": "Plantilla eliminada",
+    "templateHiddenTitle": "Plantilla oculta",
+    "templateRestoredTitle": "Plantilla restaurada",
+    "restoreFailedTitle": "Error al restaurar",
+    "restoreFailedFallback": "No se pudo restaurar la plantilla",
+    "deleteFailedTitle": "Error al eliminar",
+    "deleteFailedFallback": "No se pudo eliminar la plantilla",
+    "loadFailedFallback": "No se pudieron cargar las plantillas."
+  }
+}

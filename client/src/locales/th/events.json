@@ -1,0 +1,820 @@
+{
+  "pageHeader": {
+    "title": "Events & Weather",
+    "description": "Change weather and time, play sounds, spawn hordes and vehicles, or run bridge tools.",
+    "refreshPlayers": "รีเฟรชผู้เล่น"
+  },
+  "common": {
+    "playersUnavailable": "player list unavailable",
+    "playersUnavailableTitle": "Player list unavailable",
+    "noPermissionEndangerOrImpersonate": "This action requires the players.endanger_or_impersonate permission, which this role doesn't have.",
+    "noPermissionRconExecute": "This action runs an RCON command and requires the rcon.execute permission, which this role doesn't have."
+  },
+  "statusBar": {
+    "eventTarget": "Event target",
+    "allOnline": "all online",
+    "specific": "เฉพาะ",
+    "selectPlayerAria": "เลือกผู้เล่นเป้าหมาย",
+    "selectPlayerPlaceholder": "เลือกผู้เล่น…",
+    "noPlayersOnline": "ไม่มีผู้เล่นออนไลน์",
+    "onlineCount": "ออนไลน์"
+  },
+  "sidebar": {
+    "searchPlaceholder": "ค้นหาตัวควบคุม",
+    "searchAria": "ค้นหาการควบคุมเหตุการณ์",
+    "sectionsAria": "ส่วนเหตุการณ์",
+    "noMatches": "ไม่มีการควบคุมที่ตรงกับการค้นหานั้น",
+    "bridgeBadge": "สะพาน",
+    "bridgeBadgeTitle": "ความต้องการ PanelBridge",
+    "recentActions": "การกระทำล่าสุด",
+    "noRecentActions": "ไม่มีการดำเนินการล่าสุด — การดำเนินการที่เรียกจากหน้านี้จะถูกบันทึกไว้ที่นี่"
+  },
+  "bridgeOfflineAlert": {
+    "title": "PanelBridge ออฟไลน์อยู่",
+    "description": "การควบคุมเหล่านี้ต้องการสะพาน Lua เชื่อมต่อในการตั้งค่า จากนั้นเริ่มเซิร์ฟเวอร์ PZ",
+    "action": "เปิด PanelBridge การตั้งค่า"
+  },
+  "groups": {
+    "weather": "ตากฝน",
+    "world": "โลก",
+    "sounds": "ออกเสียง",
+    "players": "ผู้เล่น",
+    "advanced": "ขั้นสูง"
+  },
+  "sections": {
+    "rain": {
+      "label": "ฝนและพายุ",
+      "hint": "เริ่มหรือฝนโปรยปรายและพายุทั่วทั้งแผนที่",
+      "keywords": "พายุฝน อากาศแจ่มใส rcon"
+    },
+    "severe": {
+      "label": "สภาพอากาศเลวร้าย",
+      "hint": "พายุหิมะ พายุโซนร้อน และหิมะ",
+      "keywords": "พายุหิมะเขตร้อนที่รุนแรง"
+    },
+    "climate": {
+      "label": "ตัดแต่งสภาพภูมิอากาศ",
+      "hint": "แทนที่หมอก ลม อุณหภูมิ เมฆ ความชื้น และปริมาณน้ำฝน",
+      "keywords": "หมอก อุณหภูมิลม เมฆ เมฆ ความชื้น ปริมาณน้ำฝน"
+    },
+    "visual": {
+      "label": "แสดงผลภาพ",
+      "hint": "ความอิ่มตัวและแสงโดยรอบ",
+      "keywords": "ดูระยะทาง กลางวัน กลางคืน ความอิ่มตัว ความอิ่มตัว ความอิ่มตัวของภาพ การแสดงผลโดยรอบ"
+    },
+    "clock": {
+      "label": "นาฬิกาเกม",
+      "hint": "ตั้งค่าชั่วโมง วัน และเดือนในเกม",
+      "keywords": "เวลาชั่วโมง วันเดือน นาฬิกา รุ่งอรุณ เที่ยงคืน เที่ยงคืน"
+    },
+    "timespeed": {
+      "label": "ความเร็วเวลา",
+      "hint": "เร่งนาฬิกาในเกม รีเซ็ตเมื่อเซิร์ฟเวอร์รีสตาร์ต",
+      "keywords": "ตัวคูณความเร็ว กรอไปข้างหน้าอย่างรวดเร็ว"
+    },
+    "utilities": {
+      "label": "พลังงานและน้ำ",
+      "hint": "คืนค่าหรือปิดกริดไฟฟ้าและน้ำ",
+      "keywords": "ไฟฟ้าสาธารณูปโภคไฟฟ้าปิดการคืนค่า"
+    },
+    "quickSounds": {
+      "label": "เสียงด่วน",
+      "hint": "เฮลิคอปเตอร์ กระสุนปืน ฟ้าผ่า ฟ้าร้อง และสัญญาณเตือนอาคาร",
+      "keywords": "เฮลิคอปเตอร์เสียงปืนสายฟ้าแลบเสียงเตือน"
+    },
+    "targetedSounds": {
+      "label": "เสียงเป้าหมาย",
+      "hint": "วางเสียงล่อบนเครื่องเล่นหรือที่พิกัดโลก",
+      "keywords": "รัศมีเสียงรบกวน พิกัด ล่อเป้าหมาย"
+    },
+    "horde": {
+      "label": "โขลง",
+      "hint": "วางไข่หรือล้างซอมบี้รอบ ๆ ผู้เล่นในเซลล์ที่โหลด",
+      "keywords": "Horde Zombies Swarm Spawn Clear"
+    },
+    "vehicles": {
+      "label": "วางไข่",
+      "hint": "วางไข่รถถัดจากผู้เล่นออนไลน์",
+      "keywords": "รถวางไข่ของยานพาหนะ"
+    },
+    "teleport": {
+      "label": "เทเลพอร์ต",
+      "hint": "ย้ายผู้เล่นไปยังผู้เล่นอื่นหรือเพื่อพิกัด",
+      "keywords": "ย้ายพิกัดย้ายพิกัดเทเลพอร์ต"
+    },
+    "broadcast": {
+      "label": "ออกอากาศ",
+      "hint": "ส่งประกาศทั่วทั้งเซิร์ฟเวอร์",
+      "keywords": "ประกาศ ข้อความ ออกอากาศ แชท คำเตือน"
+    },
+    "bridgeOps": {
+      "label": "เครื่องมือสะพาน",
+      "hint": "เซฟเฮาส์ ฝ่ายต่างๆ ยานพาหนะ และการดำเนินการกลั่นกรอง",
+      "keywords": "การกลั่นกรองฝ่ายเซฟเฮาส์"
+    }
+  },
+  "rain": {
+    "sublabel": "RCON · ใช้ได้เสมอ",
+    "rainLabel": "ฝน",
+    "stormLabel": "พายุ",
+    "startRain": "เริ่มฝนตก",
+    "stopRain": "หยุดฝน",
+    "startStorm": "เริ่มพายุ",
+    "clearWeather": "อากาศแจ่มใส",
+    "rainIntensityAria": "ฝน",
+    "stormDurationAria": "พายุ"
+  },
+  "severe": {
+    "sublabelOnline": "สะพาน · ขั้นสูง",
+    "sublabelOffline": "สะพานออฟไลน์",
+    "blizzardLabel": "พายุหิมะ",
+    "triggerBlizzard": "ทริกเกอร์พายุหิมะ",
+    "tropicalLabel": "พายุโซนร้อน",
+    "triggerTropical": "ทริกเกอร์พายุโซนร้อน",
+    "snowToggleLabel": "หิมะสลับ",
+    "enableSnow": "เปิดใช้งานหิมะ",
+    "disableSnow": "ปิดหิมะ",
+    "stopAllWeather": "หยุดทุกสภาพอากาศ",
+    "blizzardDurationAria": "พายุหิมะ",
+    "tropicalDurationAria": "ระยะเวลาพายุโซนร้อน",
+    "frontLabel": "ด้านหน้าที่กำหนดเอง",
+    "frontStrengthAria": "หน้าสภาพอากาศ",
+    "frontTypeAria": "ประเภทหน้าสภาพอากาศ",
+    "frontStationary": "เครื่องเขียน",
+    "frontCold": "หน้าเย็น",
+    "frontWarm": "ด้านหน้าอบอุ่น",
+    "triggerFront": "สร้างด้านหน้า",
+    "helicopterLabel": "เฮลิคอปเตอร์",
+    "helicopterTip": "ดึงซอมบี้ที่อยู่ใกล้เคียงเข้าหาเสียง ไม่ใช่แค่บรรยากาศ สามารถนำฝูงชนลงมาที่ผู้เล่นใกล้เส้นทางการบิน",
+    "triggerHelicopter": "ทริกเกอร์เฮลิคอปเตอร์",
+    "stopHelicopter": "หยุดเฮลิคอปเตอร์"
+  },
+  "climate": {
+    "sublabelOnline": "สะพาน · การแทนที่ผู้ดูแลระบบ",
+    "sublabelOffline": "สะพานออฟไลน์",
+    "reset": "รีเซ็ต",
+    "fog": "หมอก",
+    "wind": "ลม",
+    "temperature": "อุณหภูมิ",
+    "clouds": "เมฆ",
+    "humidity": "ความชื้น",
+    "precipitation": "ตกตะกอน",
+    "applyAll": "ใช้ทั้งหมด",
+    "rainWithPercent": "ฝน · {{percent}}%",
+    "rainTooltip": "เริ่มฝนโดยใช้ความเข้มของตัวเลื่อนตกตะกอน (ขั้นต่ำ 5%)",
+    "stopRain": "หยุดฝน",
+    "fogAria": "ความเข้มของหมอก",
+    "windAria": "ความเข้มของลม",
+    "temperatureAria": "อุณหภูมิ",
+    "cloudsAria": "ความเข้มของเมฆ",
+    "humidityAria": "ความชื้น",
+    "precipitationAria": "ความเข้มของการตกตะกอน",
+    "liveConditions": "สด:",
+    "thunderstorm": "พายุฝนฟ้าคะนอง",
+    "snowing": "หิมะ",
+    "raining": "ฝน",
+    "clear": "ชัดเจน",
+    "windReading": "{{speed}} กม./ชม. @ {{angle}}°",
+    "weatherActive": "ใช้งาน",
+    "weatherInactive": "ซึม"
+  },
+  "visual": {
+    "sublabelOnline": "สะพาน · การแทนที่ผู้ดูแลระบบ",
+    "sublabelOffline": "สะพานออฟไลน์",
+    "reset": "รีเซ็ต",
+    "viewDistance": "มุมมอง",
+    "dayLight": "ความแรงของเวลากลางวัน",
+    "nightStrength": "คืนความแรง",
+    "desaturation": "desaturation",
+    "ambient": "แสงรอบข้าง",
+    "applyAll": "ใช้ทั้งหมด",
+    "viewDistanceAria": "ดูระยะ",
+    "dayLightAria": "ช่วงกลางวัน",
+    "nightStrengthAria": "คืนความแรง",
+    "desaturationAria": "desaturation",
+    "ambientAria": "แสงรอบข้าง"
+  },
+  "clock": {
+    "sublabel": "สะพาน·โลกวันที่และเวลา",
+    "hour": "ชั่วโมง",
+    "dawn": "รุ่งอรุณ",
+    "noon": "เที่ยง",
+    "dusk": "ค่ำ",
+    "midnight": "เที่ยงคืน",
+    "day": "วัน",
+    "month": "เดือน",
+    "applyTimeDate": "สมัครเวลา & วันที่",
+    "hourAria": "ชั่วโมงเกม",
+    "dayAria": "วันเกม",
+    "monthAria": "เดือนเกม",
+    "months": {
+      "1": "มกราคม",
+      "2": "กุมภาพันธ์",
+      "3": "มีนาคม",
+      "4": "เมษายน",
+      "5": "พฤษภาคม",
+      "6": "มิถุนายน",
+      "7": "กรกฎาคม",
+      "8": "สิงหาคม",
+      "9": "กันยายน",
+      "10": "ตุลาคม",
+      "11": "พฤศจิกายน",
+      "12": "ธันวาคม"
+    }
+  },
+  "timespeed": {
+    "sublabel": "สะพาน · รีเซ็ตเมื่อรีสตาร์ต",
+    "description": "เร่งนาฬิกาในเกม มีประโยชน์สำหรับการทดสอบสภาพอากาศ รอบกลางวัน/กลางคืน หรือเหตุการณ์ที่ส่งต่ออย่างรวดเร็ว รีเซ็ตเป็น 1 × เมื่อเซิร์ฟเวอร์รีสตาร์ต",
+    "multiplier": "ตัวคูณ",
+    "applySpeed": "ใช้ความเร็ว",
+    "speedAria": "ความเร็วเวลา"
+  },
+  "utilities": {
+    "sublabel": "กริดพลังงานและน้ำ",
+    "refresh": "ทำให้มีชีวิตชีวา",
+    "b42Warning": "Build 42 multiplayer: sandbox changes don't reach connected clients yet.",
+    "power": "อำนาจ",
+    "water": "น้ำ",
+    "statusOnline": "ออนไลน์",
+    "statusOffline": "ความแพร่หลาย",
+    "statusPending": "…",
+    "restore": "คืนค่า",
+    "shutOff": "ปิด",
+    "timingReasoning": "ตัวดัดแปลง {{modifier}} · วันโลก {{day}} · {{nights}}คืนรอด",
+    "modifierNever": "ไม่เคย"
+  },
+  "quickSounds": {
+    "sublabel": "RCON · ดึงดูดซอมบี้",
+    "hint": "Lightning & Thunder Strike ผู้เล่นที่เลือก (หรือสุ่มถ้า “ออนไลน์ทั้งหมด”) · สัญญาณเตือนภัยต้องการผู้ดูแลระบบในเกม",
+    "helicopter": "เฮลิคอปเตอร์",
+    "gunshot": "กระสุนปืน",
+    "lightning": "lightning",
+    "thunder": "thunder",
+    "alarm": "building alarm · admin in-game",
+    "noPlayersOnlineTitle": "No players online",
+    "lightningTooltip": "Strikes the selected player, or a random one if “all online” is active",
+    "thunderTooltip": "Thunders over the selected player, or a random one if “all online” is active",
+    "alarmTooltip": "Requires admin character in-game — triggers at admin location"
+  },
+  "targetedSounds": {
+    "sublabelOnline": "bridge · custom noise",
+    "sublabelOffline": "สะพานออฟไลน์",
+    "radius": "radius",
+    "volume": "volume",
+    "atTargetLocation": "at target location",
+    "pickSpecificPlayer": "pick a specific player",
+    "gunshot": "กระสุนปืน",
+    "alarm": "alarm",
+    "noise": "noise",
+    "atWorldCoords": "at world coords",
+    "coordRange": "kentucky · 0 – 15000",
+    "x": "x",
+    "y": "y",
+    "radiusAria": "Sound radius",
+    "volumeAria": "Sound volume",
+    "worldXAria": "Sound world X coordinate",
+    "worldYAria": "Sound world Y coordinate"
+  },
+  "horde": {
+    "sublabelOnline": "bridge · loaded cells only",
+    "sublabelOffline": "สะพานออฟไลน์",
+    "count": "count",
+    "spawnNear": "spawn near {{target}}",
+    "spawnBehind": "spawn behind {{target}}",
+    "random": "ตามเรื่อง",
+    "targetFallback": "เป้า",
+    "permissionRequired": "ต้องได้รับอนุญาต \"อันตรายหรือแอบอ้างเป็นผู้เล่น\"",
+    "clearLoadedZombies": "ซอมบี้ที่โหลดชัดเจน",
+    "removeAllConfirmTitle": "ล้างซอมบี้ที่โหลดทั้งหมด?",
+    "removeAllConfirmDescription": "สิ่งนี้จะลบซอมบี้ทุกตัวในเซลล์ที่โหลดได้ทันที ทั้งเซิร์ฟเวอร์ รวมถึงผู้เล่นที่กำลังต่อสู้อยู่ ซอมบี้เกิดขึ้นใหม่เมื่อเวลาผ่านไป แต่สิ่งนี้จะจบลงที่การเผชิญหน้าในตอนนี้สำหรับใครก็ตามที่อยู่ในนั้น",
+    "noPlayersOnlineTitle": "No players online",
+    "bridgeOfflineTitle": "สะพานออฟไลน์",
+    "sizeAria": "horde size",
+    "clearRadius": "รัศมีใส",
+    "clearRadiusAria": "รัศมีใส-ใกล้-ผู้เล่น",
+    "clearNear": "ใสใกล้{{target}}",
+    "clearNearConfirmTitle": "ซอมบี้เคลียร์ใกล้เครื่องเล่นนี้?",
+    "clearNearConfirmDescTargeted": "This instantly removes every zombie within the chosen radius of {{player}} -- including any they're currently fighting. Zombies respawn over time, but this ends that encounter right now for them.",
+    "clearNearConfirmDescRandom": "สิ่งนี้จะลบซอมบี้ทุกตัวทันทีภายในรัศมีที่เลือกของผู้เล่นออนไลน์แบบสุ่ม รวมถึงพวกเขากำลังต่อสู้อยู่ ซอมบี้เกิดขึ้นใหม่เมื่อเวลาผ่านไป แต่สิ่งนี้จะจบลงที่การเผชิญหน้าสำหรับพวกเขาในตอนนี้",
+    "spawnConfirmTitle": "Spawn {{size}} zombies?",
+    "spawnConfirmDescTargeted": "A horde of {{size}} zombies appears close to {{player}} right away. It stays in the world until it is killed or cleared.",
+    "spawnConfirmDescRandom": "A horde of {{size}} zombies appears close to a random online player right away. It stays in the world until it is killed or cleared."
+  },
+  "vehicles": {
+    "sublabel": "RCON · วางไข่ข้างผู้เล่น",
+    "vehicle": "พาหนะ",
+    "selectPlaceholder": "เลือกรถ…",
+    "spawnFor": "วางไข่",
+    "spawnForTip": "ใช้งานได้เฉพาะเมื่อผู้เล่นอยู่ชั้นล่างหรือในห้องใต้ดิน — ล้มเหลวหากอยู่ชั้นบน",
+    "noPlayersOnline": "ไม่มีผู้เล่นออนไลน์",
+    "selectVehicleFirstTitle": "เลือกรถก่อน",
+    "typeAria": "ประเภทรถ",
+    "names": {
+      "VanAmbulance": "รถพยาบาล",
+      "PickUpVanLightsPolice": "รถตู้ตำรวจ",
+      "CarLightsPolice": "รถตำรวจ",
+      "PickUpTruckMccoy": "รถกระบะ",
+      "Van": "รถตู้",
+      "ModernCar": "รถโมเดิร์น",
+      "SportsCar": "รถสปอร์ต",
+      "SUV": "SUV",
+      "StepVan": "สเต็ปรถตู้",
+      "Taxi": "แท็กซี่"
+    }
+  },
+  "teleport": {
+    "sublabel": "RCON · ย้ายผู้เล่นในอวกาศโลก",
+    "playerToPlayer": "ผู้เล่น → ผู้เล่น",
+    "playerToMove": "ผู้เล่นที่จะย้าย",
+    "selectPlayerPlaceholder": "เลือกผู้เล่น…",
+    "noPlayersOnline": "ไม่มีผู้เล่นออนไลน์",
+    "moveTo": "ย้ายไปที่",
+    "needTwoPlayers": "ต้องการผู้เล่น 2+ คน ออนไลน์",
+    "toCoordinates": "ไปยังพิกัด",
+    "x": "x",
+    "y": "y",
+    "z": "z",
+    "zTip": "พื้นอาคารไม่ใช่ความสูง — 0 คือระดับพื้นดิน ที่สูงกว่าคือชั้นบน",
+    "teleportSelf": "เทเลพอร์ตตัวเอง",
+    "teleportSelfTitle": "เทเลพอร์ตตัวเอง (ผู้ดูแลระบบต้องอยู่ในเกม)",
+    "teleportTarget": "เทเลพอร์ต {{target}}",
+    "targetFallback": "เป้า",
+    "teleportPlayerTitle": "เทเลพอร์ตที่เลือกมาเพื่อพิกัด",
+    "presetsHint": "Muldraugh 10500,9700 · เวสต์พอยต์ 11800,6900 · ริเวอร์ไซด์ 6500,5300",
+    "playerToMoveAria": "ผู้เล่นที่จะย้าย",
+    "xAria": "เทเลพอร์ต x พิกัด",
+    "yAria": "พิกัดเทเลพอร์ต y",
+    "zAria": "teleport Z ระดับ"
+  },
+  "broadcast": {
+    "sublabel": "RCON · ข้อความทั้งเซิร์ฟเวอร์",
+    "message": "คำพูดที่ฝากไปให้",
+    "charCount": "{{count}}/500",
+    "placeholder": "ใส่ประกาศ…",
+    "presetEventWarning": "คำเตือนเหตุการณ์",
+    "presetLootNotice": "แจ้งปล้น",
+    "presetHordeAlert": "Horde Alert",
+    "broadcastMessage": "ข้อความออกอากาศ",
+    "messageAria": "ข้อความประกาศเซิร์ฟเวอร์",
+    "messages": {
+      "eventWarning": "คำเตือน: เหตุการณ์ที่เข้ามา!",
+      "lootNotice": "ตรวจสอบสินค้าคงคลังของคุณเพื่อความประหลาดใจ!",
+      "hordeAlert": "รีบไป ฝูงชนกำลังมา!"
+    }
+  },
+  "bridgeOps": {
+    "sublabelOnline": "สะพาน · {{count}} การดำเนินการ",
+    "sublabelOffline": "สะพานออฟไลน์ · อภิสิทธิ์",
+    "lastRunPrefix": "ล่าสุด · {{time}}",
+    "neverRun": "ไม่เคยทำงาน",
+    "operationLabel": "การดำเนินการ",
+    "operationHint": "เลือกการดำเนินการ กรอกข้อมูลในฟิลด์ที่จำเป็น และเรียกใช้",
+    "operationSelectAria": "เลือกการทำงาน",
+    "operationSelectPlaceholder": "เลือกการทำงาน",
+    "operationGroupsLabel": "กลุ่มปฏิบัติการ",
+    "operationGroupsHint": "เรียกดูตามหมวดหมู่: อาณาเขต ยานพาหนะ เหตุการณ์ และการกลั่นกรอง",
+    "quickPicks": "เลือกด่วน: {{group}}",
+    "optionsCount": "{{count}}",
+    "operationInputsLabel": "อินพุตการทำงาน",
+    "operationInputsHint": "กรอกข้อมูลในฟิลด์ที่จำเป็น แผงควบคุมจะตรวจสอบอินพุตของคุณก่อนส่ง",
+    "needsAttentionBadge": "ต้องการความสนใจ",
+    "noInputsBadge": "ไม่ต้องใส่",
+    "readyBadge": "พร้อม",
+    "requiredFieldsCompleted": "ฟิลด์ที่จำเป็นเสร็จสมบูรณ์",
+    "noAdditionalInputs": "การดำเนินการนี้ทำงานโดยไม่มีอินพุตเพิ่มเติม",
+    "loadingServerOptions": "กำลังโหลดตัวเลือกเซิร์ฟเวอร์...",
+    "noServerOptionsAvailable": "ไม่มีตัวเลือกเซิร์ฟเวอร์",
+    "loadingOptionsFromServer": "กำลังโหลดตัวเลือกจากเซิร์ฟเวอร์...",
+    "noOptionsLoadedYet": "ยังไม่มีตัวเลือกที่โหลดจากเซิร์ฟเวอร์",
+    "manualEntryAria": "{{label}} (รายการด้วยตนเอง)",
+    "manualEntryPlaceholder": "พิมพ์ค่าด้วยตนเอง",
+    "loadedFromServer": "โหลดจากข้อมูลเซิร์ฟเวอร์",
+    "waitingForData": "รอให้ข้อมูลเซิร์ฟเวอร์/บริดจ์เติมกล่องคำสั่งผสมนี้",
+    "serverListUnavailable": "รายการเซิร์ฟเวอร์ไม่พร้อมใช้งาน เปิดใช้งานรายการด้วยตนเองสำหรับการกู้คืน",
+    "refreshingLists": "รายการตัวเลือกสะพานรีเฟรช ...",
+    "bridgeListsUpdated": "รายการสะพานปรับปรุง {{time}}",
+    "bridgeListsNotLoaded": "รายการบริดจ์ยังไม่โหลด",
+    "refreshLists": "รายการรีเฟรช",
+    "fieldsPrefilledNote": "ฟิลด์ถูกเติมล่วงหน้าจากอินพุตของคุณ",
+    "lastRun": "วิ่งครั้งสุดท้าย: {{time}}",
+    "notRunYet": "ยังไม่วิ่ง",
+    "bridgeFileLink": "ลิงค์ไฟล์บริดจ์: {{summary}}",
+    "moderationConfirmTitle": "Run {{operation}}?",
+    "moderationConfirmDescription": "สิ่งนี้จะส่งคำสั่งการกลั่นกรองที่แท้จริงผ่าน Live Bridge{{target}}{{reason}} ตรวจสอบค่าด้านบนอีกครั้งก่อนดำเนินการต่อ",
+    "moderationConfirmTarget": " การกำหนดเป้าหมาย {{target}}",
+    "moderationConfirmReason": " (เหตุผล: {{reason}})",
+    "moderationConfirmButton": "เรียกใช้การทำงาน",
+    "runOperation": "เรียกใช้การทำงาน",
+    "resetFields": "รีเซ็ตฟิลด์",
+    "clearResults": "ผลลัพธ์ที่ชัดเจน",
+    "readyStatus": "พร้อม",
+    "bridgeOfflineReason": "สะพานออฟไลน์ เปิดการตั้งค่าเพื่อเชื่อมต่อใหม่ PanelBridge",
+    "operationInProgressReason": "กำลังดำเนินการอยู่ รอให้เสร็จสิ้นก่อนที่จะส่งคำสั่งอื่น",
+    "requiredSuffix": " *"
+  },
+  "operationGroups": {
+    "territory": {
+      "label": "อาณาเขต",
+      "description": "เซฟเฮาส์และการบริหารฝ่าย"
+    },
+    "vehicles": {
+      "label": "รถ",
+      "description": "การซ่อมแซม สัญญาณเตือนภัย ไซเรน และล็อคการจัดเก็บ"
+    },
+    "events": {
+      "label": "อีเวนต์",
+      "description": "ฝูง โครงสร้างพื้นฐาน และลำดับสคริปต์"
+    },
+    "moderation": {
+      "label": "ความพอเหมาะ",
+      "description": "Kick and ban actions through BanSystem."
+    }
+  },
+  "operations": {
+    "getSafehouses": {
+      "label": "รายชื่อเซฟเฮาส์",
+      "description": "รับเซฟเฮาส์และข้อมูลเมตาทั้งหมด"
+    },
+    "safehouseAddPlayer": {
+      "label": "Safehouse เพิ่มผู้เล่น",
+      "description": "เพิ่มผู้เล่นในเซฟเฮาส์"
+    },
+    "safehouseRemovePlayer": {
+      "label": "Safehouse ถอดเครื่องเล่น",
+      "description": "ลบผู้เล่นออกจากเซฟเฮาส์"
+    },
+    "safehouseSetOwner": {
+      "label": "เจ้าของชุดเซฟเฮาส์",
+      "description": "โอนกรรมสิทธิ์ในเซฟเฮาส์"
+    },
+    "safehouseSetRespawn": {
+      "label": "เซฟเฮาส์",
+      "description": "เปิด/ปิดการเกิดใหม่ใน Safehouse สำหรับผู้เล่น"
+    },
+    "getFactions": {
+      "label": "รายชื่อฝ่าย",
+      "description": "รับทุกกลุ่มและสมาชิก"
+    },
+    "createFaction": {
+      "label": "สร้างฝ่าย",
+      "description": "สร้างฝ่ายใหม่"
+    },
+    "factionAddPlayer": {
+      "label": "ฝ่ายเพิ่มผู้เล่น",
+      "description": "เพิ่มผู้เล่นให้กับฝ่าย"
+    },
+    "factionRemovePlayer": {
+      "label": "ฝ่ายลบผู้เล่น",
+      "description": "ลบผู้เล่นออกจากฝ่าย"
+    },
+    "factionSetTag": {
+      "label": "แท็กเซต",
+      "description": "ตั้งแท็กฝ่ายสั้น."
+    },
+    "removeFaction": {
+      "label": "ลบฝ่าย",
+      "description": "ลบฝ่าย"
+    },
+    "getVehiclesDetailed": {
+      "label": "รายชื่อยานพาหนะ",
+      "description": "แสดงรายการยานพาหนะที่โหลดด้วย telemetry"
+    },
+    "triggerSwarmEvent": {
+      "label": "เหตุการณ์ทริกเกอร์",
+      "description": "ซอมบี้วางไข่ในพื้นที่สี่เหลี่ยม"
+    },
+    "runEventSequence": {
+      "label": "เรียกใช้ลำดับเหตุการณ์",
+      "description": "เรียกใช้การแชทแบบล่ามโซ่/สภาพอากาศ/ฝูง/ยูทิลิตี้/เสียงรบกวน"
+    },
+    "getInfrastructureSnapshot": {
+      "label": "ภาพรวมโครงสร้างพื้นฐาน",
+      "description": "อ่านสถานะไฮโดร/สภาพอากาศและจุดตัวอย่างที่เป็นทางเลือก"
+    },
+    "moderationKickUser": {
+      "label": "เตะผู้ใช้",
+      "description": "เตะผู้เล่นผ่านระบบ BanSystem"
+    },
+    "moderationBanUser": {
+      "label": "ห้ามผู้ใช้",
+      "description": "Ban or unban by username only -- this does not ban their IP address. Use the Players page for a combined username+IP ban."
+    },
+    "moderationBanIP": {
+      "label": "บ้าน IP",
+      "description": "แบนหรือเลิกแบน IPที่อยู่"
+    },
+    "moderationBanSteamID": {
+      "label": "แบน SteamID",
+      "description": "แบนหรือเลิกแบนSteamID."
+    }
+  },
+  "operationForms": {
+    "safehouseRef": "โรงเก็บของ",
+    "selectSafehouse": "เลือกเซฟเฮาส์",
+    "playerUsername": "ชื่อผู้ใช้",
+    "selectPlayer": "เลือกผู้เล่น",
+    "newOwner": "เจ้าของใหม่",
+    "allowRespawn": "อนุญาตให้เกิดใหม่",
+    "factionName": "ชื่อฝ่าย",
+    "selectFaction": "เลือกฝ่าย",
+    "ownerUsername": "เจ้าของชื่อผู้ใช้",
+    "tag": "แท็ก",
+    "tagPlaceholder": "ติดป้าย",
+    "tagPatternHint": "ใช้อักขระ 1-12 ตัว: ตัวอักษร ตัวเลข ขีดล่าง หรือเส้นประ",
+    "zombieCount": "นับซอมบี้",
+    "x1": "X1",
+    "y1": "Y1",
+    "x2": "X2",
+    "y2": "Y2",
+    "sequencePreset": "ลำดับที่ตั้งไว้ล่วงหน้า",
+    "presetStormAlert": "ลำดับการแจ้งเตือนพายุ",
+    "presetPanicNoise": "ลำดับเสียงอันตื่นตระหนก",
+    "presetUtilitiesShutdown": "ยูทิลิตี้ปิดลำดับ",
+    "broadcastMessage": "ข้อความออกอากาศ",
+    "xOptional": "x (ไม่จำเป็น)",
+    "yOptional": "Y (optional)",
+    "zOptional": "Z (optional)",
+    "username": "ชื่อผู้ใช้",
+    "reason": "Reason",
+    "banUser": "ห้ามผู้ใช้",
+    "ipAddress": "IP Address",
+    "ipPatternHint": "Enter a valid IPv4 address (example: 127.0.0.1).",
+    "banIp": "บ้าน IP",
+    "steamId": "Steam ID",
+    "steamIdPatternHint": "Steam ID must be exactly 17 digits.",
+    "banSteamId": "แบน SteamID",
+    "reasonRuleViolation": "Rule violation",
+    "reasonAbuse": "Abuse",
+    "reasonHarassment": "Harassment",
+    "reasonCheating": "Cheating"
+  },
+  "resultDisplay": {
+    "operationFailed": "Operation Failed",
+    "unknownError": "ข้อผิดพลาดที่ไม่รู้จัก",
+    "noVehiclesTitle": "No Vehicles Found",
+    "noVehiclesDesc": "No vehicles are currently loaded in any active cell.",
+    "vehiclesLoaded_one": "{{count}} Vehicle Loaded",
+    "vehiclesLoaded_other": "{{count}} Vehicles Loaded",
+    "idHeader": "ID",
+    "typeHeader": "Type",
+    "locationHeader": "Location",
+    "batteryHeader": "Battery",
+    "statusHeader": "สถานะ",
+    "actionsHeader": "การปฏิบัติ",
+    "alarmBadge": "Alarm",
+    "sirenBadge": "Siren",
+    "lockedBadge": "ล็อค",
+    "openBadge": "เปิด",
+    "repairButton": "ซ่อม",
+    "alarmOnButton": "ปลุกเปิด",
+    "alarmOffButton": "สัญญาณเตือน",
+    "sirenOnButton": "ไซเรน",
+    "sirenOffButton": "ไซเรนออก",
+    "lockButton": "ล็อค",
+    "unlockButton": "ปลดล็อค",
+    "vehicleRepairedLabel": "รถ#{{id}}ซ่อมแล้ว",
+    "alarmEnabledLabel": "ปลุกเปิดใช้งานเมื่อ #{{id}}",
+    "alarmDisabledLabel": "ปิดใช้งานการเตือนเมื่อ #{{id}}",
+    "sirenEnabledLabel": "ไซเรนเปิดใช้งานเมื่อ #{{id}}",
+    "sirenDisabledLabel": "ไซเรนถูกปิดการใช้งาน #{{id}}",
+    "trunkUnlockedLabel": "ปลดล็อคลำตัวเมื่อ #{{id}}",
+    "trunkLockedLabel": "ลำต้นล็อค #{{id}}",
+    "noSafehousesTitle": "ไม่พบตู้เซฟ",
+    "noSafehousesDesc": "ไม่มีการอ้างสิทธิ์ในเซิฟเวอร์นี้",
+    "safehousesCount_one": "{{count}}เซฟเฮาส์",
+    "safehousesCount_other": "{{count}}เซฟเฮาส์",
+    "safehouseFallback": "เซฟเฮาส์ {{n}}",
+    "ownerPrefix": "เจ้าของ: {{owner}}",
+    "membersCount_one": "{{count}} member",
+    "membersCount_other": "{{count}} members",
+    "membersListPrefix": "สมาชิก: {{list}}",
+    "addPlayerButton": "+ ผู้เล่น",
+    "addPlayerSelectLabel": "ผู้เล่นที่จะเพิ่มใน {{title}}",
+    "addPlayerSelectPlaceholder": "เลือกผู้เล่น…",
+    "addedPlayerLabel": "เพิ่ม {{username}} ถึง {{title}}",
+    "noFactionsTitle": "ไม่พบกลุ่ม",
+    "noFactionsDesc": "ไม่มีฝ่ายใดอยู่ในเซิร์ฟเวอร์นี้",
+    "factionsCount_one": "{{count}}ฝ่าย",
+    "factionsCount_other": "{{count}} ฝ่าย",
+    "factionFallback": "ฝ่าย {{n}}",
+    "noDataTitle": "ไม่มีข้อมูล",
+    "emptyResponse": "ตอบกลับว่างเปล่า",
+    "infrastructureSnapshotTitle": "ภาพรวมโครงสร้างพื้นฐาน",
+    "hideDetails": "ซ่อนรายละเอียด",
+    "showDetails": "แสดงรายละเอียด",
+    "sequenceAllSucceededTitle": "ลำดับเหตุการณ์เสร็จสมบูรณ์",
+    "sequencePartialTitle": "{{failed}}ของ {{executed}} ขั้นตอนล้มเหลว",
+    "sequenceAllFailedTitle": "ลำดับเหตุการณ์ล้มเหลว",
+    "sequenceExecutedCount_one": "{{executed}} ขั้นตอนวิ่ง",
+    "sequenceExecutedCount_other": "{{executed}}ขั้นตอนวิ่ง",
+    "sequenceFailedStepsTitle": "ขั้นตอนล้มเหลว",
+    "sequenceStepIndex": "ขั้นตอน {{index}}"
+  },
+  "successCopy": {
+    "rainStarted": {
+      "title": "ฝนเริ่มตก",
+      "description": "ขณะนี้ Rain เปิดใช้งานบนเซิร์ฟเวอร์แล้ว"
+    },
+    "rainStopped": {
+      "title": "ฝนหยุดตก",
+      "description": "น้ำฝนถูกล้าง"
+    },
+    "stormTriggered": {
+      "title": "พายุเกิดขึ้น",
+      "description": "เหตุการณ์พายุเปิดใช้งานแล้ว"
+    },
+    "tropicalStormTriggered": {
+      "title": "พายุโซนร้อนถูกกระตุ้น",
+      "description": "ขณะนี้สภาพอากาศที่มีความเข้มข้นสูง"
+    },
+    "blizzardTriggered": {
+      "title": "พายุหิมะถูกกระตุ้น",
+      "description": "เหตุการณ์พายุหิมะกำลังทำงานอยู่"
+    },
+    "weatherCleared": {
+      "title": "อากาศปลอดโปร่ง",
+      "description": "สภาพอากาศที่ถูกบังคับทั้งหมดถูกลบออก"
+    },
+    "weatherFrontGenerated": {
+      "title": "สร้างหน้าสภาพอากาศ",
+      "description": "ขณะนี้สภาพอากาศใหม่กำลังเคลื่อนผ่านเซิร์ฟเวอร์"
+    },
+    "snowEnabled": {
+      "title": "เปิดใช้งานหิมะ",
+      "description": "ปริมาณน้ำฝนหิมะกำลังทำงานอยู่"
+    },
+    "snowDisabled": {
+      "title": "หิมะตก",
+      "description": "หิมะตก"
+    },
+    "climateReset": {
+      "title": "การรีเซ็ตสภาพภูมิอากาศ",
+      "description": "การแทนที่สภาพอากาศทั้งหมดชัดเจน"
+    },
+    "fogUpdated": {
+      "title": "FOG อัปเดต",
+      "description": "ความหนาแน่นของหมอกที่ใช้กับเซิร์ฟเวอร์"
+    },
+    "windUpdated": {
+      "title": "ลมอัพเดท",
+      "description": "ความเข้มของลมที่ใช้กับเซิร์ฟเวอร์"
+    },
+    "temperatureUpdated": {
+      "title": "อุณหภูมิอัพเดท",
+      "description": "อุณหภูมิที่ใช้กับเซิร์ฟเวอร์"
+    },
+    "cloudsUpdated": {
+      "title": "อัปเดตคลาวด์แล้ว",
+      "description": "ความเข้มของคลาวด์ที่ใช้กับเซิร์ฟเวอร์"
+    },
+    "humidityUpdated": {
+      "title": "ปรับปรุงความชื้น",
+      "description": "ระดับความชื้นที่ใช้กับเซิร์ฟเวอร์"
+    },
+    "precipitationUpdated": {
+      "title": "ปรับปรุงปริมาณน้ำฝน",
+      "description": "ความเข้มของปริมาณน้ำฝนที่ใช้กับเซิร์ฟเวอร์"
+    },
+    "timeUpdated": {
+      "title": "เวลาอัพเดท",
+      "description": "ปรับวันที่และเวลาในเกม"
+    },
+    "utilitiesRestored": {
+      "title": "ยูทิลิตี้คืนค่า",
+      "description": "พลังงานและน้ำกลับมาออนไลน์"
+    },
+    "utilitiesShutDown": {
+      "title": "ยูทิลิตี้ปิดตัวลง",
+      "description": "พลังงานและน้ำถูกตัด"
+    },
+    "powerRestored": {
+      "title": "คืนค่าไฟแล้ว",
+      "description": "บริการไฟฟ้ากลับมาออนไลน์แล้ว"
+    },
+    "waterRestored": {
+      "title": "คืนน้ำ",
+      "description": "น้ำกลับมาออนไลน์"
+    },
+    "powerShutDown": {
+      "title": "ปิดเครื่อง",
+      "description": "บริการไฟฟ้าถูกตัด"
+    },
+    "waterShutDown": {
+      "title": "น้ำปิด",
+      "description": "บริการน้ำถูกตัด"
+    },
+    "helicopterTriggered": {
+      "title": "Helicopter Triggered",
+      "description": "งานเฮลิคอปเตอร์กำลังทำงานอยู่"
+    },
+    "helicopterEventTriggered": {
+      "title": "เหตุการณ์เฮลิคอปเตอร์เกิดขึ้น",
+      "description": "ขณะนี้งานเฮลิคอปเตอร์ทั่วทั้งเซิร์ฟเวอร์เปิดใช้งานอยู่"
+    },
+    "helicopterEventStopped": {
+      "title": "Helicopter Event Stopped",
+      "description": "สัญญาณหยุดที่ส่งสำหรับเหตุการณ์เฮลิคอปเตอร์ทั่วทั้งเซิร์ฟเวอร์"
+    },
+    "gunshotTriggered": {
+      "title": "กระสุนปืน",
+      "description": "มีการสร้างเสียงปืนขึ้น"
+    },
+    "alarmTriggered": {
+      "title": "ปลุก",
+      "description": "มีการเรียกสัญญาณเตือน"
+    },
+    "noiseCreated": {
+      "title": "สร้างเสียงรบกวน",
+      "description": "มีการวางเสียงล่อแบบกำหนดเอง"
+    },
+    "lightningTriggered": {
+      "title": "ฟ้าผ่า",
+      "description": "มีการเรียกสายฟ้าแลบ"
+    },
+    "thunderTriggered": {
+      "title": "ฟ้าร้อง",
+      "description": "กิจกรรม Thunder เปิดใช้งานอยู่"
+    },
+    "hordeSpawned": {
+      "title": "ฝูง",
+      "description": "มีการสร้างกลุ่มซอมบี้"
+    },
+    "rearHordeSpawned": {
+      "title": "ฝูงหลังเกิด",
+      "description": "กลุ่มซอมบี้เกิดหลังเป้าหมาย"
+    },
+    "zombiesCleared": {
+      "title": "ซอมบี้เคลียร์",
+      "description": "ซอมบี้ทั้งหมดถูกลบออกจากเซลล์ที่โหลดแล้ว"
+    },
+    "zombiesClearedNear": {
+      "title": "ซอมบี้ใกล้เคลียร์",
+      "description": "ซอมบี้ใกล้เป้าหมายถูกลบออกแล้ว"
+    },
+    "timeSpeedUpdated": {
+      "title": "อัปเดตความเร็วของเวลาแล้ว",
+      "description": "ตัวคูณเวลามีการเปลี่ยนแปลง"
+    },
+    "teleportComplete": {
+      "title": "เทเลพอร์ตเสร็จสมบูรณ์",
+      "description": "เป้าหมายถูกย้ายแล้ว"
+    },
+    "vehicleSpawned": {
+      "title": "ยานพาหนะเกิด",
+      "description": "รถส่งไปยังผู้เล่นเป้าหมาย"
+    },
+    "announcementSent": {
+      "title": "ส่งประกาศ",
+      "description": "ข้อความออกอากาศไปยังผู้เล่นทุกคน"
+    },
+    "climateApplied": {
+      "title": "สภาพอากาศ",
+      "description": "อัปเดตพารามิเตอร์สภาพอากาศทั้งหมดแล้ว"
+    },
+    "visualApplied": {
+      "title": "การตั้งค่าภาพที่ใช้",
+      "description": "อัปเดตพารามิเตอร์ภาพทั้งหมดแล้ว"
+    },
+    "actionCompleteDefault": {
+      "title": "การดำเนินการเสร็จสมบูรณ์",
+      "description": "{{action}} เสร็จเรียบร้อยแล้ว"
+    }
+  },
+  "toasts": {
+    "actionFailedTitle": "{{action}}ล้มเหลว",
+    "bridgeUnverifiedDesc": "{{action}} was sent, but the mod could not confirm it took effect.",
+    "bridgeOldBridgeDesc": "{{action}} may have worked, but this PanelBridge mod version doesn't report back whether it did. Update the mod to confirm results.",
+    "bridgeFailedDesc": "{{message}}. ตรวจสอบการเชื่อมต่อบริดจ์/เซิร์ฟเวอร์แล้วลองอีกครั้ง",
+    "commandFailedDesc": "{{message}}. ตรวจสอบการตั้งค่าคำสั่งและลองอีกครั้ง",
+    "commandFailedFallback": "คำสั่งล้มเหลว",
+    "bridgeCommandFailedFallback": "คำสั่งบริดจ์ล้มเหลว",
+    "notPersistedDesc": "Applied to the running world only — SandboxVars.lua was not updated ({{reason}}), so a server restart will undo this.",
+    "notPersistedUnknownReason": "ไม่ทราบสาเหตุ",
+    "keptInWorldSandboxDesc": "เก็บไว้ในการตั้งค่าที่บันทึกไว้ของโลก (map_sand.bin) ดังนั้นมันจึงคงอยู่ผ่านการรีสตาร์ต",
+    "worldSandboxNotKeptDesc": "Applied to the running world, but the world's saved settings (map_sand.bin), which the game loads over SandboxVars.lua on every start, were not updated, so a restart undoes this. An older PanelBridge doesn't update them. With the server stopped, Server Config can switch this world to SandboxVars.lua.",
+    "powerDidNotTakeEffectDesc": "The server reports power is still {{state}} — the change didn't take effect.",
+    "noPlayersOnlineError": "No players online",
+    "targetPlayerRequiredHorde": "ผู้เล่นเป้าหมายที่จำเป็นสำหรับการวางไข่ของ Horde",
+    "operationCompletedDesc": "ดำเนินการเรียบร้อยแล้ว",
+    "operationFailedFallback": "การดำเนินการล้มเหลว",
+    "bridgeNotConnectedTitle": "ไม่ได้เชื่อมต่อสะพาน",
+    "bridgeNotConnectedDesc": "เชื่อมต่อ PanelBridge ในการตั้งค่าก่อนเรียกใช้การทำงานขั้นสูง",
+    "missingOrInvalidFieldsTitle": "ช่องหายหรือไม่ถูกต้อง",
+    "completeRequiredFieldsFallback": "กรุณากรอกข้อมูลในฟิลด์ที่จำเป็น",
+    "operationExecutedSuffix": "{{label}}ดำเนินการ",
+    "bridgeOperationFailedTitle": "สะพานล้มเหลว",
+    "bridgeOperationFailedFallback": "การดำเนินการสะพานล้มเหลว",
+    "fieldRequired": "{{label}} is required.",
+    "fieldMustBeNumber": "{{label}}ต้องเป็นตัวเลขที่ถูกต้อง",
+    "fieldMinValue": "{{label}} must be at least {{min}}.",
+    "fieldMaxValue": "{{label}}ต้องมากที่สุด {{max}}.",
+    "fieldMaxLength": "{{label}} must be {{maxLength}} characters or fewer.",
+    "fieldInvalidFormat": "{{label}}ไม่ได้อยู่ในรูปแบบที่คาดไว้",
+    "couldNotRefreshAllLists": "ไม่สามารถรีเฟรชรายการสะพาน ตัวเลือกที่มีอยู่จะถูกเก็บรักษาไว้",
+    "couldNotRefreshSomeLists": "รายการบริดจ์บางรายการไม่สามารถรีเฟรชได้ ({{sources}})",
+    "unableToReadBridgeStatus": "ไม่สามารถอ่านสถานะบริดจ์จากแผง API",
+    "sourceSafehouses": "เซฟเฮาส์",
+    "sourceFactions": "เหล่า",
+    "sourceVehicles": "รถ"
+  }
+}

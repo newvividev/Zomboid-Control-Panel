@@ -1,0 +1,14 @@
+{
+  "title": "เพิ่มเซิร์ฟเวอร์ที่ค้นพบ",
+  "description": "สร้างโปรไฟล์เซิร์ฟเวอร์จากเมาท์ที่ค้นพบ",
+  "install": "ติดตั้ง",
+  "data": "ข้อมูล",
+  "configuration": "การกำหนดค่า",
+  "configurationHelp": "This install folder has more than one server config (.ini) file. Pick the one whose settings — name, RCON port, mods — you want the panel to use. You can add the others later from Server Setup.",
+  "displayName": "ชื่อที่แสดง",
+  "displayNameHelp": "เพียงป้ายกำกับที่แสดงในรายการเซิร์ฟเวอร์ของแผงนี้ ไม่เปลี่ยนชื่อไฟล์ใด ๆ หรือเปลี่ยนชื่อจริงของเซิร์ฟเวอร์ในเกม",
+  "cancel": "ยกเลิก",
+  "addServer": "เพิ่มเซิร์ฟเวอร์",
+  "toastServerAdded": "เพิ่มเซิร์ฟเวอร์แล้ว",
+  "failedToCreate": "สร้างเซิร์ฟเวอร์ไม่สำเร็จ"
+}

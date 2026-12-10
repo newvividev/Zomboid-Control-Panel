@@ -1,0 +1,19 @@
+{
+  "dialogTitle": "แป้นพิมพ์ลัด",
+  "dialogDescription": "แป้นพิมพ์ลัดสำหรับนำทางและควบคุมแผง.",
+  "disabledInInput": "ทางลัดถูกปิดใช้งานเมื่อพิมพ์ในช่องป้อนข้อมูล",
+  "groups": {
+    "navigation": "การนำทาง",
+    "pageActions": "การดำเนินการของหน้า",
+    "general": "ทั่วไป"
+  },
+  "page": {
+    "save": "บันทึก",
+    "focusSearch": "ค้นหาโฟกัส",
+    "refreshDashboard": "รีเฟรช (แดชบอร์ด)",
+    "switchConsoleTab": "แท็บคอนโซลสวิตช์",
+    "toggleAutoScroll": "สลับการเลื่อนอัตโนมัติ (คอนโซล)"
+  },
+  "openPalette": "เปิดพาเลทคำสั่ง",
+  "showShortcuts": "แสดงปุ่มลัด"
+}

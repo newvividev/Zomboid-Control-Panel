@@ -1,0 +1,91 @@
+{
+  "pageHeader": {
+    "eyebrow": "บัญชี",
+    "title": "ผู้ใช้",
+    "description": "บัญชีที่สามารถลงชื่อเข้าใช้แผงนี้ เพิ่มหนึ่งรายการสำหรับทุกคนที่ต้องการการเข้าสู่ระบบของตนเอง จากนั้นตั้งค่าสิ่งที่พวกเขาสามารถทำได้จากบทบาทและการอนุญาต"
+  },
+  "loading": "กำลังโหลดบัญชี…",
+  "permissionDenied": {
+    "title": "คุณไม่สามารถจัดการบัญชีผู้ใช้",
+    "description": "บทบาทของบัญชีของคุณไม่มี \"จัดการบัญชีผู้ใช้\" ขอให้ผู้ดูแลระบบอนุญาตหากคุณต้องการเข้าถึงหน้าจอนี้"
+  },
+  "loadError": {
+    "title": "ไม่สามารถโหลดบัญชี",
+    "retry": "ลองอีกครั้ง"
+  },
+  "toolbar": {
+    "addUser": "เพิ่มผู้ใช้"
+  },
+  "table": {
+    "account": "บัญชี",
+    "title": "บัญชีแผง",
+    "role": "บทบาท",
+    "created": "ที่สร้าง",
+    "lastSignIn": "ลงชื่อเข้าใช้ครั้งล่าสุด",
+    "never": "อย่า",
+    "actions": "การปฏิบัติ",
+    "rowActions": "การดำเนินการสำหรับ {{username}}",
+    "removeTooltip": "ลบ {{username}}",
+    "linkSsoTooltip": "ลิงค์ SSO ถึง {{username}}",
+    "unlinkSsoTooltip": "Unlink SSO จาก {{username}}",
+    "ssoIdentity": "SSO: {{identity}}",
+    "signOutTooltip": "ลงชื่อ {{username}}ออกทุกที่"
+  },
+  "deleteDialog": {
+    "title": "ลบ {{username}}?",
+    "description": "พวกเขาจะสูญเสียการเข้าถึงแผงนี้ทันที ในคำขอครั้งต่อไป — ไม่ใช่ในที่สุด นี้ไม่สามารถยกเลิกได้",
+    "confirm": "ปิดบัญชี",
+    "cancel": "ยกเลิก"
+  },
+  "unlinkDialog": {
+    "title": "Unlink SSO จาก {{username}}?",
+    "description": "Every SSO identity linked to this account is removed and the account is signed out everywhere. Password sign-in still works, and you can link SSO again.",
+    "confirm": "Unlink SSO",
+    "cancel": "ยกเลิก"
+  },
+  "manageRolesLink": "จัดการบทบาทและสิทธิ์",
+  "createDialog": {
+    "title": "เพิ่มผู้ใช้",
+    "description": "Create a login for someone else. They'll use this username and password to sign in.",
+    "usernameLabel": "ชื่อผู้ใช้",
+    "usernamePlaceholder": "e.g. jsmith",
+    "usernameHint": "Use a local username, not an email address. Link Google/SSO after creating the account.",
+    "passwordLabel": "รหัสผ่าน",
+    "passwordHint": "ใช้อักขระอย่างน้อย 10 ตัว",
+    "confirmPasswordLabel": "ยืนยันรหัสผ่าน",
+    "roleLabel": "บทบาท",
+    "roleTip": "Sets what this account can do from the moment it signs in — the exact list of allowed actions lives in Roles & Permissions, not here. You can change it any time after creating the account, so a close guess is fine now.",
+    "rolePlaceholder": "เลือกบทบาท…",
+    "cancel": "ยกเลิก",
+    "create": "Create account",
+    "creating": "สร้าง…",
+    "usernameRequired": "Enter a username.",
+    "passwordRequired": "Enter a password.",
+    "passwordsDontMatch": "Passwords do not match.",
+    "roleRequired": "Choose a role."
+  },
+  "toasts": {
+    "userCreatedTitle": "Account created",
+    "userCreatedDescription": "{{username}} can now sign in as \"{{role}}\".",
+    "userCreatedRoleAssignFailedDescription": "{{username}} was created as \"moderator\", but assigning \"{{role}}\" failed: {{reason}}. Change it from Roles & Permissions.",
+    "userDeletedTitle": "Account removed",
+    "userDeletedDescription": "{{username}} can no longer sign in.",
+    "actionFailedTitle": "การกระทำล้มเหลว",
+    "unknownError": "ข้อผิดพลาดที่ไม่รู้จัก",
+    "ssoLinkedTitle": "SSO linked",
+    "ssoLinkedDescription": "The external identity is now linked to this account.",
+    "ssoLinkExpired": "The SSO linking session expired. Start the link again.",
+    "ssoLinkFailed": "The SSO identity could not be linked to this account.",
+    "ssoLinkedDescriptionWithEmail": "{{email}} is now linked to {{username}}. If that isn't their address, unlink it.",
+    "ssoUnlinkedTitle": "SSO unlinked",
+    "ssoUnlinkedDescription": "{{username}} can no longer sign in with SSO and has been signed out everywhere.",
+    "signedOutTitle": "ออกจากระบบทุกที่",
+    "signedOutDescription": "{{username}} was signed out of every browser and device."
+  },
+  "signOutDialog": {
+    "title": "Sign {{username}} out everywhere?",
+    "description": "Every browser and device signed in as this account is signed out. Its password and role stay the same.",
+    "confirm": "ออกจากระบบทุกที่",
+    "cancel": "ยกเลิก"
+  }
+}

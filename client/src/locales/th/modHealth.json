@@ -1,0 +1,196 @@
+{
+  "title": "ตรวจสุขภาพ",
+  "description": "สิ่งที่ทำให้ม็อดไม่โหลด และการแก้ไขที่แผงสามารถสร้างให้คุณได้",
+  "checkedAt": "ตรวจสอบแล้ว {{time}}",
+  "recheck": "ตรวจสอบอีกครั้ง",
+  "loading": "กำลังตรวจสอบรายการ mod…",
+  "loadFailed": "การตรวจสุขภาพไม่สามารถทำงานได้",
+  "reloadFailed": "การตรวจสอบอีกครั้งล้มเหลว นี่คือผลลัพธ์สุดท้าย",
+  "retry": "พยายามใหม่",
+  "emptyTitle": "ไม่พบปัญหา",
+  "emptyDesc": "ทุก mod ที่เปิดใช้งานได้รับการติดตั้ง ตรงตามข้อกำหนด และคำสั่งโหลดเป็นไปตามกฎของมัน",
+  "noPermission": "บทบาทของคุณไม่ได้รับอนุญาตให้จัดการม็อด",
+  "showMod": "Show {{name}}",
+  "showItem": "แสดงรายการเวิร์กช็อป {{name}}",
+  "andMore_one": "{{count}} เพิ่มเติม",
+  "andMore_other": "{{count}} เพิ่มเติม",
+  "issueCount_one": "{{count}} ปัญหา",
+  "issueCount_other": "{{count}} ปัญหา",
+  "stats": {
+    "critical": "วิกฤต",
+    "warning": "คำเตือน",
+    "info": "น่ารู้"
+  },
+  "severity": {
+    "critical": "หยุดการโหลด",
+    "warning": "ต้องการความสนใจ",
+    "info": "น่ารู้"
+  },
+  "entryIssue": {
+    "emptyEntry": "ว่างเปล่า",
+    "blankEntry": "เฉพาะช่องว่าง",
+    "whitespace": "บุนวมกับช่องว่างซึ่งเกมไม่ตัดแต่ง",
+    "semicolon": "แยกด้วย“;” แทนที่จะเป็นเครื่องหมายจุลภาค",
+    "unknown": "ไม่ใช่สิ่งที่เกมสามารถอ่านได้"
+  },
+  "reason": {
+    "require": "จำเป็น",
+    "rule": "ปักหมุดคำสั่ง",
+    "groupOrder": "คำสั่งกลุ่ม",
+    "keepTogether": "เก็บร่วมกัน",
+    "groupPlacement": "จัดกลุ่ม",
+    "loadAfter": "mod.infoโหลด",
+    "loadBefore": "mod.infoโหลด",
+    "steamRequired": "ไอเทมที่จำเป็น",
+    "patch": "แพทช์",
+    "conflictWinner": "ผู้ชนะความขัดแย้ง",
+    "tier": "mod",
+    "displaced": "ทำห้อง"
+  },
+  "kind": {
+    "requireLoop": {
+      "title": "mods ที่จำเป็นสร้างลูป",
+      "body": "{{mods}} ต้องการกันและกันเป็นวงกลม เซิร์ฟเวอร์ขัดข้องขณะโหลด ลบหนึ่งในนั้นหรือขอให้ผู้เขียนแก้ไข mod.info"
+    },
+    "modInfoBroken": {
+      "title": "A Broken Require= line in mod.info",
+      "body": "In the mod.info of {{mod}}, the require= entry “{{entry}}” is {{problem}}. The game cannot read it and skips {{mod}}.",
+      "affected": "Also skipped, because they need it: {{mods}}.",
+      "hint": "เฉพาะผู้เขียนของ mod เท่านั้นที่สามารถแก้ไข mod.info ได้ ก่อนหน้านั้น ให้ปิด mod หรือลบออก"
+    },
+    "requiredNotInstalled": {
+      "title": "ไม่ได้ติดตั้ง mod ที่จำเป็น",
+      "body": "{{missing}} is required by {{requiredBy}}, but no installed Workshop item ships it. The game skips {{affected}}.",
+      "caseMatch": "An installed mod is called {{match}}: the ID differs only in upper or lower case, and the game needs an exact match.",
+      "b41Only": "{{missing}} exists only as a Build 41 mod (Workshop item {{item}}), so it never loads on Build 42."
+    },
+    "requiredWorkshopItemMissing": {
+      "title": "ไม่มีรายการเวิร์กช็อปที่จำเป็น",
+      "body": "{{target}} is listed under Required items on Steam by {{items}}, but it is not in WorkshopItems=.",
+      "downloaded": "มันถูกดาวน์โหลดแล้วบนเซิร์ฟเวอร์นี้",
+      "notDownloaded": "เมื่อเพิ่มแล้ว เซิร์ฟเวอร์จะดาวน์โหลดเมื่อเริ่มต้นครั้งต่อไป"
+    },
+    "notInstalled": {
+      "title": "ไม่ได้ติดตั้งม็อดในรายการ",
+      "body": "{{mod}} is in Mods=, but no Workshop item in WorkshopItems= ships it, so the game skips it.",
+      "foundIn": "Workshop item {{item}}, already on disk, ships it: add that item.",
+      "notDownloaded_one": "{{count}} Workshop item is not downloaded yet and may ship it: start the server once to download it.",
+      "notDownloaded_other": "{{count}} Workshop items are not downloaded yet and may ship it: start the server once to download them."
+    },
+    "b41Only": {
+      "title": "A Build 41 mod อยู่ในรายการ",
+      "body": "{{mod}} (รายการเวิร์กชอป {{item}}) ไม่มีรุ่น Build 42 เซิฟเวอร์"
+    },
+    "incompatibleEnabled": {
+      "title": "2 mod ที่เข้ากันไม่ได้",
+      "body": "{{a}} and {{b}} both load, but the mod.info of {{declaredBy}} says they do not work together. Keep only one of them."
+    },
+    "duplicateModId": {
+      "title": "มีการติดตั้ง mods เดียวกันสองครั้ง"
+    },
+    "mapNotInMapLine": {
+      "title": "แผนที่หายไปจากแผนที่=",
+      "body": "{{mod}} ships the map {{folders}}, but Map= does not list it, so it never appears in the world."
+    },
+    "mapFolderWithoutMod": {
+      "title": "MAP= ตั้งชื่อแผนที่ ไม่เปิดใช้งาน MOD Ships",
+      "body": "Map= lists {{folder}}, but no loaded mod provides it.",
+      "shippedBy": "{{items}} has it: enable its mod, or take the folder out of Map=.",
+      "nobody": "ไม่มีรายการเวิร์กช็อปที่ติดตั้งไว้อย่างใดอย่างหนึ่ง"
+    },
+    "orderProblems": {
+      "title": "คำสั่งโหลดละเมิดกฎบางอย่าง",
+      "changesLoading_one": "Smart sort would move {{count}} mod for a requirement, a pinned rule or a group. The game does not load it the way its rules ask.",
+      "changesLoading_other": "Smart sort would move {{count}} mods for a requirement, a pinned rule or a group. The game does not load them the way their rules ask.",
+      "tidyOnly_one": "Smart sort would move {{count}} mod for its rules. The game already loads it correctly, so this only tidies the list.",
+      "tidyOnly_other": "Smart sort would move {{count}} mods for their rules. The game already loads them correctly, so this only tidies the list.",
+      "move": "{{mod}}: จาก #{{from}} ถึง #{{to}} ({{reasons}})"
+    },
+    "requiredLoadedImplicitly": {
+      "title": "mod ที่จำเป็นไม่อยู่ในรายการ",
+      "body": "{{mod}} is required by {{requiredBy}} but not listed in Mods=. The game loads it first anyway; adding it makes the order visible and editable."
+    },
+    "unusedWorkshopItem": {
+      "title": "ไม่ได้ใช้รายการเวิร์กช็อป",
+      "body": "{{item}} is in WorkshopItems=, but none of its mods ({{mods}}) is enabled and none of its maps is in Map=. The server still downloads and updates it."
+    },
+    "updatesAvailable": {
+      "title": "มีการอัปเดต mod",
+      "body_one": "{{count}} workshop มีการปรับปรุง รีสตาร์ตเซิร์ฟเวอร์เพื่อติดตั้ง ผู้เล่นจะได้รับเมื่อเข้าร่วม",
+      "body_other": "{{count}} Workshop items have updates. Restart the server to install them; players get them when they join."
+    }
+  },
+  "duplicates": {
+    "pair": "2 Workshop items ship the same mods ({{mods}}): {{items}}. The server loads only one copy of each, and which one isn't defined. Keep one of the two items.",
+    "many": "Several Workshop items ship the same mods ({{mods}}): {{items}}. The server loads only one copy of each, and which one isn't defined. Keep one of them.",
+    "defined": "More than one copy of {{mods}} is installed. The server loads the one from {{from}} and ignores the others.",
+    "local": "The server's mods folder has more than one copy of {{mods}}. The server loads only one, and which one isn't defined. Keep one copy.",
+    "sourceLocal": "the server's mods folder",
+    "sourceStaged": "a staged Workshop upload",
+    "keep": "Keep {{item}}",
+    "confirmKeep": "{{item}} stays. A backup of the server ini is made, then this is removed from it:",
+    "removedItem": "From WorkshopItems=: {{item}}",
+    "removedMod": "From Mods=: {{mod}}",
+    "removedRepeat": "From Mods=: the extra entry of {{mod}}"
+  },
+  "fix": {
+    "removeMods": "Remove {{mods}} from the mod list",
+    "addMods": "Add {{mods}} to the mod list",
+    "addWorkshopItems_one": "Add Workshop item {{items}}",
+    "addWorkshopItems_other": "Add Workshop items {{items}}",
+    "addWorkshopItemsAndMods_one": "Add Workshop item {{items}} and enable {{mods}}",
+    "addWorkshopItemsAndMods_other": "Add Workshop items {{items}} and enable {{mods}}",
+    "removeWorkshopItems_one": "Remove Workshop item {{items}}",
+    "removeWorkshopItems_other": "Remove Workshop items {{items}}",
+    "addMapFolders": "Add {{folders}} to Map=",
+    "removeMapFolders": "Remove {{folders}} from Map=",
+    "applyPlan": "Apply the suggested load order"
+  },
+  "confirm": {
+    "title": "แน่ใจหรือ?",
+    "removeMods": "These mods are taken out of Mods= in the server ini. Their Workshop items stay installed, and a backup of the ini is made first.",
+    "removeWorkshopItems": "รายการเวิร์กชอปเหล่านี้ถูกนำออกจาก WorkshopItems=: เซิร์ฟเวอร์หยุดดาวน์โหลดและอัปเดต การสำรองข้อมูลของ INI จะทำก่อน",
+    "removeMapFolders": "โฟลเดอร์แผนที่เหล่านี้ถูกนำออกจาก MAP= ในเซิร์ฟเวอร์ INI การสำรองข้อมูลของ INI จะทำก่อน",
+    "remove": "นำออก"
+  },
+  "fixAll": {
+    "button": "แก้ไขปัญหาความปลอดภัยทั้งหมด",
+    "noneReason": "ไม่มีปัญหาเหล่านี้มีการแก้ไขที่เพิ่มลงในรายการ mod เท่านั้น",
+    "confirmTitle_one": "ใช้ {{count}} แก้ไขปลอดภัย?",
+    "confirmTitle_other": "ใช้ {{count}} การแก้ไขที่ปลอดภัย?",
+    "confirmDesc": "การแก้ไขเหล่านี้เพิ่มเฉพาะในเซิร์ฟเวอร์ INI หรือใช้ลำดับการโหลดที่แนะนำ: ไม่มีอะไรถูกลบออก พวกเขาทำงานทีละคนและหยุดที่ข้อผิดพลาดแรก",
+    "confirmLabel": "ใช้การแก้ไข",
+    "progress": "แก้ไข {{current}}ของ {{total}}: {{label}}",
+    "doneTitle": "ปลอดภัย ใช้การแก้ไข",
+    "doneDesc_one": "{{count}}",
+    "doneDesc_other": "{{count}} fixes applied.",
+    "skipped_one": "{{count}}ปัญหาหายไปแล้ว",
+    "skipped_other": "{{count}}ปัญหาหมดไปแล้ว",
+    "stoppedTitle": "หยุดที่การแก้ไขที่ล้มเหลว",
+    "stoppedDesc": "“{{label}}”: {{message}}"
+  },
+  "toast": {
+    "fixedTitle": "อัปเดตรายการ mod แล้ว",
+    "unchangedTitle": "ไม่มีอะไรต้องเปลี่ยน",
+    "unchangedDesc": "เซิร์ฟเวอร์ ini ตรงกับการแก้ไขนี้แล้ว",
+    "failedTitle": "ไม่สามารถใช้การแก้ไขได้",
+    "failedFallback": "เซิร์ฟเวอร์ไม่ได้ใช้การแก้ไข",
+    "goneTitle": "ปัญหานี้มีการเปลี่ยนแปลง",
+    "goneDesc": "รายการ mod ถูกตรวจสอบอีกครั้ง"
+  },
+  "summary": {
+    "critical_one": "{{count}}ปัญหาจะหยุดม็อดไม่ให้โหลด",
+    "critical_other": "{{count}} ปัญหาจะหยุดการโหลด",
+    "warning_one": "{{count}}คำเตือน",
+    "warning_other": "{{count}}คำเตือน",
+    "warningOnly_one": "{{count}}ปัญหาต้องการความสนใจ",
+    "warningOnly_other": "{{count}}ปัญหาต้องให้ความสนใจ",
+    "review": "ทบทวน",
+    "reviewAria": "ตรวจสุขภาพ mod ตรวจสุขภาพ"
+  },
+  "dashboard": {
+    "label": "สุขภาพ",
+    "critical_one": "{{count}}ปัญหาวิกฤติ",
+    "critical_other": "{{count}}ปัญหาวิกฤต"
+  }
+}

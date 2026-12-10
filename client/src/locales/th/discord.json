@@ -1,0 +1,367 @@
+{
+  "shared": {
+    "copied": "คัดลอก!",
+    "copy": "คัดลอก",
+    "errorTitle": "ข้อผิดพลาด",
+    "noPermission": "คุณไม่ได้รับอนุญาตให้จัดการการรวม Discord",
+    "successTitle": "สำเร็จ",
+    "warningTitle": "คำเตือน",
+    "unknownError": "ไม่ทราบข้อผิดพลาด"
+  },
+  "events": {
+    "serverStart": {
+      "label": "เซิร์ฟเวอร์เริ่ม",
+      "description": "เมื่อเซิร์ฟเวอร์เริ่มทำงาน",
+      "variables": "ไม่มี",
+      "defaultTemplate": "⟢"
+    },
+    "serverStop": {
+      "label": "เซิร์ฟเวอร์หยุด",
+      "description": "เมื่อเซิร์ฟเวอร์หยุด",
+      "variables": "ไม่มี",
+      "defaultTemplate": "🔴 **เซิร์ฟเวอร์ออฟไลน์**"
+    },
+    "playerJoin": {
+      "label": "ผู้เล่นเข้าร่วม",
+      "description": "เมื่อผู้เล่นเชื่อมต่อ",
+      "variables": "{ผู้เล่น}",
+      "defaultTemplate": "👋 **{player}** เข้าร่วมเซิร์ฟเวอร์"
+    },
+    "playerLeave": {
+      "label": "ผู้เล่นออก",
+      "description": "เมื่อผู้เล่นตัดการเชื่อมต่อ",
+      "variables": "{ผู้เล่น}",
+      "defaultTemplate": "👋 **{player}** ออกจากเซิร์ฟเวอร์"
+    },
+    "scheduledRestart": {
+      "label": "รีสตาร์ตตามกำหนดการ",
+      "description": "ก่อนเริ่มใหม่ตามกำหนดเวลา",
+      "variables": "{นาที}",
+      "defaultTemplate": "🔄 **รีสตาร์ตเซิร์ฟเวอร์** ใน {นาที} นาที"
+    },
+    "backupComplete": {
+      "label": "สำรองข้อมูลเสร็จ",
+      "description": "หลังจากสำรองข้อมูลเสร็จ",
+      "variables": "ไม่มี",
+      "defaultTemplate": "💾 **สำรองข้อมูลเสร็จ**"
+    },
+    "playerDeath": {
+      "label": "ความตายของผู้เล่น",
+      "description": "เมื่อผู้เล่นเสียชีวิต",
+      "variables": "{player}, {location}, {x}, {y}, {z}, {pvp}",
+      "defaultTemplate": "💀 **{ผู้เล่น}** เสียชีวิตที่ {LOCATION}"
+    }
+  },
+  "setupSteps": {
+    "createApp": "สร้างแอป",
+    "botToken": "โทเค็นบอท",
+    "intents": "เจตนา",
+    "inviteBot": "เชิญบอท",
+    "serverIds": "รหัสเซิฟเวอร์",
+    "launch": "เปิด"
+  },
+  "wizard": {
+    "pageHeaderTitle": "Discord bot setup",
+    "pageHeaderDescription": "มารับของคุณ Discord Bot ทำงาน — ทำตามขั้นตอนด้านล่าง",
+    "stepLocked": "เสร็จสิ้นขั้นตอนปัจจุบันก่อน",
+    "step0": {
+      "heading": "สร้างแอปพลิเคชันDiscord",
+      "description": "First, you need to create an application on Discord's Developer Portal. This only takes a minute.",
+      "step1Title": "เปิดพอร์ทัลนักพัฒนา Discord",
+      "step1Desc": "คลิกปุ่มด้านล่างเพื่อเปิดในแท็บใหม่",
+      "openPortalButton": "เปิดพอร์ทัลนักพัฒนาซอฟต์แวร์",
+      "opensInNewTab": "(เปิดในแท็บใหม่)",
+      "step2Title": "คลิก \"แอปพลิเคชันใหม่\"",
+      "step2Desc": "It's in the top-right corner. Name it anything you like (e.g. \"PZ Server Bot\").",
+      "step3Title": "ไปที่ส่วน \"บอท\"",
+      "step3Desc": "In the left sidebar of your new application, click <1>Bot</1>. Discord may auto-create a bot user, or you may see an \"Add Bot\" button — click it if so.",
+      "whyBotTitle": "ทำไมฉันถึงต้องการบอท?",
+      "whyBotDesc": "A Discord bot lets your panel send messages, register slash commands, and bridge in-game chat to a Discord channel. It runs through this panel, so you do not need separate hosting.",
+      "next": "ถัดไป: รับโทเค็นบอท"
+    },
+    "step1": {
+      "heading": "คัดลอกโทเค็นบอทของคุณ",
+      "description": "ในหน้าบ็อตในพอร์ทัลนักพัฒนา ให้คลิก <1>\"รีเซ็ตโทเค็น\"</1> (หรือ \"คัดลอก\" หากมองเห็นได้) จากนั้นวางด้านล่าง",
+      "warningTitle": "สำคัญ",
+      "warningDesc": "Discordจะแสดงโทเค็นเพียงครั้งเดียวหลังจากที่คุณรีเซ็ต หากคุณสูญเสียคุณจะต้องสร้างใหม่ ปฏิบัติต่อมันเหมือนรหัสผ่านและอย่าเปิดเผยต่อสาธารณะ",
+      "tokenLabel": "โทเค็นบอท",
+      "tokenPlaceholder": "วางบ็อตโทเค็นของคุณที่นี่...",
+      "hideToken": "ซ่อนโทเค็น",
+      "showToken": "แสดงโทเค็น",
+      "verify": "ยืนยัน",
+      "tokenVerified": "ยืนยันโทเค็นแล้ว!",
+      "botLabel": "บอท:",
+      "idLabel": "รหัส:",
+      "back": "ย้อนกลับ",
+      "next": "ถัดไป: เปิดใช้งานความตั้งใจ"
+    },
+    "step2": {
+      "heading": "เปิดใช้งานเจตนาที่มีสิทธิพิเศษ",
+      "description": "ยังคงอยู่ในหน้า <1>Bot</1> ในพอร์ทัลนักพัฒนา เลื่อนลงไปที่ <2> ความตั้งใจของเกตเวย์\"</2>และเปิดใช้งาน:",
+      "serverMembersIntentName": "ความตั้งใจของสมาชิกเซิร์ฟเวอร์",
+      "serverMembersIntentWhy": "จำเป็นต้องตรวจสอบบทบาทของผู้ใช้สำหรับคำสั่งผู้ดูแลระบบ",
+      "messageContentIntentName": "ข้อความแสดงเจตนา",
+      "messageContentIntentWhy": "จำเป็นสำหรับสะพานแชทสองทาง (Discord ↔เกม)",
+      "required": "จำเป็น",
+      "saveReminderTitle": "อย่าลืมบันทึก",
+      "saveReminderDesc": "หลังจากสลับ Intents On แล้ว ให้เลื่อนลงและคลิกปุ่มบันทึกการเปลี่ยนแปลงในหน้า Discord",
+      "back": "ย้อนกลับ",
+      "next": "ถัดไป: เชิญบอท"
+    },
+    "step3": {
+      "heading": "เชิญบอทไปที่เซิร์ฟเวอร์ Discord",
+      "descriptionWithInvite": "คลิกปุ่มด้านล่างเพื่อเชิญบอทของคุณ เลือกเซิร์ฟเวอร์ Discord จากเมนูแบบเลื่อนลง จากนั้นคลิก \"อนุญาต\"",
+      "descriptionNoInvite": "เราต้องการโทเค็นบอทของคุณเพื่อสร้างลิงก์เชิญ กลับไปที่ขั้นตอนที่ 2 และวาง + ตรวจสอบโทเค็นของคุณก่อน หรือใช้วิธีด้วยตนเองด้านล่าง",
+      "inviteReady": "ลิงค์คำเชิญของคุณพร้อมแล้ว!",
+      "inviteButton": "เชิญบอทไปที่เซิร์ฟเวอร์",
+      "opensInNewTab": "(เปิดในแท็บใหม่)",
+      "copyUrl": "สำเนาURL",
+      "permissionsIncludedLabel": "สิทธิ์รวม:",
+      "permissionsIncludedList": "ส่งข้อความ ฝังลิงก์ อ่านประวัติข้อความ ใช้คำสั่ง slash",
+      "permissionsIncludedHelp": "Send Messages and Embed Links let the bot post status updates and command replies. Read Message History is required by Discord for reliable message replies. None of these permissions let the bot manage your server, roles, or channels.",
+      "manualInviteTitle": "คู่มือเชิญ",
+      "manualInviteIntro": "หากคุณยังไม่ได้ตรวจสอบโทเค็นของคุณ คุณยังสามารถเชิญบอทได้ด้วยตนเอง",
+      "manualStep1": "ในพอร์ทัลนักพัฒนา ไปที่แอปของคุณ → <1>OAuth2</1> → <2>URLเครื่องกำเนิดไฟฟ้า</2>",
+      "manualStep2": "Under \"Scopes\", check <1>bot</1> and <2>applications.commands</2>",
+      "manualStep3": "ภายใต้ \"การอนุญาตของบอท\" ให้ตรวจสอบ <1>ส่งข้อความ</1>, <2>ฝังลิงก์</2>, <3>อ่านประวัติข้อความ</3>, <4>ใช้คำสั่งเฉือน</4>",
+      "manualStep4": "Copy the generated URL at the bottom and open it in your browser",
+      "manualStep5": "Select your Discord server and click <1>Authorize</1>",
+      "tip": "เคล็ดลับ: กลับไปที่ขั้นตอนที่ 2 และยืนยันโทเค็นของคุณ เราจะสร้างลิงก์คำเชิญโดยอัตโนมัติ",
+      "back": "ย้อนกลับ",
+      "next": "ถัดไป: ID เซิร์ฟเวอร์"
+    },
+    "step4": {
+      "heading": "กำหนดค่ารหัสเซิร์ฟเวอร์",
+      "description": "The bot needs your Discord server's ID to register slash commands. You can also set a notification channel and an admin role.",
+      "devModeTitle": "วิธีเปิดใช้งานโหมดนักพัฒนาซอฟต์แวร์",
+      "devModeStep1": "เปิดDiscord →<1>User settings</1> (ไอคอนเกียร์,ล่างซ้าย)",
+      "devModeStep2": "ไปที่ <1>App การตั้งค่า→ขั้นสูง</1>",
+      "devModeStep3": "Toggle on <1>Developer Mode</1>",
+      "devModeCopyIdHint": "Now you can right-click servers, channels, and roles to see a <1>\"Copy ID\"</1> option.",
+      "guildIdLabel": "กิลด์ (เซิร์ฟเวอร์) ID",
+      "guildIdHelp": "Right-click your Discord server name → <1>Copy Server ID</1>",
+      "guildIdError": "รูปแบบไม่ถูกต้อง — ควรเป็นตัวเลข 17-19 หลัก",
+      "channelIdLabel": "การแจ้งเตือน / รหัสช่องแชท",
+      "channelIdHelp": "Right-click a text channel → <1>Copy Channel ID</1>. Used for notifications and two-way chat bridge.",
+      "channelIdError": "รูปแบบไม่ถูกต้อง — ควรเป็นตัวเลข 17-19 หลัก",
+      "adminRoleLabel": "รหัสบทบาทผู้ดูแลระบบ",
+      "adminRoleHelp": "Right-click a role → <1>Copy Role ID</1>. Only Discord members with this role can use bot commands — a separate role from this panel's own Roles & Permissions. Leave blank to allow everyone.",
+      "adminRoleError": "รูปแบบไม่ถูกต้อง — ควรเป็นตัวเลข 17-19 หลัก",
+      "required": "จำเป็น",
+      "recommended": "แนะนำ",
+      "optional": "ไม่บังคับ",
+      "back": "ย้อนกลับ",
+      "next": "ถัดไป: เปิดตัว"
+    },
+    "step5": {
+      "heading": "พร้อมเปิดตัว!",
+      "description": "ตรวจสอบการกำหนดค่าของคุณด้านล่าง จากนั้นบันทึกและเริ่มบอท",
+      "botTokenLabel": "โทเค็นบอท",
+      "botTokenNotSet": "(ไม่ได้ตั้งค่า — จะล้มเหลว)",
+      "guildIdLabel": "รหัสกิลด์",
+      "guildIdNotSet": "(not set — required)",
+      "channelIdLabel": "Channel ID",
+      "channelIdNone": "(none)",
+      "adminRoleIdLabel": "รหัสบทบาทผู้ดูแลระบบ",
+      "adminRoleIdNone": "(none — all users can use commands)",
+      "tokenVerified": "Token verified",
+      "autoStartLabel": "Auto-start bot",
+      "autoStartDesc": "Automatically start the Discord bot when the panel launches",
+      "back": "ย้อนกลับ",
+      "saveDraft": "Save Draft",
+      "saveAndStart": "Save & Start Bot"
+    },
+    "whatItDoes": {
+      "title": "What does the bot do?",
+      "slashCommandsTitle": "Slash Commands",
+      "slashCommandsDesc": "Control your PZ server from Discord with /status, /players, /start, /stop, /restart, /broadcast, /kick, and /rcon.",
+      "chatBridgeTitle": "Two-Way Chat Bridge",
+      "chatBridgeDesc": "Keep Discord and in-game chat in the same loop without switching tools during live admin work.",
+      "eventNotifTitle": "Event Notifications",
+      "eventNotifDesc": "Send join/leave, start/stop, restart, death, and backup events straight to the channel your admins already watch."
+    }
+  },
+  "management": {
+    "pageHeaderTitle": "Discord",
+    "pageHeaderDescription": "Manage your Discord bot, slash commands, and event notifications",
+    "statusRunning": "กำลังทำงาน",
+    "statusStopped": "หยุดแล้ว",
+    "refreshAria": "สถานะการรีเฟรช",
+    "setupGuide": "Setup guide",
+    "closeGuide": "Back to bot settings",
+    "botStatus": {
+      "title": "Bot Status",
+      "runtimeLabel": "Runtime",
+      "online": "ออนไลน์",
+      "offline": "ออฟไลน์",
+      "botUserLabel": "Bot User",
+      "waitingForLogin": "Waiting for login",
+      "notSignedIn": "ไม่ได้ลงชื่อเข้าใช้",
+      "channelLabel": "ช่อง",
+      "linked": "เกี่ยวพัน",
+      "configured": "ที่กำหนดค่าแล้ว",
+      "notSet": "ไม่ได้ตั้ง",
+      "dependencyNote": "การแจ้งเตือน คำสั่ง slash และบริดจ์แชททั้งหมดขึ้นอยู่กับบอทที่เชื่อมต่อกับช่องที่กำหนดค่าไว้",
+      "botErrorLabel": "ข้อผิดพลาดของบอท",
+      "stop": "สต็อปบอท",
+      "stopping": "หยุด...",
+      "start": "บอทเริ่มต้น",
+      "starting": "เริ่ม...",
+      "sendTest": "ส่งแบบทดสอบ",
+      "sendingTest": "ส่ง..."
+    },
+    "gatewayIssue": {
+      "label": "Discord connection has been unstable for a while — alerts and commands may be delayed until it recovers.",
+      "dismissAria": "ปิดคำเตือนการเชื่อมต่อ",
+      "dismissTooltip": "ยกเลิกจนกว่าจะมีการเปลี่ยนแปลงนี้"
+    },
+    "channelOutsideGuild": {
+      "title": "การแจ้งเตือนบางอย่างไม่ได้ถูกส่ง",
+      "body": "Channel {{channels}} isn't in the server set as the Guild (Server) ID, so the bot no longer posts there. Pick a channel from that server, or set the Guild ID to the channel's server."
+    },
+    "commandPermissions": {
+      "title": "การอนุญาตคำสั่ง",
+      "description": "ควบคุมผู้ที่สามารถใช้คำสั่ง SLASH แต่ละคำสั่งได้ กำหนดระดับสิทธิ์ต่อคำสั่ง",
+      "independenceTitle": "ไม่ใช่บทบาทเดียวกับแผงนี้",
+      "independenceDesc": "Admin and Moderator here are Discord roles, set via the Admin/Moderator Role ID fields below — separate from this panel's own Roles & Permissions. A Discord account is not linked to any panel account, so a user's panel role has no effect on what they can run here, and holding a Discord Admin/Moderator role grants nothing inside the panel.",
+      "tierEveryone": "ทุกคน",
+      "tierEveryoneDesc": "— ผู้ใช้ใด ๆ",
+      "tierModerator": "พิธีกร",
+      "tierModeratorDesc": "— Mod หรือบทบาทผู้ดูแลระบบ",
+      "tierAdmin": "ผู้ดูแล",
+      "tierAdminDesc": "— บทบาทผู้ดูแลระบบเท่านั้น",
+      "commands": {
+        "status": {
+          "desc": "ดูสถานะเซิร์ฟเวอร์"
+        },
+        "players": {
+          "desc": "รายชื่อผู้เล่นออนไลน์"
+        },
+        "leaderboard": {
+          "desc": "แสดงสถิติลีดเดอร์บอร์ด"
+        },
+        "save": {
+          "desc": "ช่วยโลก"
+        },
+        "broadcast": {
+          "desc": "ส่งข้อความเซิร์ฟเวอร์"
+        },
+        "kick": {
+          "desc": "เตะผู้เล่น"
+        },
+        "start": {
+          "desc": "เริ่มเซิร์ฟเวอร์"
+        },
+        "stop": {
+          "desc": "หยุดเซิร์ฟเวอร์"
+        },
+        "restart": {
+          "desc": "เริ่มต้นใหม่พร้อมคำเตือน"
+        },
+        "rcon": {
+          "desc": "ดำเนินการคำสั่งRCON"
+        }
+      },
+      "save": "บันทึกการอนุญาต",
+      "saving": "ประหยัด...",
+      "savedMessage": "บันทึกการอนุญาตคำสั่ง คำสั่ง slash ลงทะเบียนใหม่",
+      "savedNotRegistered": "Command permissions saved, but updating the slash commands in Discord failed. They update the next time the bot starts or you save again.",
+      "saveFailedFallback": "ไม่สามารถบันทึกสิทธิ์"
+    },
+    "configuration": {
+      "title": "การกำหนดค่าบอท",
+      "description": "อัปเดตข้อมูลรับรองบอทและการตั้งค่า",
+      "botTokenLabel": "โทเค็นบอท",
+      "configuredBadge": "ที่กำหนดค่าแล้ว",
+      "tokenPlaceholderHasToken": "•••••••••••••••••(เว้นว่างไว้ปัจจุบัน)",
+      "tokenPlaceholderNew": "ใส่โทเค็นบอท",
+      "hideToken": "ซ่อนโทเค็น",
+      "showToken": "แสดงโทเค็น",
+      "verifyToken": "ยืนยัน",
+      "validTokenPrefix": "โทเค็นที่ถูกต้อง —",
+      "guildIdLabel": "กิลด์ (เซิร์ฟเวอร์) ID *",
+      "guildIdHelp": "คลิกขวาเซิร์ฟเวอร์ → คัดลอก ID เซิร์ฟเวอร์",
+      "guildIdError": "รูปแบบไม่ถูกต้อง — ใช้รหัสเซิร์ฟเวอร์ 17-19 หลัก",
+      "channelIdLabel": "การแจ้งเตือน / ช่องแชท",
+      "channelIdPlaceholder": "ไม่บังคับ",
+      "channelIdHelp": "สำหรับการแจ้งเตือนและสะพานสนทนา",
+      "channelIdError": "รูปแบบไม่ถูกต้อง — ใช้ ID ช่อง 17-19 หลัก",
+      "adminRoleLabel": "รหัสบทบาทผู้ดูแลระบบ",
+      "adminRolePlaceholder": "ไม่บังคับ",
+      "adminRoleHelp": "Full access for role-protected commands. Server owners and Discord Administrators always retain access. This is a Discord role, independent of this panel's Roles & Permissions.",
+      "adminRoleError": "รูปแบบไม่ถูกต้อง — ใช้รหัสบทบาท 17-19 หลัก",
+      "modRoleLabel": "รหัสบทบาทผู้ดูแล",
+      "modRolePlaceholder": "ไม่บังคับ",
+      "modRoleHelp": "Can use \"moderator\" tier commands. Without a configured role, role-protected commands remain locked. This is a Discord role, independent of this panel's Roles & Permissions.",
+      "modRoleError": "รูปแบบไม่ถูกต้อง — ใช้รหัสบทบาท 17-19 หลัก",
+      "autoStartLabel": "เริ่มการทำงานอัตโนมัติเมื่อเปิดแผง",
+      "autoStartDesc": "บอทจะเริ่มทำงานโดยอัตโนมัติเมื่อแผงบูทขึ้น",
+      "chatRelayLabel": "แชทรีเลย์",
+      "chatRelayDesc": "บริดจ์แชททั้งสองวิธีระหว่างเซิร์ฟเวอร์เกมและDiscord",
+      "forwardScopeLabel": "ข้อความใดที่จะส่งต่อ",
+      "scopeOptionPublic": "แชทสาธารณะทั้งหมด (ทั่วไป, พูด, ท้องถิ่น, ตะโกน)",
+      "scopeOptionNoYell": "แชทสาธารณะโดยไม่ต้องตะโกน (Q ตะโกน)",
+      "scopeOptionGeneral": "แท็บทั่วไปเท่านั้น",
+      "scopeHelp": "Faction, safehouse, radio and admin chat are never forwarded. Build 42 records ordinary talking as Say, so \"General tab only\" relays very little.",
+      "scopeWarningPublic": "แชทในพื้นที่จะถูกส่งต่อไปยัง Discord เลือกแท็บทั่วไปเท่านั้นเพื่อให้การแชทระยะใกล้ของผู้เล่นเป็นแบบส่วนตัว",
+      "relayChannelLabel": "ช่องรีเลย์แชท (ไม่บังคับ)",
+      "relayChannelPlaceholder": "เว้นว่างไว้ใช้ช่องหลัก",
+      "relayChannelHelp": "รีเลย์เกมแชทและข้อความ Discord ผ่านช่องแยกต่างหาก เว้นว่างไว้เพื่อใช้ช่องหลักด้านบน",
+      "relayChannelError": "รูปแบบไม่ถูกต้อง — ใช้ ID ช่อง 17-19 หลัก",
+      "wipeNote": "Moving the bot to a new Discord server? Use wipe to remove the stored Discord setup and restart the wizard cleanly.",
+      "wipe": "เช็ด Discord",
+      "wiping": "เช็ด...",
+      "cancel": "ยกเลิก",
+      "saveChanges": "บันทึกการเปลี่ยนแปลง",
+      "saving": "ประหยัด..."
+    },
+    "webhookEvents": {
+      "title": "Event Notifications",
+      "description": "การแจ้งเตือนอัตโนมัติที่โพสต์ไปยังช่อง Discord เมื่อเกิดเหตุการณ์เซิร์ฟเวอร์ขึ้น",
+      "templateLabel": "เทมเพลตข้อความ",
+      "templatePlaceholder": "ใส่ข้อความแจ้งเตือน...",
+      "variablesLabel": "ตัวแปรที่มีอยู่: {{variables}}",
+      "save": "บันทึกเหตุการณ์",
+      "saving": "ประหยัด...",
+      "savedMessage": "บันทึกกิจกรรม Webhook",
+      "saveFailedFallback": "ไม่สามารถบันทึกกิจกรรม Webhook"
+    }
+  },
+  "toasts": {
+    "configReadFailedInline": "Could not read the Discord configuration. Nothing has been changed — refresh to try again.",
+    "configLoadFailedInline": "Failed to load Discord configuration. Refresh and try again.",
+    "eventsReadFailedInline": "ไม่สามารถอ่านการกำหนดค่าเหตุการณ์ Webhook ได้ สิ่งที่แสดงด้านล่างอาจไม่ตรงกับสิ่งที่บันทึกไว้จริง — รีเฟรชเพื่อลองอีกครั้ง",
+    "permissionsReadFailedInline": "ไม่สามารถอ่านการอนุญาตคำสั่งได้ สิ่งที่แสดงด้านล่างอาจไม่ตรงกับสิ่งที่บันทึกไว้จริง — รีเฟรชเพื่อลองอีกครั้ง",
+    "tokenRequired": "ต้องใช้โทเค็นบอท",
+    "guildIdRequired": "ต้องใช้กิลด์ไอดี",
+    "invalidGuildIdFormat": "รูปแบบรหัสกิลด์ไม่ถูกต้อง (ควรเป็นตัวเลข 17-19 หลัก)",
+    "invalidChannelIdFormat": "รูปแบบ ID ช่องไม่ถูกต้อง (ควรเป็นตัวเลข 17-19 หลัก)",
+    "invalidAdminRoleIdFormat": "รูปแบบ ID บทบาทผู้ดูแลระบบไม่ถูกต้อง (ควรเป็นตัวเลข 17-19 หลัก)",
+    "invalidModRoleIdFormat": "รูปแบบ ID บทบาทผู้ดูแลไม่ถูกต้อง (ควรเป็นตัวเลข 17-19 หลัก)",
+    "configSavedBotStartFailed": "บันทึกการกำหนดค่าแล้ว แต่บ็อตไม่สามารถเริ่มได้: {{reason}}",
+    "configSavedBotReconnectFailed": "บันทึกการกำหนดค่าแล้ว แต่บอทไม่สามารถเชื่อมต่อใหม่ได้: {{reason}}",
+    "configSavedAndStarted": "บันทึกการกำหนดค่าและบอทเริ่มทำงานแล้ว!",
+    "configSaved": "Discordบันทึกการกำหนดค่าเรียบร้อยแล้ว",
+    "saveConfigFailedFallback": "ไม่สามารถบันทึกการกำหนดค่าได้",
+    "enterTokenToTest": "ป้อนโทเค็นเพื่อทดสอบ",
+    "tokenValidWithBot": "Token valid! Bot: {{username}}",
+    "invalidTokenFallback": "โทเค็นไม่ถูกต้อง",
+    "botStarted": "Discordบอทเริ่มแล้ว",
+    "startBotFailedFallback": "ล้มเหลวในการเริ่มบอท",
+    "botStopped": "Discordบอทหยุด",
+    "stopBotFailedFallback": "ไม่สามารถหยุดบอทได้",
+    "testMessageSent": "ข้อความทดสอบที่ส่งมาที่ช่องDiscord",
+    "testMessageFailedFallback": "ล้มเหลวในการส่งข้อความทดสอบ",
+    "wipeConfirmTitle": "Wipe Discord bot settings?",
+    "wipeConfirmDesc": "This clears the saved bot token, guild and channel IDs, role IDs, chat relay channel and Discord event notification setup, and puts each command's permission tier back to its default. A command that needs a permission you don't hold in this panel keeps its current tier. Auto-start and the chat relay go back to their defaults, which are on: once a new token is set up, the bot starts with the panel and relays all public chat both ways through the notification channel. The bot will stop and the page will return to first-time setup.",
+    "wipeConfirmLabel": "เช็ดDiscordการตั้งค่า",
+    "wipeSuccess": "Discord ถูกลบการตั้งค่าบอท คุณสามารถเริ่มการตั้งค่าตั้งแต่เริ่มต้น",
+    "wipeSuccessKeptTiers": "Discord bot settings wiped. These commands kept their permission tier because they need permissions you don't hold in this panel: {{commands}}",
+    "wipeFailedFallback": "ไม่สามารถล้างข้อมูลการตั้งค่าDiscord"
+  },
+  "capabilityGate": {
+    "connection": "Only someone who holds every permission the bot's commands need can change this: the owner of the bot's Discord server and anyone with its admin role can run every command.",
+    "modRole": "เฉพาะผู้ที่ถือสิทธิ์ตามคำสั่งระดับโมเดอเรเตอร์เท่านั้นที่สามารถเปลี่ยนแปลงสิ่งนี้ได้: ทุกคนที่มีบทบาทนี้สามารถเรียกใช้คำสั่งเหล่านั้นได้",
+    "playerEvents": "เฉพาะผู้ที่สามารถดูข้อมูลผู้เล่นเท่านั้นที่สามารถเปิดสิ่งนี้ เปลี่ยนข้อความ หรือย้ายช่อง: โพสต์ชื่อผู้เล่นและตำแหน่งเป็น Discord"
+  }
+}

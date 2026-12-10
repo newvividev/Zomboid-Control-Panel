@@ -1,0 +1,1659 @@
+{
+  "pageHeader": {
+    "title": "การวินิจฉัย",
+    "description": "การวินิจฉัยสด ประวัติล่าสุด และรายละเอียดสภาพแวดล้อมสำหรับแผงนี้"
+  },
+  "permissionDenied": {
+    "title": "คุณไม่สามารถดูการวินิจฉัยดีบัก",
+    "description": "บทบาทของบัญชีของคุณไม่มี \"ดูการวินิจฉัยแผง\" ขอให้ผู้ดูแลระบบอนุญาตหากคุณต้องการเข้าถึงหน้านี้"
+  },
+  "headerActions": {
+    "bundling": "การรวมกลุ่ม…",
+    "supportBundleZip": "ชุดสนับสนุน (.zip)",
+    "supportBundleTooltip": "บันทึกแผง · บันทึกเซิร์ฟเวอร์ Zomboid · แครชดัมพ์ · การวินิจฉัย ทั้งหมดใน .zip เดียว",
+    "fullLogTxt": "บันทึกแบบเต็ม (.txt)",
+    "fullLogTooltip": "บันทึกแอปพลิเคชันของแผงนี้เท่านั้น — ไม่ใช่บันทึกเซิร์ฟเวอร์ Zomboid หรือการดัมพ์ข้อขัดข้อง ใช้ชุดสนับสนุนสำหรับสิ่งเหล่านั้น"
+  },
+  "tabs": {
+    "diagnostics": "ตรวจสอบและแก้ไข",
+    "worldMap": "แผนที่โลก",
+    "bridge": "PanelBridge",
+    "performance": "ประสิทธิภาพ",
+    "activity": "กิจกรรม",
+    "logs": "บันทึก",
+    "crashes": "ล่ม",
+    "health": "สถานะสด",
+    "system": "สภาพแวดล้อม",
+    "ariaLabel": "ส่วนการวินิจฉัย",
+    "groups": {
+      "now": "เดี๋ยวนี้",
+      "history": "ประวัติศาสตร์",
+      "system": "ระบบ"
+    }
+  },
+  "fixActions": {
+    "links": {
+      "openDashboard": "เปิดแดชบอร์ด",
+      "openServers": "เปิดเซิร์ฟเวอร์",
+      "autoDetect": "ตรวจจับอัตโนมัติ",
+      "openSettings": "เปิดการตั้งค่า",
+      "openServerFinder": "เปิดเซิร์ฟเวอร์ค้นหา",
+      "openChunkCleaner": "เปิดก้อนทำความสะอาด",
+      "openBackups": "เปิดสำรอง",
+      "openDiscord": "เปิดDiscord",
+      "openBridgeSettings": "เปิดการตั้งค่าบริดจ์",
+      "openDependencyReview": "เปิดรีวิวการพึ่งพา",
+      "openWorldMap": "เปิดแผนที่โลก"
+    },
+    "modsNumericInMods": {
+      "labelWithCount_one": "แถบ {{count}} ID ตัวเลขจาก mods =",
+      "labelWithCount_other": "{{count}} ID ตัวเลขจาก mods=",
+      "labelGeneric": "รหัสตัวเลขจาก mods=",
+      "confirmMessage_one": "This will remove {{count}} numeric Workshop ID from Mods= (they belong in WorkshopItems=). Restart required.\n\nProceed?",
+      "confirmMessage_other": "This will remove {{count}} numeric Workshop IDs from Mods= (they belong in WorkshopItems=). Restart required.\n\nProceed?",
+      "noteWithCount_one": "Removes {{count}} numeric ID from Mods=. Restart required.",
+      "noteWithCount_other": "Removes {{count}} numeric IDs from Mods=. Restart required.",
+      "noteGeneric": "ลบ ID เวิร์กชอปที่เป็นตัวเลขออกจาก mods= จำเป็นต้องรีสตาร์ต"
+    },
+    "modsResolved": {
+      "labelWithCount": "รีวิว {{count}} ยังไม่แก้",
+      "labelGeneric": "รีวิว ยังไม่ได้แก้ไข",
+      "note": "ให้การดาวน์โหลดเวิร์กชอปเสร็จสิ้น จากนั้นเรียกใช้การวินิจฉัยอีกครั้ง หาก ID ยังคงไม่สามารถแก้ไข แก้ไข หรือลบออกจาก mods="
+    },
+    "modsOrphanWorkshop": {
+      "labelWithCount": "Auto-fix {{count}} Workshop IDs",
+      "labelGeneric": "รหัสเวิร์กช็อปแก้ไขอัตโนมัติ",
+      "confirmMessage_one": "This will triage {{count}} Workshop item: downloaded → added to Mods=; ignored or missing → removed from WorkshopItems=. The server must restart for changes to take effect.\n\nProceed?",
+      "confirmMessage_other": "This will triage {{count}} Workshop items: downloaded → added to Mods=; ignored or missing → removed from WorkshopItems=. The server must restart for changes to take effect.\n\nProceed?",
+      "noteWithCount_one": "Triages {{count}} Workshop item: enables downloaded mods, drops ignored/missing IDs. Restart required.",
+      "noteWithCount_other": "Triages {{count}} Workshop items: enables downloaded mods, drops ignored/missing IDs. Restart required.",
+      "noteGeneric": "รายการเวิร์กช็อป Triages: เปิดใช้งานม็อดที่ดาวน์โหลด ดรอป ID ที่ละเว้น/หายไป จำเป็นต้องรีสตาร์ต"
+    },
+    "modsMaps": {
+      "label": "แผนที่ซ่อม=",
+      "note": "ลบรายการ Map= ที่ไม่ถูกต้องและเพิ่มโฟลเดอร์แผนที่ที่ตรวจพบอีกครั้ง จำเป็นต้องรีสตาร์ต"
+    },
+    "modsDuplicates": {
+      "labelWithCount": "ซ้ำซ้อน {{count}}",
+      "labelGeneric": "จำลอง",
+      "note": "ลบรายการ mods = ที่ซ้ำกัน จำเป็นต้องรีสตาร์ต"
+    },
+    "modsWorkshopCrash": {
+      "label": "เปิด mods",
+      "note": "ตรวจสอบการดาวน์โหลดเวิร์กชอปอีกครั้งและลบหรือแทนที่ม็อดที่ล้มเหลว จากนั้นรีสตาร์ต"
+    },
+    "serverProcess": {
+      "label": "เริ่มเซิร์ฟเวอร์",
+      "note": "เริ่มเซิร์ฟเวอร์เฉพาะโดยใช้การกำหนดค่าที่ใช้งานอยู่"
+    },
+    "serverActiveOrInstallPath": {
+      "label": "เปิดเซิร์ฟเวอร์",
+      "note": "เลือกหรือกำหนดค่าเซิร์ฟเวอร์ที่ใช้งานอยู่ด้วยเส้นทางการติดตั้งที่ถูกต้อง"
+    },
+    "serverZomboidData": {
+      "label": "เปิดเซิร์ฟเวอร์",
+      "note": "ตั้งค่าโฟลเดอร์ข้อมูล Zomboid เมื่อคุณแก้ไขเซิร์ฟเวอร์นี้ในหน้าเซิร์ฟเวอร์"
+    },
+    "serverStartScriptOrJre": {
+      "label": "เปิดเซิร์ฟเวอร์ค้นหา",
+      "note": "เรียกใช้การตรวจจับเซิร์ฟเวอร์อีกครั้งหรือติดตั้งไฟล์เซิร์ฟเวอร์เฉพาะอีกครั้ง"
+    },
+    "serverIniOrSandboxVars": {
+      "label": "เปิดการกำหนดค่าเซิร์ฟเวอร์",
+      "note": "กำหนดการตั้งค่าเซิร์ฟเวอร์เพื่อสร้างหรือซ่อมแซมไฟล์ .ini"
+    },
+    "serverSandboxVars": {
+      "label": "สร้างSandboxVars.lua",
+      "note": "เขียนไฟล์การตั้งค่าแซนด์บ็อกซ์ใหม่ด้วยค่าเริ่มต้นเพื่อให้มีอยู่และแก้ไขได้ รีสตาร์ตเซิร์ฟเวอร์เพื่อใช้"
+    },
+    "serverSandboxCorrupt": {
+      "label": "ซ่อม SandboxVars.lua",
+      "note": "พยายามซ่อมแซมอัตโนมัติ (ไม่มีส่วนหัวของบล็อก/เครื่องหมายจุลภาค) การสำรองข้อมูลของไฟล์ที่เสียหายจะถูกบันทึกไว้ก่อน หากการทุจริตไม่ตรงกับรูปแบบที่ทราบ ก็ไม่มีอะไรถูกเขียนขึ้น"
+    },
+    "serverRconPassword": {
+      "label": "เปิดการกำหนดค่าเซิร์ฟเวอร์",
+      "note": "Set the RCON password in Server Config, and the same value when you edit this server on the Servers page."
+    },
+    "serverBridgeMod": {
+      "label": "เปิดการตั้งค่า › PanelBridge",
+      "note": "ติดตั้งจากการตั้งค่า › PanelBridge",
+      "noteWorkshopNotDownloaded": "Start the server so it downloads PanelBridge from the Steam Workshop. Settings › PanelBridge shows whether it loaded, and can switch the server back to panel-installed.",
+      "noteLooseLeftover": "Start or restart the server from the panel to move them out. Settings › PanelBridge lists them too."
+    },
+    "serverConfigDrift": {
+      "label": "เปิดการกำหนดค่าเซิร์ฟเวอร์",
+      "note": "Reload the panel’s config from server.ini, or push your changes back to disk."
+    },
+    "serverStaleLocks": {
+      "label": "ลบไฟล์ล็อคเก่า",
+      "confirmMessage": "This will delete every *.lock file older than 1 hour in the active save folder. The server must be stopped first.\n\nProceed?",
+      "note": "หยุดเซิร์ฟเวอร์ไม่เป็นอัตโนมัติ - ตรวจสอบให้แน่ใจว่าเซิร์ฟเวอร์หยุดก่อน จากนั้นลบไฟล์ .lock ที่ค้าง"
+    },
+    "serverRecentCrash": {
+      "label": "ดูบันทึกการขัดข้อง",
+      "note": "เปิดแท็บบันทึกข้อขัดข้องในหน้านี้สำหรับการติดตามสแต็กล่าสุด"
+    },
+    "rconConnected": {
+      "label": "เชื่อมต่อใหม่ RCON",
+      "note": "Tries to reconnect to RCON using the saved password. If it still fails, check that the password in Server Config matches Settings, then restart the server."
+    },
+    "modCheckerStopped": {
+      "label": "เริ่มตัวตรวจสอบ mod",
+      "note": "ดำเนินการต่อ Steam Workshop อัปเดตการสำรวจโดยใช้การตั้งค่าที่กำหนดค่าไว้แล้ว"
+    },
+    "servicesStuck": {
+      "label": "เปิดการตั้งค่า",
+      "note": "การรีสตาร์ตแผงมักจะล้างบริการที่ค้างอยู่"
+    },
+    "discordBot": {
+      "retryLabel": "เชื่อมต่อบอทอีกครั้ง",
+      "note": "Retries the connection using the saved bot token. If it still fails, check the token and intents in Discord settings."
+    },
+    "bridgeConfigured": {
+      "label": "สะพานคอนฟิกอัตโนมัติ",
+      "note": "ชี้แผงที่โฟลเดอร์บริดจ์ของเซิร์ฟเวอร์ที่ใช้งานอยู่และเริ่ม Watcher เซิร์ฟเวอร์เกมจะต้องทำงานโดยติดตั้ง PanelBridge.lua"
+    },
+    "bridgeWritableOrHeartbeat": {
+      "label": "เปิดการตั้งค่า › PanelBridge",
+      "note": "ในการตั้งค่า › PanelBridge ให้ตรวจสอบโฟลเดอร์บริดจ์และแผงสามารถเขียนไปยังมันได้ ตรวจสอบให้แน่ใจว่าเซิร์ฟเวอร์ทำงานอยู่ จากนั้นดู “วิธีการติดตั้งPanelBridge” สำหรับวิธีการที่เซิร์ฟเวอร์นี้ได้รับ PanelBridge."
+    },
+    "dbExistsOrWritable": {
+      "label": "เปิดการตั้งค่า",
+      "note": "ตรวจสอบว่ามีเส้นทางไดเรกทอรีข้อมูลและแผงสามารถเขียนได้"
+    },
+    "dbWritable": {
+      "label": "แอตทริบิวต์แบบอ่านอย่างเดียวที่ชัดเจน",
+      "note": "Attempts to clear the read-only file attribute on db.json and re-checks. Won't help with an ownership or permissions (ACL) issue."
+    },
+    "dbBackup": {
+      "label": "สร้างการสำรองข้อมูลฐานข้อมูล",
+      "note": "สร้างการสำรองข้อมูลฐานข้อมูลด้วยตนเองในขณะนี้ กำหนดการสำรองข้อมูลประจำจากหน้าสำรองข้อมูล"
+    },
+    "logsWritable": {
+      "label": "เปิดการตั้งค่า",
+      "note": "ตรวจสอบว่ามีเส้นทางไดเรกทอรีบันทึกและเขียนได้"
+    },
+    "diskFree": {
+      "label": "เปิดสำรอง",
+      "note": "เพิ่มพื้นที่ว่างในดิสก์ — ลบข้อมูลสำรองเก่าหรือล้างส่วนที่ไม่ได้ใช้"
+    },
+    "storageSaveSize": {
+      "label": "เปิดก้อนทำความสะอาด",
+      "note": "ตัดแต่งการบันทึกโดยการลบส่วนที่ไม่สามารถเข้าถึงได้"
+    },
+    "runtimeHeapOrHostMem": {
+      "label": "เปิดการตั้งค่า",
+      "note": "Restarting the panel reclaims heap. Close other processes if host RAM is exhausted."
+    },
+    "runtimeTimeSkew": {
+      "label": "แสดงการแก้ไขที่แนะนำ",
+      "note": "Sync the host system clock (NTP / Windows Time service) and re-run diagnostics."
+    },
+    "updatePanelOrError": {
+      "label": "เปิดการตั้งค่า",
+      "note": "การอัปเดตแผงควบคุมได้รับการจัดการจากการตั้งค่า → การอัปเดต"
+    },
+    "updateMods": {
+      "label": "เปิด mods",
+      "note": "ตรวจสอบและใช้การอัปเดต MOD ของเวิร์กชอปจากหน้า MODS"
+    },
+    "updateSteamApi": {
+      "label": "แสดงการแก้ไขที่แนะนำ",
+      "note": "ตรวจสอบการเข้าถึงอินเทอร์เน็ตขาออกไปยัง api.steampowered.com"
+    },
+    "fallback": {
+      "label": "แสดงการแก้ไขที่แนะนำ",
+      "noteFallback": "การแก้ไขด้วยตนเอง — ดูคำแนะนำด้านบน"
+    }
+  },
+  "common": {
+    "yes": "ใช่",
+    "no": "ไม่ใช่",
+    "running": "กำลังทำงาน",
+    "stopped": "หยุดแล้ว",
+    "connected": "เชื่อมต่อแล้ว",
+    "disconnected": "ไม่ได้เชื่อมต่อ",
+    "active": "คล่องแคล่ว",
+    "inactive": "ไม่ใช้งาน",
+    "copy": "คัดลอก",
+    "copied": "คัดลอกแล้ว",
+    "copyFailed": "สำเนาล้มเหลว",
+    "couldNotAccessClipboard": "ไม่สามารถเข้าถึงคลิปบอร์ด",
+    "refresh": "รีเฟรช",
+    "rerun": "รีรัน",
+    "hidePassing": "ซ่อนผ่าน",
+    "fixLabel": "แก้ไข:",
+    "sourceRcon": "RCON",
+    "sourceBridge": "สะพาน",
+    "sourcePlayer": "ตัวละคร",
+    "sourceServer": "เซิร์ฟเวอร์",
+    "sourceFiles": "ไฟล์",
+    "levelError": "ข้อผิดพลาด",
+    "levelWarn": "เตือน",
+    "levelInfo": "ข้อมูล",
+    "levelDebug": "แก้ไขข้อบกพร่อง",
+    "openServerConfig": "เปิดการกำหนดค่าเซิร์ฟเวอร์",
+    "openMods": "เปิด mods",
+    "restartHint": " รีสตาร์ตเซิร์ฟเวอร์เพื่อใช้การเปลี่ยนแปลง",
+    "actionFailedTitle": "การกระทำล้มเหลว",
+    "actionFailedFallback": "การกระทำล้มเหลว",
+    "errorTitle": "ข้อผิดพลาด",
+    "notAvailable": "N/A",
+    "justNow": "เมื่อกี้",
+    "secondsAgo": "{{count}}s ago",
+    "minutesAgo": "{{count}}m ago",
+    "hoursAgo": "{{count}}h ago",
+    "daysAgo": "{{count}}d ago"
+  },
+  "diagnostics": {
+    "overallFail": "ประเด็นต้องให้ความสนใจ",
+    "overallWarn": "คำเตือนเล็กน้อย",
+    "overallOk": "ระบบการทำงานทั้งหมด",
+    "overallPending": "เช็ควิ่ง…",
+    "lastChecked": "ตรวจสอบล่าสุด {{time}} · {{duration}}MS · รีเฟรชอัตโนมัติทุก 30 วินาที",
+    "runningDescription": "การเรียกใช้การตรวจสอบอัจฉริยะในบริการ เส้นทาง ที่เก็บข้อมูล และการอัปเดต...",
+    "tabSubtitle": "ตรวจสอบการตั้งค่าของคุณสำหรับปัญหาและเสนอการแก้ไขในคลิกเดียว",
+    "categories": {
+      "services": "บริการหลัก",
+      "bridge": "PanelBridge IPC",
+      "server": "เซิร์ฟเวอร์ที่ใช้งาน",
+      "storage": "เก็บข้อมูลและฐานข้อมูล",
+      "runtime": "รันไทม์และหน่วยความจำ",
+      "updates": "อัพเดท"
+    },
+    "skippedCount": "{{count}}ข้าม",
+    "runningDiagnostics": "เรียกใช้การวินิจฉัย…",
+    "skippedBadge": "ที่กระโดด",
+    "checkCount_one": "{{count}}เช็ค",
+    "checkCount_other": "{{count}}เช็ค",
+    "allChecksPassTitle": "เช็คผ่าน",
+    "allChecksPassDesc": "ไม่มีอะไรจะแสดงด้วยเช็คที่ซ่อนอยู่ ยกเลิกการเลือก 'ซ่อนการส่ง' เพื่อดูรายงานฉบับเต็ม",
+    "manualFixTitle": "แนะนำการแก้ไขด้วยตนเอง",
+    "manualFixFallback": "เปิดหน้าแนะนำและใช้การแก้ไขที่ระบุไว้",
+    "noPermissionFix": "บทบาทของคุณไม่ได้รับอนุญาตให้ใช้การแก้ไขนี้",
+    "applyFixTitle": "แก้ไข?",
+    "applyFixFallback": "สมัคร {{label}}?",
+    "applyButton": "นำไปใช้",
+    "fixFailedTitle": "แก้ไขล้มเหลว",
+    "fixFailedFallback": "ไม่สามารถแก้ไขได้",
+    "numericIdsRemovedTitle": "รหัสตัวเลขถูกลบออกจาก mods=",
+    "numericIdsRemovedDesc_one": "ถอด{{count}}เข้าจากมด=.{{restartHint}}",
+    "numericIdsRemovedDesc_other": "ถอด {{count}}รายการจาก mods=.{{restartHint}}",
+    "workshopResolvedTitle": "รายการเวิร์กช็อปได้รับการแก้ไข",
+    "workshopEnabled_one": "เปิดใช้งาน{{enabled}} (เพิ่ม {{count}} mod id)",
+    "workshopEnabled_other": "{{enabled}} (เพิ่ม {{count}} mod id)",
+    "workshopDroppedIgnored_one": "{{count}} ละเว้น",
+    "workshopDroppedIgnored_other": "{{count}} ละเว้น",
+    "workshopDroppedMissing": "{{count}} ไม่ได้อยู่บนดิสก์",
+    "workshopDroppedNoInfo": "{{count}} no mod.info",
+    "workshopDropped": "dropped {{count}} from WorkshopItems= ({{sub}})",
+    "workshopNothingToChange_one": "Nothing to change for {{count}} ID.",
+    "workshopNothingToChange_other": "Nothing to change for {{count}} IDs.",
+    "mapEntriesRepairedTitle": "รายการแผนที่ซ่อมแซมแล้ว",
+    "duplicatesCleanedTitle": "ทำความสะอาดซ้ำ",
+    "mapEntriesRemoved": "Invalid map entries removed ({{count}}): {{list}}.",
+    "mapEntriesAdded": "Missing map entries added ({{count}}): {{list}}.",
+    "mapEntriesAllValid": "รายการแผนที่ทั้งหมดถูกต้อง ไม่จำเป็นต้องเปลี่ยนแปลง",
+    "duplicatesRemoved": "Duplicate mod IDs removed ({{count}}): {{list}}.",
+    "duplicatesNone": "ไม่พบ mod id ที่ซ้ำกัน ไม่จำเป็นต้องเปลี่ยนแปลง",
+    "serverStartingTitle": "การเริ่มต้นเซิร์ฟเวอร์",
+    "serverStartingFallback": "ส่งสัญญาณเริ่มต้นเซิร์ฟเวอร์เฉพาะ ตรวจสอบสถานะแดชบอร์ด",
+    "rconReconnectedTitle": "RCONเชื่อมต่อใหม่",
+    "rconReconnectedFallback": "RCON connection re-established.",
+    "dbBackupCreatedTitle": "สร้างการสำรองข้อมูลฐานข้อมูลแล้ว",
+    "dbBackupCreatedDesc": "การสำรองข้อมูลเสร็จสมบูรณ์{{backupName}}",
+    "staleLocksRemovedTitle": "ลบไฟล์ล็อคเก่าแล้ว",
+    "staleLocksRemovedFallback": "Deleted {{count}} lock file(s).",
+    "staleLocksSomeFailed": "Some could not be deleted ({{count}}).",
+    "staleLocksTruncated": "หยุดก่อนกำหนด: การบันทึกนี้ใหญ่เกินไปที่จะเช็คอินครั้งเดียว ดังนั้นไฟล์ล็อคที่ค้างบางไฟล์อาจยังคงอยู่",
+    "bridgeConfiguredTitle": "กำหนดค่าบริดจ์",
+    "bridgeConfiguredDesc": "กำลังดู {{serverName}}. เริ่มเซิร์ฟเวอร์เพื่อเสร็จสิ้นการจับมือกัน",
+    "bridgeConfiguredServerFallback": "เซิร์ฟเวอร์ที่ใช้งานอยู่",
+    "crashLogsOpenedTitle": "เปิดบันทึกการชน",
+    "crashLogsOpenedDesc": "ตรวจสอบรายงานข้อขัดข้องล่าสุดด้านล่าง",
+    "alreadyValidTitle": "ถูกต้องแล้ว",
+    "alreadyValidFallback": "ไม่จำเป็นต้องซ่อมแซม",
+    "sandboxRepairedTitle": "SandboxVars.luaซ่อมแล้ว",
+    "sandboxRepairedFallback_one": "ใช้ {{count}}แก้ไข{{restartHint}}",
+    "sandboxRepairedFallback_other": "ใช้การแก้ไข{{count}}{{restartHint}}",
+    "sandboxCreatedTitle": "สร้าง SandboxVars.lua",
+    "sandboxCreatedFallback": "สร้างไฟล์การตั้งค่าแซนด์บ็อกซ์เริ่มต้น",
+    "dbWritableFixedTitle": "ไฟล์ฐานข้อมูลเขียนได้",
+    "dbWritableFixedFallback": "ล้างแอตทริบิวต์แบบอ่านอย่างเดียว",
+    "modCheckerStartedTitle": "ตัวตรวจสอบ mod เริ่มต้นขึ้น",
+    "modCheckerStartedFallback": "การปรับปรุงการสำรวจการประชุมเชิงปฏิบัติการกลับมาดำเนินการต่อ",
+    "discordReconnectedTitle": "Discordบอทเชื่อมต่อใหม่",
+    "discordReconnectedFallback": "การเชื่อมต่อบอทถูกสร้างขึ้นใหม่",
+    "noNumericIdsError": "ไม่มี mods ที่เป็นตัวเลข = รายการถูกจัดเตรียมโดยการวินิจฉัย",
+    "noOrphanWorkshopError": "ไม่มีรหัสเวิร์กช็อปเด็กกำพร้าถูกจัดเตรียมโดยการวินิจฉัย",
+    "checks": {
+      "server": {
+        "process": {
+          "skip": {
+            "label": "กระบวนการเซิร์ฟเวอร์ระยะไกล",
+            "message": "Managed by the hosting provider; local process monitoring is unavailable. RCON controls remain available."
+          },
+          "ok": {
+            "label": "กระบวนการทำงานของเซิร์ฟเวอร์",
+            "message": "Project Zomboidเซิร์ฟเวอร์เฉพาะยังมีชีวิตอยู่"
+          },
+          "warn": {
+            "label": "กระบวนการเซิร์ฟเวอร์",
+            "message": "เซิร์ฟเวอร์หยุดทำงาน เริ่มต้นจากแดชบอร์ด",
+            "hint": "แดชบอร์ด → เริ่มเซิร์ฟเวอร์"
+          }
+        },
+        "active": {
+          "fail": {
+            "label": "ไม่มีเซิร์ฟเวอร์ที่ใช้งานอยู่",
+            "message": "กำหนดค่าเซิร์ฟเวอร์เพื่อเปิดใช้งานคุณลักษณะแผงส่วนใหญ่",
+            "hint": "เซิร์ฟเวอร์ →เพิ่มเซิร์ฟเวอร์"
+          },
+          "ok": {
+            "label": "เซิร์ฟเวอร์ที่ใช้งานอยู่",
+            "message": "{{name}}."
+          }
+        },
+        "installPath": {
+          "fail": {
+            "label": "ติดตั้งเส้นทางที่หายไป",
+            "message": "Active server has no installPath configured.",
+            "hint": "เซิร์ฟเวอร์ → แก้ไข → เส้นทางการติดตั้ง",
+            "netMount": {
+              "label": "ไม่พบเส้นทางติดตั้ง",
+              "message": "เครือข่ายแชร์หรือเมาท์ไม่สามารถเข้าถึงได้ ตรวจสอบ VPN, Mount หรือ Share Availability",
+              "hint": "ตรวจสอบว่าได้ติดตั้งการแชร์แล้วและข้อมูลประจำตัวถูกต้อง"
+            },
+            "local": {
+              "label": "ไม่พบเส้นทางติดตั้ง",
+              "message": "เส้นทางการติดตั้งที่กำหนดค่าไว้ไม่มีอยู่หรือไม่สามารถอ่านได้",
+              "hint": "ตรวจสอบเส้นทางในเซิร์ฟเวอร์ → แก้ไข"
+            }
+          },
+          "ok": {
+            "label": "เส้นทางการติดตั้งมีอยู่",
+            "message": "ไดเร็กทอรีการติดตั้งเซิร์ฟเวอร์สามารถเข้าถึงได้"
+          }
+        },
+        "zomboidData": {
+          "warn": {
+            "label": "ไม่ได้ตั้งค่าเส้นทางข้อมูล Zomboid",
+            "message": "ตั้งค่าโฟลเดอร์ข้อมูลผู้ใช้ Zomboid เพื่อให้สามารถบันทึกและกำหนดค่าได้",
+            "hint": "เซิร์ฟเวอร์ → แก้ไข → เส้นทางข้อมูล Zomboid"
+          },
+          "ok": {
+            "label": "มีเส้นทางข้อมูลซอมบอยด์",
+            "message": "สามารถเข้าถึงไดเร็กทอรีการบันทึกและการกำหนดค่าเซิร์ฟเวอร์"
+          },
+          "fail": {
+            "label": "ไม่พบเส้นทางข้อมูล Zomboid",
+            "message": "ไม่มีเส้นทางบันทึก/กำหนดค่าที่กำหนดค่าแล้ว",
+            "hint": "บน {{platform}} ปกติจะเป็น {{typicalPath}}"
+          }
+        },
+        "startScript": {
+          "warn": {
+            "notExecutable": {
+              "label": "สคริปต์เริ่มทำงานไม่ได้",
+              "message": "{{script}} exists but has no executable bit. The panel cannot launch it.",
+              "hint": "เรียกใช้: chmod +x {{script}}"
+            },
+            "notFound": {
+              "label": "ไม่พบสคริปต์เริ่มต้น",
+              "message": "ไม่มี {{pattern}}ในเส้นทางการติดตั้ง เซิร์ฟเวอร์ไม่สามารถเริ่มจากแผงควบคุมได้"
+            },
+            "notWrittenYet": {
+              "label": "เริ่มสคริปต์ยังไม่ได้เขียน",
+              "message": "{{script}} isn't in the install folder yet. The panel writes it from this server's settings before every start.",
+              "hint": "ไม่มีอะไรทำก่อนเริ่มครั้งแรก หาก Start ล้มเหลวเนื่องจากสคริปต์หายไป ให้ตรวจสอบว่าแผงควบคุมสามารถเขียนไปยังโฟลเดอร์การติดตั้งได้"
+            }
+          },
+          "fail": {
+            "folderNotWritable": {
+              "label": "เริ่มขาดสคริปต์",
+              "message": "{{script}}ไม่ได้อยู่ในโฟลเดอร์ติดตั้ง และแผงไม่สามารถเขียนไปยังโฟลเดอร์นั้นได้ ทุกการเริ่มต้นจะหยุดด้วยข้อผิดพลาดจนกว่าจะทำได้",
+              "hint": "Give the panel's account write access to the install folder (on Docker, check PUID/PGID), or point this server at a folder it can write to in Servers → Edit."
+            }
+          },
+          "ok": {
+            "label": "เริ่มพบสคริปต์",
+            "message": "Using {{script}}."
+          }
+        },
+        "jre": {
+          "ok": {
+            "label": "ของขวัญ JRE ปัจจุบัน",
+            "message": "Found {{path}}."
+          },
+          "warn": {
+            "linux": {
+              "label": "ไม่พบ JRE แบบรวม",
+              "message": "Could not locate jre64/bin/{{javaBin}} under the install path. Check system Java with command -v java; a systemd service may have a different $PATH from your login shell.",
+              "hint": "การติดตั้งส่วนใหญ่จัดส่ง JRE ภายใต้ JRE64/ รีรันอีกครั้ง SteamCMD หากขาดหายไป"
+            },
+            "windows": {
+              "label": "ไม่พบ JRE แบบรวม",
+              "message": "Could not locate jre64/bin/{{javaBin}} under the install path. Run where java to check whether system Java is available through %PATH%.",
+              "hint": "รีรัน SteamCMD เพื่อคืนค่า JRE"
+            }
+          }
+        },
+        "nativeLibs": {
+          "ok": {
+            "label": "ไลบรารีเกมพื้นเมือง",
+            "message": "The game loads its native libraries from {{folders}}."
+          },
+          "warn": {
+            "leftoverNatives": {
+              "label": "ห้องสมุดเกมเก่าใน Natives /",
+              "message": "The natives/ folder holds copies of the game's native libraries that differ from linux64/ ({{libraries}}). The panel's start script loads linux64/, but a custom start script or command that loads natives/ first runs the old ones, and the server then crashes during world saves.",
+              "hint": "ปลอดภัยที่จะลบหรือเปลี่ยนชื่อ Natives/ Folder (เช่น เป็น natives.old) ในขณะที่เซิร์ฟเวอร์หยุดทำงาน แผงไม่เคยลบมัน"
+            },
+            "leftoverNativesOwnLauncher": {
+              "label": "ห้องสมุดเกมเก่าใน Natives /",
+              "message": "The natives/ folder holds copies of the game's native libraries that differ from linux64/ ({{libraries}}). This server starts with its own launcher (a Docker image's command, or a custom start script or command), not the panel's start script. If that launcher loads natives/ first, the server runs the old ones and crashes during world saves.",
+              "hint": "ปลอดภัยที่จะลบหรือเปลี่ยนชื่อ Natives/ Folder (เช่น เป็น natives.old) ในขณะที่เซิร์ฟเวอร์หยุดทำงาน แผงไม่เคยลบมัน"
+            },
+            "leftoverNativesPartial": {
+              "label": "ห้องสมุดเกมเก่าใน Natives /",
+              "message": "The natives/ folder holds copies of the game's native libraries that differ from linux64/ ({{libraries}}), and also {{onlyInLeftover}}, which linux64/ doesn't have. A start script or command that loads natives/ before linux64/ runs the old copies, and the server then crashes during world saves.",
+              "hint": "Verify the game files with SteamCMD before you remove natives/: the server may still need the libraries only it holds. Renaming it (for example to natives.old) while the server is stopped can be undone. The panel never deletes it."
+            },
+            "nativesFirst": {
+              "label": "ไลบรารีเกมเก่าโหลดก่อน",
+              "message": "ProjectZomboid64.json วาง Natives/ ก่อน Linux64/ ดังนั้นเซิร์ฟเวอร์จะโหลดสำเนาเก่าของไลบรารีดั้งเดิมของเกมจาก Natives/ ({{libraries}}) แทนที่จะเป็นรายการปัจจุบันใน Linux64/ และ สามารถชนได้ระหว่างการช่วยโลก",
+              "hint": "While the server is stopped, rename the natives/ folder (for example to natives.old), or verify the game files with SteamCMD so ProjectZomboid64.json matches the installed build. The panel never deletes it."
+            }
+          }
+        },
+        "ini": {
+          "ok": {
+            "label": "server.ini",
+            "message": "{{serverName}}.ini is in place."
+          },
+          "warn": {
+            "label": "server.iniไม่พบ",
+            "message": "{{serverName}}.ini is not in <zomboidData>/Server/. The server will create defaults on first run."
+          }
+        },
+        "rconPassword": {
+          "warn": {
+            "label": "ไม่ได้ตั้งรหัสผ่าน RCON",
+            "message": "No RCON password configured. RCON commands will fail.",
+            "hint": "เซิร์ฟเวอร์ → แก้ไข → RCON รหัสผ่าน (ต้องตรงกัน server.ini)"
+          },
+          "ok": {
+            "label": "RCONรหัสผ่านกำหนดค่า",
+            "message": "RCON รหัสผ่านถูกตั้งค่าในการกำหนดค่าแผง"
+          }
+        },
+        "bridgeMod": {
+          "ok": {
+            "label": "PanelBridge mod ปัจจุบัน",
+            "message": "PanelBridge.lua is deployed on the server.",
+            "workshop": {
+              "label": "PanelBridge งานแสดงสินค้า",
+              "message": "Downloaded PanelBridge v{{version}} from the Steam Workshop."
+            }
+          },
+          "warn": {
+            "label": "PanelBridge mod not detected",
+            "message": "Couldn't find PanelBridge.lua under the server. Advanced features (teleport, weather, character export) will be unavailable.",
+            "hint": "การตั้งค่า › PanelBridge สามารถติดตั้งได้",
+            "workshopNotDownloaded": {
+              "label": "PanelBridge ยังไม่ได้ดาวน์โหลด",
+              "message": "This server gets PanelBridge from the Steam Workshop, but it hasn't been downloaded yet.",
+              "hint": "เริ่มเซิฟเวอร์ หากไม่เริ่มทำงาน ให้ดูการตั้งค่า › PanelBridge"
+            },
+            "looseLeftover": {
+              "label": "เก่าPanelBridgeไฟล์ในโฟลเดอร์เกม",
+              "message": "ยังอยู่ในโฟลเดอร์เกม:{{files}}. ด้วยการตรวจสอบความสมบูรณ์ของ Lua ผู้เล่นจะถูกปฏิเสธ",
+              "hint": "เริ่มหรือรีสตาร์ตเซิร์ฟเวอร์จากแผงควบคุมเพื่อย้ายออก"
+            }
+          }
+        },
+        "recentCrash": {
+          "fail": {
+            "oom": {
+              "label": "ความผิดพลาดล่าสุด: หน่วยความจำหมด",
+              "message": "พบใน server-console.txt (อัพเดทล่าสุด {{ageLabel}}): {{line}}",
+              "hint": "ยก Java heap ของเซิร์ฟเวอร์ (-xmx ในสคริปต์เริ่มต้น) หรือลดจำนวน mod"
+            },
+            "workshop": {
+              "label": "ข้อขัดข้องล่าสุด: การติดตั้งเวิร์กช็อปล้มเหลว",
+              "message": "พบใน server-console.txt (อัพเดทล่าสุด {{ageLabel}}): {{line}}",
+              "hint": "เปิดหน้าบันทึกและอ่านการติดตามสแต็กรอบเวลา"
+            },
+            "mainException": {
+              "label": "ความผิดพลาดล่าสุด: ข้อยกเว้นของเธรดหลักที่ยังไม่ได้จับ",
+              "message": "พบใน server-console.txt (อัพเดทล่าสุด {{ageLabel}}): {{line}}",
+              "hint": "เปิดหน้าบันทึกและอ่านการติดตามสแต็กรอบเวลา"
+            },
+            "fatal": {
+              "label": "ความผิดพลาดล่าสุด: รายการบันทึกร้ายแรง",
+              "message": "พบใน server-console.txt (อัพเดทล่าสุด {{ageLabel}}): {{line}}",
+              "hint": "เปิดหน้าบันทึกและอ่านการติดตามสแต็กรอบเวลา"
+            }
+          }
+        },
+        "sandboxCorrupt": {
+          "fail": {
+            "label": "SandboxVars.luaเสียหาย",
+            "message": "The game can't load {{serverName}}_SandboxVars.lua ({{detail}}), so the dedicated server exits on boot.",
+            "hint": "ใช้การซ่อมแซมอัตโนมัติด้านล่าง หรือกู้คืนจากข้อมูลสำรอง .BAK ในโฟลเดอร์เดียวกัน"
+          }
+        },
+        "sandboxVars": {
+          "skip": {
+            "label": "SandboxVars could not be checked",
+            "message": "The panel could not read SandboxVars.lua. Check the file and its permissions."
+          },
+          "ok": {
+            "label": "SandboxVars present",
+            "message": "{{serverName}}_SandboxVars.lua อยู่ในสถานที่"
+          },
+          "warn": {
+            "label": "SandboxVars missing",
+            "message": "{{serverName}}_SandboxVars.lua not found. Server will boot with built-in defaults; any custom sandbox tuning will be ignored.",
+            "hint": "เปิดการกำหนดค่าเซิร์ฟเวอร์ → แซนด์บ็อกซ์เพื่อสร้างหรือคัดลอกจากเซิร์ฟเวอร์อื่น"
+          }
+        },
+        "staleLocks": {
+          "fail": {
+            "label": "ล็อคไฟล์เก่าในโฟลเดอร์บันทึก",
+            "message": "{{count}} .lock file(s) older than 1 hour in {{dir}}. PZ will refuse to load the save until they are removed.",
+            "hint": "หยุดเซิร์ฟเวอร์ ลบทุกไฟล์ *.lock ภายใต้โฟลเดอร์บันทึก จากนั้นรีสตาร์ต"
+          },
+          "warn": {
+            "label": "ไม่สามารถตรวจสอบไฟล์ล็อคเก่าได้อย่างเต็มที่",
+            "message": "{{dir}}มีขนาดใหญ่เกินไปที่จะสแกนไฟล์ล็อคค้างภายในงบประมาณเวลาการวินิจฉัย ไฟล์ล็อคเก่าอาจมีอยู่ แต่ตรวจไม่พบ",
+            "hint": "เรียกใช้ \"ลบไฟล์ล็อกเก่า\" เพื่อสแกนและล้างในครั้งเดียว - จะได้รับงบประมาณเวลาที่มากกว่าการตรวจสอบอัตโนมัตินี้มาก - หรือตรวจสอบโฟลเดอร์บันทึกด้วยตนเองหากเซิร์ฟเวอร์ไม่บู๊ต"
+          }
+        },
+        "jreWorks": {
+          "ok": {
+            "label": "JRE วิ่งแบบรวม",
+            "message": "{{version}}"
+          },
+          "fail": {
+            "withOutput": {
+              "label": "JRE ที่รวมไว้ล้มเหลวในการเรียกใช้",
+              "message": "java -version did not succeed: {{reason}}. Output: {{output}}",
+              "hint": "Re-run SteamCMD to reinstall the JRE, or ensure the bundled libraries are present alongside the binary."
+            },
+            "withoutOutput": {
+              "label": "JRE ที่รวมไว้ล้มเหลวในการเรียกใช้",
+              "message": "java -version did not succeed: {{reason}}.",
+              "hint": "Re-run SteamCMD to reinstall the JRE, or ensure the bundled libraries are present alongside the binary."
+            }
+          }
+        },
+        "error": {
+          "warn": {
+            "label": "ตรวจสอบเซิร์ฟเวอร์ผิดพลาด",
+            "message": "ไม่สามารถเรียกใช้การตรวจสอบเซิร์ฟเวอร์ที่ใช้งานอยู่: {{reason}}"
+          }
+        }
+      },
+      "rcon": {
+        "connected": {
+          "ok": {
+            "label": "RCONเชื่อมต่อ",
+            "message": "เชื่อมต่อกับ {{host}}:{{port}}."
+          },
+          "skip": {
+            "label": "RCON",
+            "message": "Server is offline — RCON will connect when it starts."
+          },
+          "fail": {
+            "label": "RCONถูกตัดการเชื่อมต่อ",
+            "message": "เซิร์ฟเวอร์ทำงาน แต่ไม่ได้เชื่อมต่อ RCON ตรวจสอบพอร์ตและรหัสผ่าน RCON",
+            "hint": "การตั้งค่า → RCON · server.ini → rconpassword"
+          }
+        },
+        "commandRejections": {
+          "warn": {
+            "statusUnavailable": {
+              "label": "RCON สถานะการปฏิเสธคำสั่งไม่พร้อมใช้งาน",
+              "message": "Could not determine whether the game server has rejected any RCON commands recently.",
+              "hint": "Everything the panel can positively identify as a rejection is listed above. For anything that looks wrong but is not, the Console page's command history shows the exact raw response every RCON command received, so a person can spot something no automated check catches."
+            },
+            "statusUnavailableWithError": {
+              "label": "RCON สถานะการปฏิเสธคำสั่งไม่พร้อมใช้งาน",
+              "message": "ไม่สามารถระบุได้ว่าเซิร์ฟเวอร์เกมปฏิเสธคำสั่งใด ๆ RCON เมื่อเร็ว ๆ นี้: {{error}}"
+            },
+            "someRejected": {
+              "label": "เซิร์ฟเวอร์เกมปฏิเสธคำสั่ง RCON",
+              "message": "{{total}} commands were rejected by the game server in the last 24 hours: {{list}}."
+            }
+          },
+          "ok": {
+            "label": "ไม่มีการปฏิเสธคำสั่งRCON",
+            "message": "No RCON commands have been rejected by the game server recently.",
+            "hint": "Everything the panel can positively identify as a rejection is listed above. For anything that looks wrong but is not, the Console page's command history shows the exact raw response every RCON command received, so a person can spot something no automated check catches."
+          }
+        }
+      },
+      "modChecker": {
+        "ok": {
+          "label": "ตัวตรวจสอบการอัพเดต MOD",
+          "message": "โพล Steam Workshop ทุก {{interval}} min."
+        },
+        "skip": {
+          "label": "ตัวตรวจสอบการอัพเดต MOD",
+          "message": "Waiting for Steam Workshop folder — checker starts after the server install path is configured.",
+          "hint": "การตั้งค่า → เส้นทางเซิร์ฟเวอร์"
+        },
+        "warn": {
+          "label": "ตัวตรวจสอบการอัปเดต mod หยุดทำงาน",
+          "message": "การสำรวจความคิดเห็นในเวิร์กชอปไม่ทำงาน — ตรวจไม่พบการอัปเดตม็อด"
+        }
+      },
+      "scheduler": {
+        "ok": {
+          "label": "ตัวตั้งเวลา",
+          "message": "{{count}}เปิดใช้งานงาน"
+        },
+        "warn": {
+          "label": "ไม่พร้อมใช้งาน",
+          "message": "บริการจัดตารางเวลาไม่ได้เริ่มต้น"
+        }
+      },
+      "discord": {
+        "bot": {
+          "ok": {
+            "label": "Discord เชื่อมต่อบอท",
+            "message": "เข้าสู่ระบบเป็น {{tag}}."
+          },
+          "fail": {
+            "label": "Discord bot offline",
+            "message": "โทเค็นบอทที่กำหนดค่าไว้แต่ไม่ได้เชื่อมต่อ โทเค็นอาจไม่ถูกต้อง",
+            "hint": "การตั้งค่า → Discord"
+          },
+          "skip": {
+            "label": "Discordบอท",
+            "message": "ไม่ได้กำหนดค่า (ไม่บังคับ)"
+          }
+        }
+      },
+      "services": {
+        "error": {
+          "warn": {
+            "label": "ตรวจสอบบริการผิดพลาด",
+            "message": "การตรวจสอบบริการบางอย่างไม่สามารถเรียกใช้: {{reason}}"
+          }
+        }
+      },
+      "db": {
+        "exists": {
+          "fail": {
+            "label": "ไฟล์ฐานข้อมูลหายไป",
+            "message": "data/db.json does not exist. Panel cannot persist any settings."
+          },
+          "warn": {
+            "label": "การตรวจสอบฐานข้อมูลล้มเหลว",
+            "message": "ไม่สามารถตรวจสอบได้ db.json: {{reason}}"
+          }
+        },
+        "writable": {
+          "fail": {
+            "linux": {
+              "label": "ฐานข้อมูลเขียนไม่ได้",
+              "message": "db.json exists but is read-only. Settings changes will fail.",
+              "hint": "เรียกใช้: chmod U+W data/db.json (และตรวจสอบข้อมูล / ไดเรกทอรีเป็นของผู้ใช้แผง)"
+            },
+            "other": {
+              "label": "ฐานข้อมูลเขียนไม่ได้",
+              "message": "db.json exists but is read-only. Settings changes will fail.",
+              "hint": "ตรวจสอบสิทธิ์ของไฟล์บนข้อมูล /db.json"
+            }
+          },
+          "ok": {
+            "label": "ฐานข้อมูลที่เข้าถึงได้",
+            "message": "{{count}}คอลเลกชัน, {{size}}."
+          }
+        },
+        "backup": {
+          "warn": {
+            "unreadable": {
+              "label": "ไม่ทราบสถานะการสำรองข้อมูล",
+              "message": "ไม่สามารถอ่านไดเร็กทอรีสำรอง (หมดเวลาหรือถูกปฏิเสธการอนุญาต)"
+            },
+            "none": {
+              "label": "ไม่มีการสำรองฐานข้อมูล",
+              "message": "No db.json backups found. Manual backup recommended before risky changes.",
+              "hint": "Debug → ฐานข้อมูล → สร้างข้อมูลสำรอง"
+            },
+            "old": {
+              "label": "ฐานข้อมูลสำรองเก่า",
+              "message": "สำรองข้อมูลใหม่ล่าสุด {{age}}. พิจารณาสร้างสดใหม่",
+              "hint": "Debug → ฐานข้อมูล → สร้างข้อมูลสำรอง"
+            },
+            "error": {
+              "label": "ไม่ทราบสถานะการสำรองข้อมูล",
+              "message": "ไม่สามารถตรวจสอบการสำรองข้อมูล: {{reason}}"
+            }
+          },
+          "ok": {
+            "label": "สำรองฐานข้อมูลล่าสุด",
+            "message": "สำรองข้อมูลใหม่ล่าสุด {{age}}."
+          },
+          "info": {
+            "label": "ยังไม่ได้สร้างไดเร็กทอรีสำรอง",
+            "message": "จะถูกสร้างขึ้นในการสำรองข้อมูลครั้งแรก"
+          }
+        }
+      },
+      "logs": {
+        "writable": {
+          "ok": {
+            "label": "บันทึกไดเรกทอรีที่เขียนได้",
+            "message": "สามารถเขียนบันทึก"
+          },
+          "fail": {
+            "label": "บันทึกไดเรกทอรีไม่สามารถเขียนได้",
+            "message": "ไม่สามารถเขียนไปยังโฟลเดอร์บันทึก — การบันทึกบันทึกและการดาวน์โหลดจะล้มเหลว"
+          }
+        }
+      },
+      "disk": {
+        "free": {
+          "skip": {
+            "label": "พื้นที่ดิสก์",
+            "message": "ไม่รองรับการตรวจสอบพื้นที่ว่างบนแพลตฟอร์มนี้"
+          },
+          "fail": {
+            "label": "ดิสก์เกือบเต็ม",
+            "message": "Only {{free}} free of {{total}} on data drive.",
+            "hint": "เพิ่มพื้นที่ว่างในดิสก์ — การบันทึกและการสำรองข้อมูลจะล้มเหลว"
+          },
+          "warn": {
+            "label": "ความจำดิสก์เหลือน้อย",
+            "message": "{{free}} ฟรี {{total}} บนไดรฟ์ข้อมูล"
+          },
+          "ok": {
+            "label": "พื้นที่ดิสก์แข็งแรง",
+            "message": "{{free}} ฟรี {{total}}."
+          }
+        }
+      },
+      "storage": {
+        "lockProtection": {
+          "warn": {
+            "label": "การป้องกันอินสแตนซ์ที่ซ้ำกันถูกปิดใช้งาน",
+            "message": "The panel could not create its startup lock file ({{code}}) and is running without protection against a second instance starting against the same data directory.",
+            "hint": "สิ่งนี้คาดหวังได้จากไดเร็กทอรีข้อมูลแบบอ่านอย่างเดียวหรือจำกัดการเข้าถึง หากไม่ได้ตั้งใจ ให้ตรวจสอบสิทธิ์ในไดเร็กทอรีข้อมูล มิฉะนั้น ตรวจสอบให้แน่ใจว่าการปรับใช้ของคุณทำงานเพียงอินสแตนซ์หนึ่งแผงในแต่ละครั้ง"
+          }
+        },
+        "saveSize": {
+          "warn": {
+            "label": "บันทึกโฟลเดอร์ใหญ่มาก",
+            "message": "{{size}} across {{chunks}} chunk(s){{truncatedSuffix}}. Backups, restores, and chunk cleanups will be slow.",
+            "hint": "เรียกใช้ตัวทำความสะอาดแบบกลุ่มเพื่อตัดแต่งเซลล์ที่ยังไม่ได้โหลด หรือเก็บบันทึกเก่า"
+          },
+          "info": {
+            "label": "บันทึกโฟลเดอร์ขนาดใหญ่",
+            "message": "{{size}} across {{chunks}} chunk(s){{truncatedSuffix}}."
+          },
+          "ok": {
+            "label": "บันทึกโฟลเดอร์สุขภาพดี",
+            "message": "{{size}} across {{chunks}} chunk(s){{truncatedSuffix}}."
+          }
+        },
+        "error": {
+          "warn": {
+            "label": "ตรวจสอบการจัดเก็บข้อมูลผิดพลาด",
+            "message": "ไม่สามารถเรียกใช้การตรวจสอบบันทึก/ดิสก์: {{reason}}"
+          }
+        }
+      },
+      "runtime": {
+        "heap": {
+          "fail": {
+            "label": "การใช้งานฮีปที่สำคัญ",
+            "message": "Heap at {{pct}}% of its limit. {{heapUsed}} used of {{heapLimit}} limit ({{heapTotal}} currently allocated). Restart recommended."
+          },
+          "warn": {
+            "label": "ปริมาณการใช้งานสูง",
+            "message": "Heap at {{pct}}% of its limit. {{heapUsed}} used of {{heapLimit}} limit ({{heapTotal}} currently allocated)."
+          },
+          "ok": {
+            "label": "การใช้งานฮีปสุขภาพ",
+            "message": "{{pct}}% of limit. {{heapUsed}} used of {{heapLimit}} limit ({{heapTotal}} currently allocated)."
+          }
+        },
+        "hostMem": {
+          "fail": {
+            "label": "เจ้าภาพ RAMหมดแล้ว",
+            "message": "เท่านั้น {{free}} ฟรี {{total}}. เซิร์ฟเวอร์อาจขัดข้อง"
+          },
+          "warn": {
+            "label": "โฮสต์RAMความดัน",
+            "message": "{{pct}}% used ({{used}} / {{total}})."
+          },
+          "ok": {
+            "label": "เจ้าภาพ RAMสุขภาพแข็งแรง",
+            "message": "{{pct}}% ใช้ของ {{total}}."
+          }
+        },
+        "uptime": {
+          "info": {
+            "label": "แผงการทำงาน",
+            "message": "{{uptime}}."
+          }
+        },
+        "error": {
+          "warn": {
+            "label": "การตรวจสอบรันไทม์ผิดพลาด",
+            "message": "ไม่สามารถเรียกใช้การตรวจสอบหน่วยความจำ/เวลาทำงาน: {{reason}}"
+          }
+        },
+        "timeSkew": {
+          "fail": {
+            "ahead_linux": {
+              "label": "นาฬิกาโฮสต์ผิด",
+              "message": "Panel host clock is {{skew}} ahead of Steam time. Scheduled tasks will fire at the wrong wall-clock time and HTTPS handshakes may fail.",
+              "hint": "เรียกใช้: sudo timedateectl set-ntp true"
+            },
+            "ahead_other": {
+              "label": "นาฬิกาโฮสต์ผิด",
+              "message": "Panel host clock is {{skew}} ahead of Steam time. Scheduled tasks will fire at the wrong wall-clock time and HTTPS handshakes may fail.",
+              "hint": "การตั้งค่า → วันที่และเวลา → ตั้งเวลาโดยอัตโนมัติ"
+            },
+            "behind_linux": {
+              "label": "นาฬิกาโฮสต์ผิด",
+              "message": "Panel host clock is {{skew}} behind of Steam time. Scheduled tasks will fire at the wrong wall-clock time and HTTPS handshakes may fail.",
+              "hint": "เรียกใช้: sudo timedateectl set-ntp true"
+            },
+            "behind_other": {
+              "label": "นาฬิกาโฮสต์ผิด",
+              "message": "Panel host clock is {{skew}} behind of Steam time. Scheduled tasks will fire at the wrong wall-clock time and HTTPS handshakes may fail.",
+              "hint": "การตั้งค่า → วันที่และเวลา → ตั้งเวลาโดยอัตโนมัติ"
+            }
+          },
+          "warn": {
+            "ahead": {
+              "label": "โฮสต์นาฬิกาออกเล็กน้อย",
+              "message": "นาฬิกาโฮสต์แผงคือ {{skew}}ก่อนเวลาอบไอน้ำ"
+            },
+            "behind": {
+              "label": "โฮสต์นาฬิกาออกเล็กน้อย",
+              "message": "นาฬิกาโฮสต์ {{skew}}หลังเวลาไอน้ำ."
+            }
+          },
+          "ok": {
+            "label": "โฮสต์นาฬิกา ซิงค์",
+            "message": "ภายใน {{skew}}เวลาไอ"
+          }
+        }
+      },
+      "update": {
+        "steamApi": {
+          "ok": {
+            "label": "Steam Workshop API เข้าถึงได้",
+            "message": "api.steampowered.com responded in {{latencyMs}} ms (HTTP {{statusCode}})."
+          },
+          "warn": {
+            "label": "Steam Workshop API unreachable",
+            "message": "Could not reach api.steampowered.com ({{reason}}). Mod-update polling and the Workshop crash detector will both go blind.",
+            "hint": "ตรวจสอบการเข้าถึงขาออกของโฮสต์แผง HTTPS"
+          }
+        },
+        "panel": {
+          "info": {
+            "label": "มีการอัปเดตแผง",
+            "message": "{{latest}} is newer than your installed v{{version}}.",
+            "hint": "การตั้งค่า → อัปเดต"
+          },
+          "ok": {
+            "label": "แผง",
+            "message": "Running v{{version}}."
+          }
+        },
+        "mods": {
+          "info": {
+            "label": "มีการอัปเดต mod",
+            "message": "{{count}} mod(s) มีการปรับปรุงใน Steam Workshop.",
+            "hint": "Mods → อัปเดตการสมัครสมาชิก"
+          },
+          "ok": {
+            "label": "mods ทั้งหมดในปัจจุบัน",
+            "message": "ติดตาม {{count}}"
+          }
+        },
+        "rollback": {
+          "warn": {
+            "label": "การอัปเดตถูกย้อนกลับโดยอัตโนมัติ",
+            "message": "Version {{version}} failed to complete its startup handshake and was automatically reverted. You are currently running v{{currentVersion}}.",
+            "hint": "This build likely has a real problem, not a one-off -- check logs/supervisor.log from around the time of the revert before retrying the same version. Delete .update-rollback-notice.json from the install folder to dismiss this notice."
+          }
+        }
+      },
+      "updates": {
+        "error": {
+          "warn": {
+            "label": "อัปเดตการตรวจสอบผิดพลาด",
+            "message": "ไม่สามารถเรียกใช้การตรวจสอบการอัปเดตได้: {{reason}}"
+          }
+        }
+      },
+      "bridge": {
+        "configured": {
+          "skip": {
+            "label": "PanelBridge เส้นทางสะพาน",
+            "message": "เส้นทางบริดจ์ยังไม่ได้กำหนดค่า (เซิร์ฟเวอร์อาจเริ่มทำงาน)"
+          },
+          "ok": {
+            "label": "กำหนดค่าเส้นทางบริดจ์แล้ว",
+            "message": "ไดเรกทอรี Bridge IPC ถูกตั้งค่า"
+          }
+        },
+        "writable": {
+          "ok": {
+            "label": "บริดจ์ไดเรกทอรีเขียนได้",
+            "message": "แผงสามารถเขียน commands.json สำหรับ mod"
+          },
+          "warn": {
+            "label": "ไดเรกทอรีสะพานหายไป",
+            "message": "Bridge folder does not exist yet — it will be created when the mod first writes status.json."
+          },
+          "fail": {
+            "linux": {
+              "label": "ไดเรกทอรีสะพานเขียนไม่ได้",
+              "message": "แผงไม่สามารถเขียนไปยังไดเร็กทอรีบริดจ์ MOD จะไม่ได้รับคำสั่ง",
+              "hint": "ตรวจสอบความเป็นเจ้าของ / chmod บนโฟลเดอร์ Zomboid Lua (มักต้องการให้ผู้ใช้แผง ~/zomboid)"
+            },
+            "other": {
+              "label": "ไดเรกทอรีสะพานเขียนไม่ได้",
+              "message": "แผงไม่สามารถเขียนไปยังไดเร็กทอรีบริดจ์ MOD จะไม่ได้รับคำสั่ง",
+              "hint": "ตรวจสอบสิทธิ์ระบบไฟล์ในโฟลเดอร์การเขียน Lua"
+            }
+          }
+        },
+        "heartbeat": {
+          "ok": {
+            "label": "mod การเต้นของหัวใจสด",
+            "message": "สถานะจาก mod {{age}}."
+          },
+          "skip": {
+            "label": "mod heartbeat",
+            "message": "เซิร์ฟเวอร์ออฟไลน์อยู่ — การเต้นของหัวใจจะกลับมาทำงานอีกครั้งเมื่อเริ่มทำงาน"
+          },
+          "fail": {
+            "stale": {
+              "label": "mod การเต้นของหัวใจที่ค้าง",
+              "message": "Last heartbeat {{age}}. Mod may have crashed or be unloaded.",
+              "hint": "ตรวจสอบเซิร์ฟเวอร์ console.txtสำหรับข้อผิดพลาดPanelBridge"
+            },
+            "never": {
+              "label": "No mod heartbeat",
+              "message": "status.json has not been written yet.",
+              "hint": "PanelBridge reports once the world has loaded. If it stays silent, see “How PanelBridge is installed” in Settings › PanelBridge."
+            }
+          }
+        },
+        "error": {
+          "warn": {
+            "label": "Bridge checks errored",
+            "message": "Bridge IPC checks could not run: {{reason}}"
+          }
+        }
+      },
+      "mods": {
+        "workshopCrash": {
+          "fail": {
+            "label": "Workshop mod download failed — server boot aborted",
+            "message": "{{count}} Workshop item(s) could not be downloaded and the server crashed during install (last log update {{ageLabel}}). Failing ID(s): {{idList}}. Likely delisted, made private, or region-restricted.",
+            "hint": "Open Server Config and remove the failing ID(s) from both WorkshopItems= and Mods=, then restart."
+          },
+          "warn": {
+            "label": "Workshop download warnings",
+            "message": "{{count}} Workshop item(s) recently failed to download but the server did not crash (last log update {{ageLabel}}). ID(s): {{idList}}.",
+            "hint": "Verify each ID is still public on the Steam Workshop, or remove it from the server config."
+          }
+        },
+        "numericInMods": {
+          "warn": {
+            "label": "Workshop IDs misplaced in Mods=",
+            "message": "{{count}} numeric Mods= entries look like Workshop IDs, not mod folder names: {{list}}. These belong in WorkshopItems= and will never load from Mods=.",
+            "hint": "Remove these from Mods= and add them to WorkshopItems= instead."
+          }
+        },
+        "resolved": {
+          "ok": {
+            "label": "Mods= entries all resolve",
+            "message": "{{count}} mod(s) listed, all match an installed Workshop or local mod ID."
+          },
+          "fail": {
+            "label": "Mods= entries do not resolve",
+            "message": "{{count}} of {{total}} Mods= entries don't match any installed Workshop or local mod ID: {{list}}.",
+            "hint": "Usually a typo, missing WorkshopItems= ID, or the mod hasn't finished downloading. Fix in Server Config."
+          }
+        },
+        "orphanWorkshop": {
+          "warn": {
+            "both": {
+              "label": "Subscribed Workshop items not enabled",
+              "message": "{{count}} Workshop item(s) listed in WorkshopItems= but won't load: {{downloadedCount}} downloaded but not in Mods=, {{deadCount}} not on disk (dead subscription). IDs: {{list}}.",
+              "hint": "แก้ไขอัตโนมัติ triages แต่ละ id: ดาวน์โหลด → แก้ไขและเพิ่มลงใน mods=; ละเว้นหรือขาดหายไป → ลบออกจาก WorkshopItems="
+            },
+            "downloadedOnly": {
+              "label": "Subscribed Workshop items not enabled",
+              "message": "{{count}} Workshop item(s) listed in WorkshopItems= but won't load: {{downloadedCount}} downloaded but not in Mods=. IDs: {{list}}.",
+              "hint": "แก้ไขอัตโนมัติ triages แต่ละ id: ดาวน์โหลด → แก้ไขและเพิ่มลงใน mods=; ละเว้นหรือขาดหายไป → ลบออกจาก WorkshopItems="
+            },
+            "deadOnly": {
+              "label": "Subscribed Workshop items not enabled",
+              "message": "{{count}} Workshop item(s) listed in WorkshopItems= but won't load: {{deadCount}} not on disk (dead subscription). IDs: {{list}}.",
+              "hint": "แก้ไขอัตโนมัติ triages แต่ละ id: ดาวน์โหลด → แก้ไขและเพิ่มลงใน mods=; ละเว้นหรือขาดหายไป → ลบออกจาก WorkshopItems="
+            }
+          }
+        },
+        "duplicates": {
+          "warn": {
+            "both": {
+              "label": "รายการ mod ที่ซ้ำกัน",
+              "message": "{{dupModsCount}} duplicate Mods= entries, {{dupWsCount}} duplicate WorkshopItems= entries in the server config.",
+              "hint": "กำหนดค่าเซิร์ฟเวอร์ให้เป็นระเบียบเรียบร้อย — ซ้ำกันอาจทำให้ลำดับการโหลด mod สับสนได้"
+            },
+            "modsOnly": {
+              "label": "รายการ mod ที่ซ้ำกัน",
+              "message": "{{dupModsCount}} duplicate Mods= entries in the server config.",
+              "hint": "กำหนดค่าเซิร์ฟเวอร์ให้เป็นระเบียบเรียบร้อย — ซ้ำกันอาจทำให้ลำดับการโหลด mod สับสนได้"
+            },
+            "workshopOnly": {
+              "label": "รายการ mod ที่ซ้ำกัน",
+              "message": "{{dupWsCount}} duplicate WorkshopItems= entries in the server config.",
+              "hint": "กำหนดค่าเซิร์ฟเวอร์ให้เป็นระเบียบเรียบร้อย — ซ้ำกันอาจทำให้ลำดับการโหลด mod สับสนได้"
+            }
+          }
+        },
+        "maps": {
+          "ok": {
+            "label": "แผนที่ = รายการแก้ไข",
+            "message": "{{count}} map layer(s) configured."
+          },
+          "fail": {
+            "both": {
+              "label": "map=รายการไม่แก้",
+              "message": "{{count}} Map= entries cannot be found. {{modsInMapCount}} of them are actually mod names, not maps (they only belong in Mods=): {{modsInMapList}}. {{trulyMissingCount}} not found in any installed mod: {{trulyMissingList}}.",
+              "hint": "ลบชื่อ mod ออกจาก map= และเพิ่ม mod แผนที่ที่ตรงกันหรือแก้ไขการสะกดคำสำหรับส่วนที่เหลือ"
+            },
+            "modsOnly": {
+              "label": "map=รายการไม่แก้",
+              "message": "{{count}} Map= entries cannot be found. {{modsInMapCount}} of them are actually mod names, not maps (they only belong in Mods=): {{modsInMapList}}.",
+              "hint": "ชื่อเหล่านี้เป็น mods ไม่ใช่แผนที่ ลบออกจาก map= — ต้องอยู่ใน mods= เท่านั้น"
+            },
+            "missingOnly": {
+              "label": "map=รายการไม่แก้",
+              "message": "{{count}} Map= entries cannot be found. {{trulyMissingCount}} not found in any installed mod: {{trulyMissingList}}.",
+              "hint": "ผู้เล่นจะเกิดเป็นโมฆะ เพิ่มม็อดแผนที่ที่ตรงกันหรือแก้ไขการสะกดในการกำหนดค่าเซิร์ฟเวอร์"
+            }
+          }
+        },
+        "thumbnailResolution": {
+          "warn": {
+            "statusUnavailable": {
+              "label": "สถานะภาพขนาดย่อของ MOD ไม่พร้อมใช้งาน",
+              "message": "ไม่สามารถระบุสถานะความละเอียดของภาพขนาดย่อของ mod ได้"
+            },
+            "statusUnavailableWithError": {
+              "label": "สถานะภาพขนาดย่อของ MOD ไม่พร้อมใช้งาน",
+              "message": "ไม่สามารถระบุสถานะความละเอียดของภาพขนาดย่อของ MOD: {{error}}"
+            },
+            "someFailing": {
+              "label": "ภาพขนาดย่อของ mod บางภาพไม่ได้รับการแก้ไข",
+              "message": "{{failing}} of {{total}} tracked mods currently have no thumbnail. Last failure: {{reason}} (Workshop ID {{workshopId}}, {{age}} ago).",
+              "hint": "Usually means those specific Workshop items were deleted, made private, or region-restricted on Steam — check the Workshop ID above on steamcommunity.com. Resolution retries automatically every 5 minutes; this clears on its own if the item is public and Steam is reachable."
+            }
+          },
+          "ok": {
+            "allResolvingSome": {
+              "label": "รูปขนาดย่อของ Mod การแก้ไขตามปกติ",
+              "message": "{{total}} tracked mod(s), all thumbnails resolving."
+            },
+            "allResolvingNone": {
+              "label": "รูปขนาดย่อของ Mod การแก้ไขตามปกติ",
+              "message": "ไม่มีความล้มเหลวในการแก้ไขภาพขนาดย่อ"
+            }
+          },
+          "fail": {
+            "label": "ไม่มีภาพขนาดย่อของ mod กำลังแก้ไข",
+            "message": "All {{total}} tracked mods currently have no thumbnail. Last failure: {{reason}}.",
+            "hint": "Every mod failing at once, rather than just a few, usually means this host cannot reach Steam at all rather than a problem with any individual mod — check outbound HTTPS to api.steampowered.com and steamuserimages-a.akamaihd.net / *.steamstatic.com / *.akamaihd.net / images.steamusercontent.com (firewall, proxy, or DNS). Once reachable, thumbnails resolve automatically within 5 minutes — no restart needed."
+          }
+        }
+      },
+      "worldmap": {
+        "activeServer": {
+          "warn": {
+            "label": "ไม่มีเซิร์ฟเวอร์ที่ใช้งานอยู่",
+            "message": "ขณะนี้ไม่มีเซิร์ฟเวอร์ทำงานในแผงควบคุม แผนที่จะโหลดกระเบื้องแต่ไม่สามารถแสดงผู้เล่น ยานพาหนะ หรือเซฟเฮาส์ได้",
+            "hint": "เซิร์ฟเวอร์ → เลือกหนึ่งรายการแล้วคลิก \"ตั้งค่าใช้งาน\""
+          }
+        },
+        "tiles": {
+          "b42": {
+            "ok": {
+              "label": "b42 ไทล์ CDN ที่เข้าถึงได้",
+              "message": "Build {{build}} responded in {{latencyMs}} ms (HTTP {{statusCode}})."
+            },
+            "fail": {
+              "label": "B42 ไทล์ CDN ไม่สามารถเข้าถึงได้",
+              "message": "Could not reach tiles.pzmap.org for B42 tiles ({{detail}}). The B42 base map will not load.",
+              "hint": "ตรวจสอบการเข้าถึงขาออกของโฮสต์แผง HTTPS /api/map/tiles proxy fetches tiles server-side."
+            }
+          },
+          "b41": {
+            "ok": {
+              "label": "b41 ไทล์ CDN เข้าถึงได้",
+              "message": "tiles.pzmap.org responded in {{latencyMs}} ms (HTTP {{statusCode}})."
+            },
+            "warn": {
+              "label": "B41 กระเบื้อง CDN ไม่สามารถเข้าถึงได้",
+              "message": "Could not reach tiles.pzmap.org ({{detail}}). B41 fallback tiles will not load.",
+              "hint": "Only relevant if you run a B41 server. Outbound HTTPS to tiles.pzmap.org is required."
+            }
+          },
+          "b42Top": {
+            "ok": {
+              "label": "B42 กระเบื้องจากบนลงล่างที่เข้าถึงได้",
+              "message": "สร้าง {{build}}ให้บริการ .{{format}} กระเบื้องจากบนลงล่าง (HTTP {{statusCode}}, {{latencyMs}} MS)"
+            },
+            "fail": {
+              "label": "B42 กระเบื้องจากบนลงล่างไม่พร้อมใช้งาน",
+              "message": "Build {{build}} did not serve a .{{format}} top-down tile ({{detail}}). The Map Cleanup page will show chunks with no base map.",
+              "hint": "อัปสตรีมอาจเผยแพร่บิลด์นี้ซ้ำในรูปแบบรูปภาพอื่น เรียกใช้การวินิจฉัยอีกครั้งหลังจากไม่กี่นาที แผงจะอ่านรูปแบบใหม่จาก base_top/layer0.dzi ทุก 24 ชั่วโมงหรือเมื่อรีสตาร์ต"
+            },
+            "warn": {
+              "label": "B42 รูปแบบจากบนลงล่างที่ยังไม่ได้แก้ไข",
+              "message": "ไม่สามารถอ่าน base_top/layer0.dzi เพื่อกำหนดรูปแบบไทล์บนลงล่าง",
+              "hint": "Check outbound HTTPS access from the panel host."
+            }
+          },
+          "error": {
+            "warn": {
+              "label": "โพรบการเข้าถึงไทล์ล้มเหลว",
+              "message": "โพรบกระเบื้องไม่สามารถเสร็จสมบูรณ์: {{reason}}"
+            }
+          },
+          "buildDetect": {
+            "ok": {
+              "label": "B42 สร้างระบบตรวจจับอัตโนมัติ",
+              "message": "Build {{build}} was resolved dynamically from the map service.",
+              "hint": "Resolution depends on an upstream bot-detection heuristic outside the panel's control, which has been observed responding inconsistently to identical requests. Treat this as working right now, not permanently solved -- it can start failing again with no change on the panel's side."
+            },
+            "warn": {
+              "label": "B42 สร้างการตรวจจับอัตโนมัติล้มเหลว",
+              "message": "Using hardcoded build {{build}} because discovery failed: {{reason}}. This will not track the next PZ map build until discovery starts working again.",
+              "hint": "Discovery asks the map service which build is current, using the system's curl. Landing here means that request did not succeed — curl is missing, the panel has no outbound network access, or the map service refused the request. The first two are worth checking on your side; the third may not be fixable from the panel. Watch for this after a Project Zomboid map release, since that is when a stale build shows up as wrong map geometry."
+            },
+            "info": {
+              "label": "สร้างแผนที่{{build}} (ในตัว)",
+              "message": "pzmap.org did not answer the panel's automatic build check ({{reason}}), so the map uses the panel's built-in build {{build}}. The map works normally.",
+              "hint": "pzmap.org guards its build list with bot protection that sometimes refuses servers. Nothing needs fixing on your side. After a Project Zomboid map update, update the panel to get the new map build."
+            }
+          }
+        },
+        "runtime": {
+          "fail": {
+            "label": "พร็อกซีไทล์ต้องการโหนด 18+",
+            "message": "AbortSignal.Timeout ไม่พร้อมใช้งานในรันไทม์นี้ ทุกการดึงกระเบื้องจะโยนและส่งคืน 502",
+            "hint": "อัปเกรดโฮสต์แผงควบคุมเป็นโหนด 18+"
+          }
+        },
+        "bridge": {
+          "configured": {
+            "fail": {
+              "label": "PanelBridgeไม่ได้กำหนดค่า",
+              "message": "แผนที่ได้รับตำแหน่งผู้เล่นสด ยานพาหนะ และเซฟเฮาส์จาก PanelBridge หากไม่มีแผนที่จะแสดงเฉพาะไทล์ฐานคงที่",
+              "hint": "กำหนดค่าเส้นทางข้อมูล Zomboid ของเซิร์ฟเวอร์ที่ใช้งานอยู่เพื่อให้สามารถระบุตำแหน่งโฟลเดอร์บริดจ์ได้"
+            }
+          },
+          "running": {
+            "warn": {
+              "label": "PanelBridgeบริการไม่ทำงาน",
+              "message": "บริการบริดจ์ได้รับการกำหนดค่าแล้ว แต่ไม่ได้ทำการสำรวจในขณะนี้ ข้อมูลแผนที่สดจะว่างเปล่า"
+            }
+          },
+          "mod": {
+            "warn": {
+              "label": "mod ไม่ได้เชื่อมต่อ",
+              "message": "PanelBridge is running but the in-game mod has not written status.json yet. Players, vehicles and safehouses will not appear.",
+              "hint": "Start the PZ server. If PanelBridge stays silent once the world has loaded, see “How PanelBridge is installed” in Settings › PanelBridge."
+            }
+          },
+          "heartbeat": {
+            "warn": {
+              "label": "mod การเต้นของหัวใจที่ค้าง",
+              "message": "ล่าสุด status.json อัพเดท {{ageSeconds}}s ago ข้อมูลแผนที่สดอาจค้าง"
+            }
+          },
+          "ok": {
+            "withHeartbeat": {
+              "label": "ฟีดข้อมูลสดเพื่อสุขภาพ",
+              "message": "PanelBridge running, mod connected, last heartbeat {{ageSeconds}}s ago."
+            },
+            "withoutHeartbeat": {
+              "label": "ฟีดข้อมูลสดเพื่อสุขภาพ",
+              "message": "PanelBridge ทำงาน เชื่อมต่อ mod"
+            }
+          }
+        },
+        "save": {
+          "none": {
+            "info": {
+              "label": "ไม่พบการบันทึก",
+              "message": "ไม่มีโฟลเดอร์บันทึกภายใต้ <zomboidData>/บันทึก เซิร์ฟเวอร์ยังไม่ได้สร้างโลก — แผนที่จะยังคงแสดงผล แต่ไม่มีข้อมูลก้อน"
+            }
+          },
+          "build": {
+            "ok": {
+              "b42": {
+                "label": "B42 บันทึกตรวจพบ",
+                "message": "{{saveCount}} save(s); using {{saveName}} for build detection (map/X/Y.bin layout)."
+              },
+              "b41": {
+                "label": "B41 บันทึกที่ตรวจพบ",
+                "message": "{{saveCount}} save(s); using {{saveName}} (map_X_Y.bin layout). Map will switch to B41 tile source."
+              }
+            },
+            "warn": {
+              "label": "ไม่พบบิลด์",
+              "message": "Found {{saveCount}} save folder(s) but couldn't identify B41 vs B42 layout. Map will default to B42 origin and player coords may render off-screen on a B41 save.",
+              "hint": "เริ่มเซิร์ฟเวอร์หนึ่งครั้งเพื่อทำให้ไฟล์ก้อนเป็นรูปเป็นร่าง"
+            }
+          },
+          "dataPath": {
+            "warn": {
+              "label": "ไม่มีชุดเส้นทางข้อมูลซอมบอยด์",
+              "message": "ไม่พบโฟลเดอร์บันทึก การตรวจจับแผนที่อัตโนมัติของ B41/B42 จะถูกข้ามไป",
+              "hint": "เซิร์ฟเวอร์ → แก้ไข → เส้นทางข้อมูล Zomboid"
+            }
+          }
+        }
+      }
+    }
+  },
+  "worldMapTab": {
+    "overallFail": "แผนที่โลกเสื่อมโทรม",
+    "overallWarn": "แผนที่โลกมีคำเตือน",
+    "overallOk": "แผนที่โลก",
+    "overallPending": "การตรวจสอบแผนที่…",
+    "ageNever": "—",
+    "ageJustNow": "เมื่อกี้",
+    "ageSecondsAgo": "{{s}}s",
+    "ageMinutesAgo": "{{m}}m ago",
+    "labelCopied": "{{label}} คัดลอก",
+    "copyPathTitle": "สำเนา {{label}}",
+    "couldNotReachTitle": "ไม่สามารถเข้าถึงปลายทางการวินิจฉัย",
+    "couldNotReachDesc": "{{error}} — ตรวจสอบว่าแบ็กเอนด์ของแผงทำงานอยู่และเซสชันของคุณยังคงได้รับการตรวจสอบสิทธิ์",
+    "retry": "พยายามใหม่",
+    "liveDescription": "Live tile sources, PanelBridge data feed, and active save layout.",
+    "okCount": "{{count}} โอเค",
+    "warnCount": "{{count}}เตือน",
+    "failCount": "{{count}}ล้มเหลว",
+    "skippedCount": "{{count}}ข้าม",
+    "durationMs": "· {{duration}} MS",
+    "checkedAgeSuffix": " · ตรวจสอบแล้ว {{age}}",
+    "refreshing": "สดชื่น…",
+    "openWorldMap": "เปิดแผนที่โลก",
+    "copyReport": "รายงานการคัดลอก",
+    "actionNeeded": "การดำเนินการที่จำเป็น",
+    "headsUp": "มุ่งหน้า",
+    "reportCopiedTitle": "รายงานคัดลอก",
+    "reportCopiedDesc": "รายงานการวินิจฉัยที่คัดลอกไปยังคลิปบอร์ด",
+    "tileSourcesTitle": "แหล่งกระเบื้อง",
+    "tileSourcesDesc": "/api/map proxy ดึงข้อมูลฝั่งเซิร์ฟเวอร์จาก CDN เหล่านี้",
+    "tileLabelB42": "B42 แหล่งกำเนิดกระเบื้อง",
+    "tileLabelB41": "B41 แหล่งกำเนิดกระเบื้อง",
+    "probeUrlLabel": "โพรบ URL",
+    "openExternal": "เปิด",
+    "openExternalTitle": "เปิด Upstream URLในแท็บใหม่เพื่อยืนยันความสามารถในการเข้าถึงจากเบราว์เซอร์ของคุณ",
+    "liveTileViaProxy": "ไทล์สดผ่านพร็อกซีแผง",
+    "tileLabelB42Preview": "B42 ชั้น 0/0_0",
+    "tileLabelB41Preview": "B41 / 0_0",
+    "tileFailedIcon": "ล้มเหลว",
+    "tileFailedBadge": "กระเบื้องไม่ผ่าน",
+    "tileLoadedBadge": "โหลด",
+    "tileLoadingBadge": "กำลังโหลด…",
+    "tileCornerHint": "ไทล์ 0_0 เป็นมุมแผนที่ว่างเปล่า — สี่เหลี่ยมสีทึบในที่นี้หมายถึงงานพร็อกซี่",
+    "liveDataFeedTitle": "ฟีดข้อมูลสด",
+    "liveDataFeedDesc": "The map polls PanelBridge every 3s for player positions, vehicles and safehouses.",
+    "configuredLabel": "ที่กำหนดค่าแล้ว",
+    "serviceRunningLabel": "บริการวิ่ง",
+    "modConnectedLabel": "ม็อดเชื่อมต่อ",
+    "lastHeartbeatLabel": "การเต้นของหัวใจครั้งสุดท้าย",
+    "staleSuffix": " · ค้าง",
+    "consecutiveFailuresLabel": "ความล้มเหลวต่อเนื่อง",
+    "bridgePathLabel": "เส้นทางสะพาน",
+    "requiredHandlersLabel": "ตัวจัดการที่จำเป็น",
+    "requiredHandlersDesc": "The map calls these PanelBridge commands. If they're missing in the in-game mod, players, vehicles or airdrops won't appear.",
+    "noBridgeData": "ไม่มีข้อมูลบริดจ์ — ไม่ได้กำหนดค่า",
+    "liveProbesTitle": "โพรบข้อมูลสด",
+    "liveProbesDesc": "Run the same PanelBridge calls the World Map page makes. Useful for confirming the mod is responding before troubleshooting on the map itself.",
+    "probeAll": "ตรวจสอบทั้งหมด",
+    "probeLabelPlayers": "ผู้เล่นออนไลน์",
+    "probeLabelVehicles": "รถ",
+    "probeLabelSafehouses": "เซฟเฮาส์",
+    "probeLabelGameTime": "เวลาเล่นเกม",
+    "unitPlayer_one": "{{count}}เครื่องเล่น",
+    "unitPlayer_other": "{{count}} ผู้เล่น",
+    "unitVehicle_one": "{{count}}ยานพาหนะ",
+    "unitVehicle_other": "{{count}}ยานพาหนะ",
+    "unitSafehouse_one": "{{count}}เซฟเฮาส์",
+    "unitSafehouse_other": "{{count}}ตู้เซฟเฮาส์",
+    "probeFailedFallback": "ล้มเหลว",
+    "unexpectedResponse": "การวินิจฉัย ส่งคืนการตอบสนองที่ไม่คาดคิด",
+    "networkError": "ข้อผิดพลาดของเครือข่าย",
+    "requestFailed": "คำขอล้มเหลว",
+    "deadSuffix": "· dead",
+    "moreCount": "…and {{count}} more",
+    "noPlayersOnlineHint": "No players online — test actions disabled until someone joins.",
+    "probeButton": "Probe",
+    "testActionsTitle": "Test live actions",
+    "testActionsDescPrefix": "These actions",
+    "testActionsDescBold": "affect the live game world",
+    "testActionsDescSuffix": "and are visible to players. Click once to arm, click again within 4 seconds to fire.",
+    "bridgeNotConnectedTitle": "Bridge not connected",
+    "bridgeNotConnectedDesc": "The PanelBridge mod must be running in-game. Test actions are disabled.",
+    "targetLabel": "Target:",
+    "targetNoPlayersOnline": "No players online.",
+    "targetNoneProbedYet": "No player probed yet — run the Players probe first.",
+    "airdropDropLabel": "Drop airdrop at first player",
+    "airdropFoodOption": "Food",
+    "airdropMedicalOption": "Medical",
+    "airdropMilitaryOption": "Military",
+    "airdropWeaponsOption": "Weapons",
+    "airdropBuildingOption": "Building",
+    "airdropToolsOption": "Tools",
+    "clickAgainToConfirm": "Click again to confirm",
+    "dropNow": "Drop now",
+    "airdropDeployedTitle": "Airdrop deployed",
+    "airdropDeployedDesc": "{{preset}} package dropping at {{x}}, {{y}}.",
+    "gunshotLabel": "กระสุนปืนใกล้ผู้เล่นคนแรก",
+    "gunshotDesc": "เล่นเสียงดังที่ดึงดูดซอมบี้ที่อยู่ใกล้เคียง",
+    "trigger": "ไก",
+    "gunshotTriggeredTitle": "กระสุนปืน",
+    "gunshotTriggeredDesc": "เล่นใกล้ {{name}}.",
+    "lightningLabel": "สายฟ้าใกล้ผู้เล่นคนแรก",
+    "lightningDesc": "มองเห็นแฟลช + ฟ้าร้อง. ไม่เป็นอันตราย",
+    "lightningTriggeredTitle": "ฟ้าผ่าถูกกระตุ้น",
+    "lightningTriggeredDesc": "Strike at {{x}}, {{y}}.",
+    "activeSaveTitle": "ใช้งานบันทึกและสร้าง",
+    "activeSaveDesc": "ตรวจจับเลย์เอาต์ B41 เทียบกับ B42 ดังนั้นแผนที่จึงเลือกแหล่งกำเนิดไทล์และการฉายภาพที่ถูกต้อง",
+    "detectedBuildLabel": "ตรวจพบการสร้าง:",
+    "saveCount_one": "· {{count}} save",
+    "saveCount_other": "· {{count}}บันทึก",
+    "sampleSaveLabel": "ตัวอย่างบันทึก:",
+    "zomboidDataLabel": "ข้อมูลซอมบอยด์:",
+    "savePathLabel": "บันทึกเส้นทาง:",
+    "noSaveData": "ไม่มีการบันทึกข้อมูล",
+    "checksTitle": "เช็ค",
+    "runningMapChecks": "การตรวจสอบแผนที่…",
+    "noChecksRan": "ไม่มีเช็ควิ่ง",
+    "allChecksPass": "เช็คผ่านทั้งหมด",
+    "zomboidDataPathLabel": "เส้นทางข้อมูลซอมบอยด์",
+    "savePathCopyLabel": "บันทึกเส้นทาง"
+  },
+  "activityTab": {
+    "loadFailed": "ไม่สามารถโหลดกิจกรรม",
+    "title": "บันทึกกิจกรรม",
+    "description": "มุมมองที่เป็นหนึ่งเดียวของคำสั่งRCON แอคชันบริดจ์ กิจกรรมของผู้เล่น เหตุการณ์ของเซิร์ฟเวอร์ และการเปลี่ยนแปลงไฟล์",
+    "filterBySourceAria": "กรองตามแหล่งที่มา",
+    "allSources": "ทุกแหล่ง",
+    "searchPlaceholder": "ค้นหา/รายละเอียด…",
+    "searchAria": "กิจกรรมค้นหา",
+    "clearSearchAria": "ค้นหาชัดเจน",
+    "resume": "ประวัติย่อ",
+    "live": "สด",
+    "resumeTooltip": "รีเฟรชอัตโนมัติ (15 วินาที)",
+    "pauseTooltip": "หยุดรีเฟรชอัตโนมัติ",
+    "refreshNowAria": "รีเฟรชตอนนี้",
+    "entriesCount_one": "{{count}}",
+    "entriesCount_other": "{{count}}",
+    "filteredEntriesCount": "{{shown}} / {{total}}",
+    "allButton": "ทั้งหมด",
+    "successButton_one": "{{count}}",
+    "successButton_other": "{{count}}",
+    "successButtonTitle": "แสดงเฉพาะรายการสำเร็จ",
+    "failedButton_one": "{{count}} ล้มเหลว",
+    "failedButton_other": "{{count}} ล้มเหลว",
+    "failedButtonTitle": "แสดงเฉพาะรายการที่ล้มเหลว",
+    "collapseAll": "ยุบไปหมด",
+    "expandAll": "ขยายทั้งหมด",
+    "pausedPrefix": "หยุด · ",
+    "lastRefresh": "รีเฟรชครั้งสุดท้าย {{time}}",
+    "noActivityTitle": "ยังไม่มีกิจกรรม",
+    "noActivityDesc": "คำสั่งและเหตุการณ์จะปรากฏที่นี่เมื่อใช้แผงควบคุม",
+    "noMatchesDesc": "ไม่มีรายการที่ตรงกับตัวกรองปัจจุบัน",
+    "clearSearch": "ค้นหาชัดเจน",
+    "showAllResults": "แสดงผลทั้งหมด",
+    "slowTitle": "ช้า (มากกว่า 1 วินาที)",
+    "copyEntryAria": "รายการคัดลอก",
+    "argsLabel": "หา:",
+    "detailLabel": "รายละเอียด:",
+    "copiedTitle": "คัดลอกแล้ว",
+    "copyFailedTitle": "สำเนาล้มเหลว",
+    "copiedDesc": "รายการกิจกรรมที่คัดลอกไปยังคลิปบอร์ด",
+    "copyFailedDesc": "ไม่สามารถคัดลอก เลือกแถวและกด Ctrl+C"
+  },
+  "logsTab": {
+    "statTotal": "ทั้งหมด",
+    "statErrors": "ข้อผิดพลาด",
+    "statWarnings": "คำเตือน",
+    "statInfo": "ข้อมูล",
+    "statDebug": "แก้ไขข้อบกพร่อง",
+    "filterAria": "ตัวกรอง: {{label}}",
+    "applicationLogsTitle": "บันทึกการสมัคร",
+    "pausedBadge": "ที่ได้หยุด",
+    "realtimeDescription": "บันทึกแบบเรียลไทม์ • {{shown}} แสดง {{total}} รวม",
+    "keyboardHint": "(CTRL+F ค้นหา, เว้นวรรคเพื่อหยุดชั่วคราว)",
+    "resumeLiveUpdates": "ดำเนินการอัปเดตสด",
+    "pauseLiveUpdates": "หยุดการอัปเดตสดชั่วคราว",
+    "refreshLogsTooltip": "บันทึกการรีเฟรช",
+    "logsFetchFailedTitle": "ไม่สามารถรีเฟรชบันทึก",
+    "logsFetchFailedDesc": "รายการบันทึกไม่อัปเดต ตรวจสอบการเชื่อมต่อของแผงควบคุมแล้วลองอีกครั้ง",
+    "exportTrigger": "ส่งออก",
+    "exportPlaceholder": "บันทึกการส่งออก...",
+    "exportFullTxt": "ไฟล์บันทึกแบบเต็ม (.txt)",
+    "exportFilteredTxt": "มุมมองที่กรอง (.txt)",
+    "exportFilteredJson": "มุมมองที่กรองแล้ว (.json)",
+    "clearDisplayTooltip": "จอแสดงผลที่ชัดเจน",
+    "searchLogsPlaceholder": "บันทึกการค้นหา...",
+    "searchLogsAria": "ค้นหาบันทึกการดีบัก",
+    "clearLogSearchAria": "ล้างการค้นหาบันทึกการดีบัก",
+    "levelPlaceholder": "ระดับ",
+    "allLevels": "ทุกระดับ",
+    "sourcePlaceholder": "แหล่ง",
+    "timeOnly": "เวลาเท่านั้น",
+    "dateAndTime": "วันที่และเวลา",
+    "relative": "ญาติ",
+    "autoScroll": "เลื่อนอัตโนมัติ",
+    "noLogsTitle": "ไม่มีบันทึกที่จะแสดง",
+    "noLogsDesc": "บันทึกจะปรากฏที่นี่เมื่อแอปพลิเคชันทำงาน",
+    "noLogsMatchTitle": "ไม่มีบันทึกที่ตรงกับตัวกรองของคุณ",
+    "noLogsMatchDesc": "ลองปรับเกณฑ์การค้นหาหรือตัวกรองของคุณ",
+    "logFilesTitle": "ล็อกไฟล์บนดิสก์",
+    "logFilesDesc": "บันทึกแผงดาวน์โหลดทีละรายการ หรือคว้าชุดสนับสนุนหนึ่งชุดพร้อมบันทึกแผง บันทึกเซิร์ฟเวอร์ Zomboid และไฟล์ข้อขัดข้อง",
+    "recommendedEyebrow": "แนะนำ",
+    "supportBundleTitle": "บันเดิลสนับสนุนในคลิกเดียว",
+    "supportBundleDesc": "บันทึกแผง · บันทึกเซิร์ฟเวอร์ Zomboid · แครชดัมพ์ · การวินิจฉัย ทั้งหมดใน .zip เดียว",
+    "downloadZip": "ดาวน์โหลด .zip",
+    "individualFiles": "ไฟล์แต่ละไฟล์",
+    "downloadFileAria": "ดาวน์โหลด {{name}}",
+    "downloadButton": "ดาวน์โหลด",
+    "logsClearedTitle": "บันทึกเคลียร์",
+    "logsClearedDesc": "จอแสดงผลล้าง บันทึกเซิร์ฟเวอร์ยังคงอยู่บนดิสก์",
+    "exportedTitle": "ที่ส่งออก",
+    "exportedDesc": "{{count}} log entries exported as {{format}}",
+    "downloadFailedTitle": "ข้อผิดพลาด",
+    "downloadFailedDesc": "ล้มเหลวในการดาวน์โหลดบันทึก",
+    "downloadFileFailedDesc": "ดาวน์โหลดไม่สำเร็จ {{name}}",
+    "downloadArchiveFailedDesc": "ไม่สามารถดาวน์โหลดไฟล์เก็บถาวรบันทึก",
+    "supportBundleReadyTitle": "ดาวน์โหลดชุดสนับสนุน",
+    "supportBundleReadyDesc": "มันมีบันทึกจริง รูปร่างข้อมูลประจำตัวที่เป็นที่รู้จักจะถูกแก้ไข แต่นั่นไม่ใช่การรับประกัน — ตรวจสอบก่อนแชร์ภายนอกทีมของคุณ",
+    "logEntryCopiedDesc": "บันทึกรายการที่คัดลอกไปยังคลิปบอร์ด"
+  },
+  "crashesTab": {
+    "crashLogsTitle": "บันทึกการขัดข้อง",
+    "crashLogsCountTruncated": "{{shown}}ของ {{total}}",
+    "crashLogsDesc": "Java Crash การถ่ายโอนข้อมูลและบันทึกข้อผิดพลาด",
+    "refreshCrashLogsAria": "รีเฟรชบันทึกข้อขัดข้อง",
+    "noCrashLogsTitle": "ไม่พบบันทึกข้อขัดข้อง",
+    "noCrashLogsDesc": "นั่นเป็นข่าวดี!",
+    "newBadge": "ใหม่",
+    "viewerFallbackTitle": "โปรแกรมดูบันทึกการชน",
+    "copyContentsTooltip": "คัดลอกเนื้อหา",
+    "previewLimit": "แสดงเฉพาะ 100 kb แรกเท่านั้น คัดลอกและดาวน์โหลดรวมถึงตัวอย่างนี้",
+    "downloadFileTooltip": "ดาวน์โหลดไฟล์",
+    "copiedDesc": "{{name}} คัดลอกไปยังคลิปบอร์ด",
+    "couldNotAccessClipboard": "ไม่สามารถเข้าถึงคลิปบอร์ด",
+    "selectToView": "เลือกบันทึกข้อขัดข้องเพื่อดูเนื้อหา",
+    "emptyFile": "(ไฟล์ว่าง)",
+    "loadFailed": "ไม่สามารถโหลดเนื้อหาบันทึกข้อขัดข้องได้"
+  },
+  "performanceTab": {
+    "loadFailed": "ไม่สามารถโหลดประวัติประสิทธิภาพได้",
+    "showingSnapshots": "Showing {{count}} snapshots over {{duration}}",
+    "recordedEvery60s": "สแนปชอตประสิทธิภาพจะถูกบันทึกทุกๆ 60 วินาที",
+    "timeRangeAria": "ช่วงเวลา",
+    "lastHour": "ชั่วโมงสุดท้าย",
+    "last6h": "6h สุดท้าย",
+    "last24h": "24h สุดท้าย",
+    "exportCsvTooltip": "ส่งออกเป็น CSV",
+    "refreshNowTooltip": "รีเฟรชตอนนี้",
+    "hostRam": "โฮสต์ RAM",
+    "avgMaxGB": "avg {{avg}} · max {{max}} GB",
+    "hostCpu": "โฮสต์ CPU",
+    "avgMaxPct": "avg {{avg}}% · max {{max}}%",
+    "pzServerRam": "เซิร์ฟเวอร์ PZ RAM",
+    "avgGB": "AVG {{avg}} GB",
+    "pzPeak": "PZ พีค",
+    "acrossSamples_one": "ข้าม {{count}} ตัวอย่าง",
+    "acrossSamples_other": "ข้าม {{count}} ตัวอย่าง",
+    "players": "ผู้เล่น",
+    "peakAvg": "สูงสุด{{peak}} · AVG {{avg}}",
+    "server": "เซิร์ฟเวอร์",
+    "sampleCount_one": "{{count}}",
+    "sampleCount_other": "{{count}} samples",
+    "collectingTitle": "เก็บข้อมูล...",
+    "collectingDesc": "สแนปชอตประสิทธิภาพจะถูกบันทึกทุกๆ 60 วินาที ข้อมูลแรกจะปรากฏขึ้นในไม่ช้า",
+    "exportedTitle": "ที่ส่งออก",
+    "exportedDesc": "{{count}} snapshots exported as CSV."
+  },
+  "healthTab": {
+    "systemStatusTitle": "สถานะของระบบ",
+    "tabSubtitle": "สถานะสดของกระบวนการแผงควบคุมนี้: หน่วยความจำ ความพร้อมใช้งาน และบริการที่เชื่อมต่อ",
+    "healthy": "แข็งแรง",
+    "checking": "กำลังตรวจสอบ...",
+    "issuesDetected": "ปัญหาที่ตรวจพบ",
+    "rconOffline": "RCON ถูกตัดการเชื่อมต่อ",
+    "gameServerOffline": "เซิร์ฟเวอร์เกมหยุด",
+    "rconAndServerOffline": "RCONถูกตัดการเชื่อมต่อ · เซิร์ฟเวอร์เกมหยุดทำงาน",
+    "lastChecked": "ตรวจสอบล่าสุด {{time}}",
+    "neverChecked": "ไม่เคยตรวจสอบ",
+    "autoRefreshes": "รีเฟรชอัตโนมัติทุก 30s",
+    "memoryUsageTitle": "หน่วยความจำ",
+    "heapUsed": "ใช้",
+    "heapAllocated": "จัดสรรกองไว้",
+    "heapLimit": "ฮีปจำกัด",
+    "rss": "RSS",
+    "heapUsageOfLimit": "การใช้ฮีป (ของขีดจำกัด)",
+    "servicesTitle": "บริการ",
+    "rconLabel": "RCON",
+    "hostLabel": "ผู้ดำเนินรายการ: {{host}}",
+    "hostNotConfigured": "ไม่ได้กำหนดค่า",
+    "gameServerLabel": "เซิร์ฟเวอร์เกม",
+    "gameServerDesc": "Project Zomboidเซิร์ฟเวอร์เฉพาะ",
+    "modCheckerLabel": "ตัวตรวจสอบม็อด",
+    "intervalLabel": "ช่วง: {{minutes}}M",
+    "intervalLabelNA": "ช่วง:N/A",
+    "intervalNA": "N/A",
+    "uptimeTitle": "เวลาทำงาน",
+    "since": "ตั้งแต่ {{date}}",
+    "couldNotReachTitle": "ไม่สามารถเข้าถึงจุดสิ้นสุดสุขภาพ"
+  },
+  "systemTab": {
+    "nodeJs": "node.js",
+    "platform": "แพลตฟอร์ม",
+    "uptime": "เวลาทำงาน",
+    "memory": "หน่วยความจำ",
+    "unavailable": "ไม่พร้อมใช้งาน",
+    "ofHeap": "of {{total}} heap",
+    "filePathsTitle": "File Paths",
+    "filePathsDesc": "Data and log file locations.",
+    "changePaths": "Change Paths",
+    "restartRequiredTitle": "Restart Required",
+    "restartRequiredDesc": "Changing paths requires restarting the application to take effect.",
+    "dataDirLabel": "Data Directory (contains db.json)",
+    "logsDirLabel": "Logs Directory",
+    "moveFilesLabel": "Move existing files to new location",
+    "moveFilesDesc": "Copy current data and logs to the new paths",
+    "savePaths": "Save Paths",
+    "cancel": "ยกเลิก",
+    "databaseLabel": "Database:",
+    "logsFolderLabel": "Logs folder:",
+    "copyPathTooltip": "Copy path",
+    "copyDbPathAria": "Copy database path",
+    "copyLogsPathAria": "Copy logs folder path",
+    "pathsUpdatedTitle": "Paths Updated",
+    "pathsUpdatedDesc": "Restart the panel to apply the changes.",
+    "enterAtLeastOnePath": "Please enter at least one path",
+    "updatePathsFailedFallback": "Failed to update paths"
+  },
+  "bridgeTab": {
+    "heading": "PanelBridge mod diagnostics",
+    "headingDesc": "Live status, stats, and self-tests for the in-game mod itself -- separate from the World Map tab's map-specific checks.",
+    "permissionDeniedTitle": "You can't view bridge diagnostics",
+    "permissionDeniedDesc": "Your account's role doesn't include \"PanelBridge diagnostics\". Ask an administrator to grant it if you need access to this tab.",
+    "notConnectedDesc": "The PanelBridge mod isn't connected. Start the PZ server with the mod installed to see live data here.",
+    "notYetProbed": "ยังไม่ได้ตรวจสอบ",
+    "offlineNoData": "บริดจ์ออฟไลน์ - ไม่มีข้อมูลแสดง",
+    "statsTitle": "สถิติ",
+    "statsDesc": "คำสั่งนับ, เวลาทำงาน, บิลด์ที่ตรวจพบ, โหมดดีบัก และบันทึกข้อผิดพลาด",
+    "versionLabel": "เวอร์ชั่นดัดแปลง",
+    "uptimeLabel": "เวลาทำงาน",
+    "commandsLabel": "คำสั่งตกลง / รวม",
+    "commandsFailedLabel": "คำสั่งล้มเหลว",
+    "detectedVersionLabel": "ตรวจพบการสร้าง",
+    "detectedVersionCaveat": "Determined from the mod's build-string parse -- its reliable primary detection path, not a fallback. Live weather-feature flags (blizzard/tropical) can't be safely confirmed without actually triggering a real weather event, so they're left out entirely here rather than shown as a possibly-wrong false.",
+    "debugModeLabel": "โหมดดีบัก",
+    "debugModeDesc": "การบันทึกอย่างละเอียดที่ด้าน mod ปลอดภัยในการสลับ -- มีผลกับปริมาณบันทึกเท่านั้น",
+    "debugModeEnabledTitle": "เปิดใช้โหมดดีบักบริดจ์",
+    "debugModeDisabledTitle": "โหมดดีบักบริดจ์ถูกปิดใช้งาน",
+    "noPermission": "Your role doesn't have \"PanelBridge diagnostics\" permission.",
+    "errorLogLabel_one": "{{count}} ข้อผิดพลาดล่าสุด",
+    "errorLogLabel_other": "{{count}}ข้อผิดพลาดล่าสุด",
+    "noErrorsToClear": "ไม่มีข้อผิดพลาดในการล้าง",
+    "clearErrorsButton": "ล้างบันทึกข้อผิดพลาด",
+    "clearErrorsConfirmTitle": "ล้างบันทึกข้อผิดพลาดของสะพาน?",
+    "clearErrorsConfirmDesc": "สิ่งนี้จะล้างบันทึกข้อผิดพลาดในหน่วยความจำของ mod มันไม่ได้แก้ไขอะไรเลย - เพียงแค่รีเซ็ตการนับ",
+    "clearErrorsConfirmButton": "ล้าง",
+    "clearErrorsSuccessTitle": "ล้างบันทึกข้อผิดพลาด",
+    "checkApiTitle": "ตรวจสอบ API",
+    "checkApiDesc": "ตรวจสอบว่ามีวัตถุเกมเฉพาะ - และหนึ่งในวิธีการของมันหรือไม่ - มีอยู่ในบิลด์นี้",
+    "checkApiObjectLabel": "วัตถุ",
+    "checkApiMethodLabel": "(ไม่จำเป็น)",
+    "checkApiMethodPlaceholder": "e.g. getTemperature",
+    "checkApiRunButton": "เช็ค",
+    "checkApiAvailable": "ใช้ได้",
+    "checkApiUnavailable": "ไม่พร้อมใช้งาน",
+    "handlersTitle": "ตัวจัดการที่มีอยู่",
+    "handlersDesc": "ทุกคำสั่ง build ของ mod นี้ลงทะเบียนในปัจจุบัน",
+    "handlersRunButton": "ตัวจัดการโหลด",
+    "handlersSearchPlaceholder": "ตัวจัดการตัวกรอง…",
+    "handlersCount": "{{shown}} / {{total}}",
+    "debugLogTitle": "บันทึกการดีบัก",
+    "debugLogDesc": "รายการล่าสุดจากบันทึก ring-buffer ของ mod ใหม่ล่าสุดก่อน",
+    "debugLogLimitLabel": "จำกัด",
+    "debugLogLevelLabel": "ระดับต่ำสุด",
+    "debugLogRunButton": "ดึงล็อก",
+    "debugLogShown": "{{shown}}ของ {{total}}",
+    "debugLogEmpty": "ไม่มีรายการในระดับนี้",
+    "selfTestTitle": "เรียกใช้สะพานทดสอบตัวเอง",
+    "selfTestDesc": "ตรวจสอบชุดเมธอดของเอ็นจิ้นคงที่กับ 3 รายการแรกในแค็ตตาล็อก -- การอ่านอย่างรวดเร็วว่าบิลด์นี้ยังคงพูดภาษาของม็อดหรือไม่ อ่านอย่างเดียว ไม่ต้องป้อนข้อมูล",
+    "selfTestRunButton": "เรียกใช้การทดสอบตัวเอง",
+    "selfTestItemColumn": "ชิ้น"
+  }
+}

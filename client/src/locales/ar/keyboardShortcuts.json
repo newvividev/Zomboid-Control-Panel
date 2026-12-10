@@ -1,0 +1,19 @@
+{
+  "dialogTitle": "اختصارات لوحة المفاتيح",
+  "dialogDescription": "اختصارات لوحة المفاتيح المتاحة للتنقّل في اللوحة والتحكّم بها.",
+  "disabledInInput": "تُعطَّل الاختصارات أثناء الكتابة داخل حقل إدخال.",
+  "groups": {
+    "navigation": "التنقّل",
+    "pageActions": "إجراءات الصفحة",
+    "general": "عام"
+  },
+  "page": {
+    "save": "حفظ",
+    "focusSearch": "الانتقال إلى البحث",
+    "refreshDashboard": "تحديث (لوحة المعلومات)",
+    "switchConsoleTab": "تبديل تبويب وحدة التحكّم",
+    "toggleAutoScroll": "تبديل التمرير التلقائي (وحدة التحكّم)"
+  },
+  "openPalette": "فتح لوحة الأوامر",
+  "showShortcuts": "عرض اختصارات لوحة المفاتيح"
+}

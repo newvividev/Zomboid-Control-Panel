@@ -1,0 +1,4075 @@
+{
+  "loading": "กำลังโหลดการกำหนดค่า…",
+  "loadErrorTitle": "ไม่สามารถโหลดข้อมูลการกำหนดค่าได้อย่างสมบูรณ์",
+  "retry": "พยายามใหม่",
+  "noAccess": {
+    "title": "คุณไม่มีสิทธิ์เข้าถึงการกำหนดค่าเซิร์ฟเวอร์",
+    "description": "หน้านี้ต้องการสิทธิ์ \"แก้ไขไฟล์การกำหนดค่าเซิร์ฟเวอร์\" ขอให้ผู้ดูแลระบบมอบมันให้กับบทบาทของคุณหากคุณต้องการแก้ไขการตั้งค่าเซิร์ฟเวอร์ที่นี่"
+  },
+  "duplicateKeysWarning": {
+    "title_one": "\"{{keys}}\" ปรากฏมากกว่าหนึ่งครั้งในไฟล์การกำหนดค่านี้",
+    "title_other": "{{count}}การตั้งค่าปรากฏมากกว่าหนึ่งครั้งในไฟล์การกำหนดค่านี้: {{keys}}",
+    "desc": "ตัวแก้ไขนี้อ่านสำเนาล่าสุดและหน้า mods อ่านครั้งแรก ดังนั้นทั้งสองจึงสามารถแสดงค่าที่แตกต่างกันสำหรับการตั้งค่าเดียวกัน"
+  },
+  "serverChangedBanner": {
+    "title": "เปลี่ยนเซิร์ฟเวอร์ที่ใช้งานอยู่",
+    "desc": "เซิร์ฟเวอร์ที่ใช้งานอยู่มีการเปลี่ยนแปลงในขณะที่หน้านี้เปิดอยู่ การตั้งค่าด้านล่างยังคงมาจากเซิร์ฟเวอร์ก่อนหน้า -- โหลดซ้ำก่อนบันทึก หรือการบันทึกจะเขียนทับการกำหนดค่าของเซิร์ฟเวอร์ที่ใช้งานอยู่ใหม่"
+  },
+  "pageHeader": {
+    "title": "การกำหนดค่าเซิร์ฟเวอร์",
+    "description": "แก้ไขการตั้งค่า Live Ini, Sandbox, Spawn และ Mod สำหรับเซิร์ฟเวอร์นี้",
+    "unsavedChanges": "การเปลี่ยนแปลงที่ยังไม่ได้บันทึก",
+    "templates": "Config snapshots",
+    "backups": "Config file backups",
+    "refresh": "รีเฟรช",
+    "more": "การดำเนินการเพิ่มเติม",
+    "templatesPage": "Templates",
+    "openInFiles": "Open folder in Server Files"
+  },
+  "activeServerStrip": {
+    "noServerSelected": "ไม่ได้เลือกเซิร์ฟเวอร์",
+    "iniLabel": "ini",
+    "sandboxLabel": "แซนด์บ็อกซ์",
+    "spawnsLabel_one": "วางไข่ · {{count}} Prof",
+    "spawnsLabel_other": "spawns · {{count}} Profs",
+    "regionsLabel": "ภูมิภาค",
+    "fileNotFoundTitle": "{{label}}: ไม่พบไฟล์",
+    "notFoundAria": "ไม่พบ"
+  },
+  "unresolvedReview": {
+    "title": "Unresolved Mods= IDs",
+    "causeUnknown": "No triage available for this entry yet — re-run diagnostics.",
+    "causeTypo": "Looks like a typo of the installed mod \"{{suggestion}}\".",
+    "correctAction": "Use \"{{suggestion}}\"",
+    "causeStillDownloading": "A Workshop download is in progress — wait for it to finish, then re-run diagnostics.",
+    "causeWorkshopNotOnDisk": "Listed in WorkshopItems= but its content isn't on disk and nothing is downloading it right now. Restart the server or re-validate the Workshop download, then re-run diagnostics.",
+    "rerunDiagnostics": "Re-run diagnostics",
+    "causeAbsent": "No installed Workshop or local mod matches this ID.",
+    "causePanelBridge": "PanelBridge's own entry. It resolves once Steam has downloaded the PanelBridge Workshop item; Settings › PanelBridge shows whether it has and what to do if it hasn't.",
+    "openBridgeSettings": "เปิดการตั้งค่า › PanelBridge",
+    "removeAction": "Remove from Mods=",
+    "correctedTitle": "Mods= entry corrected",
+    "correctedToast": "Replaced \"{{modId}}\" with \"{{suggestion}}\" in Mods=. Unsaved — review and save below.",
+    "removeConfirmTitle": "Remove from Mods=?",
+    "removeConfirm": "Remove \"{{modId}}\" from Mods=? This only stages the change here — nothing is written to disk until you save.",
+    "removeConfirmButton": "นำออก",
+    "removedTitle": "Mods= entry removed",
+    "removedToast": "Removed \"{{modId}}\" from Mods=. Unsaved — review and save below.",
+    "openActiveMods": "Open active mods"
+  },
+  "tabs": {
+    "serverSettings": "Server Settings",
+    "sandbox": "แซนด์บ็อกซ์",
+    "spawnPoints": "Spawn Points",
+    "spawnRegions": "Spawn Regions",
+    "modSettings": "Mod Settings",
+    "unsavedChangesAria": "unsaved changes",
+    "fileMissingAria": "file missing",
+    "listAria": "Configuration files"
+  },
+  "stopServerAlert": {
+    "title": "เซิร์ฟเวอร์กำลังทำงาน",
+    "description": "คุณสามารถบันทึกการเปลี่ยนแปลงได้ทันที ขึ้นอยู่กับสิ่งที่คุณกำลังแก้ไข พวกเขาอาจต้องรีสตาร์ตเซิร์ฟเวอร์เพื่อให้มีผล การยืนยันหลังจากบันทึกจะบอกคุณ",
+    "unknownTitle": "ไม่สามารถยืนยันได้ว่าเซิร์ฟเวอร์หยุดทำงาน",
+    "unknownDescription": "เราไม่สามารถระบุได้ว่าเซิร์ฟเวอร์กำลังทำงานอยู่หรือไม่ หากเป็นเช่นนั้น การเปลี่ยนแปลงอาจต้องรีสตาร์ตเซิร์ฟเวอร์เพื่อให้มีผล การยืนยันหลังจากบันทึกจะบอกคุณ"
+  },
+  "invalidValuesAlert": {
+    "title": "แก้ไขค่าที่ไม่ถูกต้องก่อนบันทึก",
+    "description": "{{settings}} must be valid numbers within the shown range."
+  },
+  "editorToolbar": {
+    "form": "แบบ",
+    "raw": "ดิบ",
+    "downloadIniAria": "ดาวน์โหลดข้อมูลสำรอง ini",
+    "downloadSandboxAria": "ดาวน์โหลด sandbox backup",
+    "downloadSpawnPointsAria": "ดาวน์โหลดการสำรองข้อมูล Spawn Points",
+    "downloadSpawnRegionsAria": "ดาวน์โหลดการสำรองข้อมูล Spawn Regions",
+    "wiki": "วิกิ",
+    "map": "แผนที่",
+    "saveAndReload": "บันทึกและโหลดซ้ำ",
+    "save": "บันทึก",
+    "copied": "คัดลอก!",
+    "copyToClipboard": "คัดลอกไปยังคลิปบอร์ด"
+  },
+  "search": {
+    "settingsPlaceholder": "ค้นหาการตั้งค่าเซิร์ฟเวอร์…",
+    "sandboxPlaceholder": "ค้นหาการตั้งค่าแซนด์บ็อกซ์…",
+    "aria": "ค้นหาการตั้งค่าเซิร์ฟเวอร์",
+    "sandboxAria": "ค้นหาการตั้งค่าแซนด์บ็อกซ์",
+    "filterAria": "การตั้งค่าตัวกรอง",
+    "filterAll": "ทั้งหมด",
+    "filterModified": "แก้ไข",
+    "filterUnsaved": "ยังไม่ได้บันทึก",
+    "noMatches": "ไม่มีการตั้งค่าที่ตรงกับ “{{query}}”"
+  },
+  "categoriesNav": {
+    "iniAria": "ประเภทการตั้งค่าเซิร์ฟเวอร์",
+    "sandboxAria": "หมวดหมู่แซนด์บ็อกซ์",
+    "matchCount_one": "การแข่งขัน {{count}}",
+    "matchCount_other": "{{count}}การแข่งขัน",
+    "uncategorizedIniLabel": "ไม่มีหมวดหมู่ / ไม่ทราบ",
+    "uncategorizedSandboxLabel": "การตั้งค่าเพิ่มเติม"
+  },
+  "uncategorizedIni": {
+    "empty": "ไม่มีคีย์ที่ไม่มีหมวดหมู่",
+    "heading": "คีย์ไม่มีหมวดหมู่/ไม่ทราบ",
+    "keyCount_one": "{{count}}คีย์",
+    "keyCount_other": "{{count}}คีย์",
+    "description": "คีย์ที่มีอยู่ใน INI ของคุณ แต่สคีมาไม่รู้จัก มีแนวโน้มว่าการตั้งค่าวานิลลาที่ใหม่กว่าหรือฉีด mod ค่าจะถูกเก็บไว้ในบันทึก — แก้ไขด้วยความระมัดระวัง",
+    "undoTitle": "เลิกทำการเปลี่ยนแปลง"
+  },
+  "uncategorizedSandbox": {
+    "empty": "ไม่มีการตั้งค่าที่ไม่มีหมวดหมู่",
+    "heading": "การตั้งค่าแซนด์บ็อกซ์เพิ่มเติม",
+    "keyCount_one": "{{count}}คีย์",
+    "keyCount_other": "{{count}}คีย์",
+    "description": "การตั้งค่าที่ตัวแก้ไขไม่มีสคีมา จัดกลุ่มตามส่วนที่เป็นเจ้าของ ส่วนใหญ่ mod-added คีย์ แก้ไขด้วยความระมัดระวัง",
+    "mainSection": "ส่วนหลัก",
+    "undoTitle": "เลิกทำการเปลี่ยนแปลง"
+  },
+  "categoryContent": {
+    "settingCount_one": "{{count}} การตั้งค่า",
+    "settingCount_other": "{{count}}",
+    "noneModified": "ไม่มีการตั้งค่าในหมวดหมู่นี้แตกต่างจากค่าเริ่มต้นProject Zomboid",
+    "noneUnsaved": "ไม่มีการตั้งค่าที่ยังไม่ได้บันทึกในหมวดหมู่นี้",
+    "none": "ไม่มีการตั้งค่าในหมวดหมู่นี้"
+  },
+  "iniTab": {
+    "sectionLabel": "การตั้งค่าเซิร์ฟเวอร์",
+    "sectionSublabel": "ini · พฤติกรรม, เครือข่าย, ผู้เล่น",
+    "luaChecksumTitle": "Lua ตรวจสอบถูกเปิดใช้งาน",
+    "luaChecksumBody": "The panel-installed PanelBridge adds server-side Lua files players don't have, so with <1>DoLuaChecksum</1> on they can't connect. Turn it off, or switch PanelBridge to Steam Workshop delivery in Settings › PanelBridge to keep it on.",
+    "luaChecksumWorkshopNote": "PanelBridge comes from the Steam Workshop, so you can turn this on. Settings › PanelBridge walks you through it.",
+    "luaChecksumWorkshopUnconfirmed": "If PanelBridge still loads from the game folder, players can't join with this on.",
+    "disableNow": "ปิดตอนนี้"
+  },
+  "sandboxTab": {
+    "sectionLabel": "แซนด์บ็อกซ์",
+    "build42Body": "Sandbox values and option wording in this editor are aligned to Project Zomboid Build 42 defaults.",
+    "liveRangesUnavailableTitle": "แสดงช่วงในตัว",
+    "liveRangesUnavailableBody": "ไม่สามารถเข้าถึงเซิร์ฟเวอร์ที่ทำงานอยู่เพื่อยืนยันค่าต่ำสุด/สูงสุดที่แท้จริงสำหรับการตั้งค่าเหล่านี้ ดังนั้นช่วงที่แสดงเป็นตารางในตัวของแผงนี้และอาจล้าสมัย เริ่มเซิร์ฟเวอร์และลองอีกครั้งสำหรับขอบเขตที่แน่นอน",
+    "outOfRangeAllowedTitle": "ค่าที่อยู่นอกช่วงที่ทราบจะยังคงถูกบันทึกไว้",
+    "outOfRangeAllowedBody": "{{settings}} are outside the range this panel knows, but the range override in Settings is on, so Save will not block them."
+  },
+  "spawnPointsTab": {
+    "sectionLabel": "จุดวางไข่",
+    "sectionSublabel": "ตำแหน่งเริ่มต้นของผู้เล่นซึ่งมักจะจัดการโดย mod",
+    "modManagedTitle": "จุดวางไข่ได้รับการจัดการแบบ mod",
+    "modManagedBody": "Spawn locations are typically handled by mods like “Spawn Select.” Switch to <1>Raw</1> to inspect or edit the file directly.",
+    "openRawFile": "เปิดไฟล์ RAW"
+  },
+  "spawnRegionsTab": {
+    "sectionLabel": "ภูมิภาควางไข่",
+    "sectionSublabel_one": "{{count}} ภูมิภาค · เมืองและเมือง",
+    "sectionSublabel_other": "{{count}} ภูมิภาค · เมืองและเมือง",
+    "noRegionsTitle": "ไม่พบภูมิภาควางไข่",
+    "noRegionsDesc": "ลองเปลี่ยนเป็นโหมด RAW เพื่อดูเนื้อหาไฟล์",
+    "columnDisplayName": "ชื่อที่แสดง",
+    "columnMapFilePath": "เส้นทางไฟล์แผนที่",
+    "mapFilePathTip": "ต้องตรงกับไฟล์แผนที่ที่มีอยู่แล้วในโฟลเดอร์แผนที่ของเซิร์ฟเวอร์นี้ ตัวพิมพ์เล็กและตัวพิมพ์ใหญ่ เข้าใจผิดและเกมจะข้ามภูมิภาคนี้หรือไม่สามารถเริ่มต้นได้",
+    "displayNamePlaceholder": "e.g., Muldraugh, KY",
+    "displayNameAria": "{{index}} ชื่อที่แสดง",
+    "serverFileLabel": "ไฟล์เซิร์ฟเวอร์",
+    "serverFileBadge": "Serverfile",
+    "serverFilePlaceholder": "ServerName_spawnpoints.lua",
+    "mapFilePlaceholder": "Media/Maps/Muldraugh, KY/spawnpoints.lua",
+    "fileAriaServerFile": "{{index}}ไฟล์เซิร์ฟเวอร์",
+    "fileAriaMapPath": "ภูมิภาค {{index}}แผนที่เส้นทางไฟล์",
+    "deleteAria": "ลบภูมิภาควางไข่{{name}}",
+    "addRegion": "เพิ่มภูมิภาค"
+  },
+  "modSettingsTab": {
+    "sectionLabel": "ตัวเลือก Sandbox mod",
+    "sectionSublabelLoaded_one": "{{count}} mod · สดจากสะพาน",
+    "sectionSublabelLoaded_other": "{{count}} mods · สดจากสะพาน",
+    "sectionSublabelIdle": "สดจาก PanelBridge",
+    "modifiedBadge": "{{count}}ดัดแปลง",
+    "refresh": "รีเฟรช",
+    "load": "ภาระ",
+    "searchPlaceholder": "ค้นหา mod settings… (กด /)",
+    "modifiedFilterNoneTitle": "ไม่มีตัวเลือกต่างจากค่าเริ่มต้น",
+    "modifiedFilterTitle": "แสดงเฉพาะตัวเลือกที่เปลี่ยนจากค่าเริ่มต้น",
+    "modifiedFilter": "แก้ไข",
+    "collapseAll": "ยุบไปหมด",
+    "expandAll": "ขยายทั้งหมด",
+    "notLoadedTitle": "ไม่ได้โหลดการตั้งค่า mod",
+    "notLoadedDescPrefix": "คลิกโหลดเพื่อดึงตัวเลือกแซนด์บ็อกซ์จากม็อดที่ติดตั้งทั้งหมดผ่าน PanelBridge",
+    "notLoadedDescSuffix": ". The PZ server must be running with PanelBridge active.",
+    "panelBridgeLabel": "PanelBridge",
+    "panelBridgeTip": "PanelBridge is the Lua mod that runs on the game server and gives this panel live access to sandbox options, weather, teleport, and item control. Mod settings only load once it's installed on the server and the server is running.",
+    "refreshFailedTitle": "การรีเฟรชล้มเหลว — แสดงข้อมูลก่อนหน้า",
+    "loadFailedTitle": "โหลดการตั้งค่า mod ไม่สำเร็จ",
+    "loadFailedNotConnected": "Failed to load mod settings. Is PanelBridge connected?",
+    "loadFailedCheckConnection": "ไม่สามารถโหลดการตั้งค่าม็อดได้ ตรวจสอบการเชื่อมต่อ PanelBridge",
+    "retry": "พยายามใหม่",
+    "loadingOptions": "กำลังโหลดตัวเลือกแซนด์บ็อกซ์จากเซิร์ฟเวอร์...",
+    "noOptionsTitle": "ไม่พบตัวเลือกแซนด์บ็อกซ์",
+    "noOptionsDesc": "เซิร์ฟเวอร์ไม่มีตัวเลือกแซนด์บ็อกซ์ สิ่งนี้อาจเกิดขึ้นหากไม่มี Mods Register Custom Sandbox Settings หรือ API ไม่พร้อมใช้งานใน PZ build นี้",
+    "groupsBadge": "หมู่",
+    "optionsBadge": "ตัวเลือก",
+    "modifiedBadgeTitle": "ตัวเลือกที่แตกต่างจากค่าเริ่มต้น",
+    "loadedAt": "โหลดแล้ว {{time}}",
+    "groupModifiedTitle_one": "ตัวเลือก{{count}}แตกต่างจากค่าเริ่มต้น",
+    "groupModifiedTitle_other": "{{count}} ตัวเลือกต่างจากค่าเริ่มต้น",
+    "groupModifiedBadge": "{{count}} mod",
+    "onCaps": "เปิด",
+    "offCaps": "ปิด",
+    "toggleAria": "{{label}}: {{state}}",
+    "resetToDefaultTitle": "รีเซ็ตเป็นค่าเริ่มต้น: {{value}}",
+    "resetToDefaultLabel": "รีเซ็ตเป็น {{value}}",
+    "resetToDefaultTooltip": "รีเซ็ตเป็นค่าเริ่มต้น: {{value}}",
+    "noModifiedOptions": "ไม่มีการแก้ไขตัวเลือกจากค่าเริ่มต้น",
+    "showAllOptions": "แสดงตัวเลือกทั้งหมด",
+    "noMatches": "ไม่มีการตั้งค่าที่ตรงกับ “{{query}}”{{suffix}}",
+    "noMatchesInModified": " ในตัวเลือกที่แก้ไข",
+    "clearSearch": "ค้นหาชัดเจน",
+    "enumBridgeOutdatedTitle": "เซิร์ฟเวอร์นี้ทำงานที่เก่ากว่า PanelBridge",
+    "enumBridgeOutdatedDesc": "จะบันทึกตัวเลือกสุดท้ายของการตั้งค่ารายการเป็นตัวเลือกก่อนหน้า ดังนั้นแผงจะไม่ส่งตัวเลือกสุดท้ายจนกว่าจะอัปเดต PanelBridge และเซิร์ฟเวอร์รีสตาร์ต การตั้งค่า › PanelBridge แสดงสิ่งที่เซิร์ฟเวอร์นี้ต้องการ ในกรณีที่ไม่สามารถแสดงตัวเลือกการตั้งค่าได้ ให้พิมพ์หมายเลขของตัวเลือก (1 คือตัวเลือกแรก)",
+    "enumLastChoiceHeldBack": "ตัวเลือกสุดท้าย ({{max}}) ไม่สามารถเลือกได้ที่นี่จนกว่าจะอัปเดต PanelBridge",
+    "enumLastChoiceItem": "ทางเลือก {{value}}",
+    "enumTooManyChoices": "มีตัวเลือกมากเกินไปที่จะแสดงรายการ พิมพ์หมายเลขของตัวเลือก (1 คือหมายเลขแรก)",
+    "manageMods": "จัดการม็อด"
+  },
+  "backupsDialog": {
+    "title": "Config file backups",
+    "description": "กู้คืนไฟล์การกำหนดค่าเวอร์ชันก่อนหน้าของคุณ การสำรองข้อมูลจะถูกสร้างขึ้นโดยอัตโนมัติเมื่อคุณบันทึก",
+    "filterLabel": "ตัวกรอง:",
+    "filterAll": "ไฟล์ทั้งหมด",
+    "emptyTitle": "ยังไม่มีข้อมูลสำรอง",
+    "emptyDesc": "การสำรองข้อมูลจะถูกสร้างขึ้นโดยอัตโนมัติเมื่อคุณบันทึกไฟล์กำหนดค่าใดๆ",
+    "restore": "กู้คืน",
+    "restoreTooltip": "แทนที่ไฟล์ปัจจุบันด้วยข้อมูลสำรองนี้",
+    "noneForFilter": "No backups found for \"{{filter}}\" files.",
+    "showAllBackups": "แสดงข้อมูลสำรองทั้งหมด",
+    "totalCount_one": "{{count}}",
+    "totalCount_other": "สำรองข้อมูลทั้งหมด {{count}}",
+    "close": "ปิด",
+    "typeConfig": "การกำหนดค่า",
+    "typeIni": "ini",
+    "typeSandbox": "แซนด์บ็อกซ์",
+    "typeSpawnPoints": "SpawnPoints",
+    "typeSpawnRegions": "SpawnRegions",
+    "sizeKb": "{{size}}KB"
+  },
+  "templatesDialog": {
+    "title": "Config snapshots",
+    "applyTip": "การใช้การกำหนดค่าที่บันทึกไว้จะแทนที่การตั้งค่าปัจจุบันทั้งหมดของคุณ — ไม่ได้รวมเข้ากับสิ่งที่มีอยู่ในขณะนี้ แผงจะสำรองข้อมูลที่มีอยู่ก่อนใช้งาน ดังนั้นการกู้คืนจึงสามารถยกเลิกได้ แต่ต้องหยุดเซิร์ฟเวอร์ก่อน",
+    "description": "บันทึกการตั้งค่าปัจจุบันเป็นสแน็ปช็อต หรือใช้การตั้งค่าที่คุณบันทึกไว้ก่อนหน้านี้",
+    "savedCount_one": "บันทึกการกำหนดค่าแล้ว {{count}}",
+    "savedCount_other": "{{count}} configs saved",
+    "saveCurrentAsTemplate": "บันทึกการกำหนดค่าปัจจุบัน",
+    "emptyTitle": "ยังไม่มีการกำหนดค่าที่บันทึกไว้",
+    "emptyDesc": "คลิก 'บันทึกการกำหนดค่าปัจจุบัน' เพื่อสร้างอันแรกของคุณ",
+    "typeBoth": "อินี+แซนด์บ็อกซ์",
+    "createdLabel": "สร้าง: {{date}}",
+    "apply": "นำไปใช้",
+    "applyTooltip": "โหลดการกำหนดค่านี้ (สร้างการสำรองข้อมูลก่อน)",
+    "deleteAria": "ลบการกำหนดค่าที่บันทึกไว้ {{name}}",
+    "deleteTooltip": "ลบการกำหนดค่าที่บันทึกไว้นี้",
+    "close": "ปิด"
+  },
+  "saveTemplateDialog": {
+    "title": "บันทึกการกำหนดค่าปัจจุบัน",
+    "description": "บันทึกการตั้งค่า INI และ/หรือแซนด์บ็อกซ์ปัจจุบันของคุณ เพื่อให้คุณสามารถโหลดอีกครั้งได้ในภายหลัง",
+    "nameLabel": "ชื่อ *",
+    "namePlaceholder": "e.g., PvE Casual, Hardcore Survival...",
+    "nameCharCount": "{{count}}/60 ตัวอักษร",
+    "descLabel": "คำอธิบาย (ไม่บังคับ)",
+    "descPlaceholder": "อธิบายว่านี่เพื่ออะไร...",
+    "descCharCount": "{{count}}/240 ตัวอักษร",
+    "includeLabel": "รวม",
+    "includeIniTitle": "การตั้งค่าเซิร์ฟเวอร์ (INI)",
+    "includeIniDesc": "เครือข่ายผู้เล่น RCON พฤติกรรมของเซิร์ฟเวอร์",
+    "includeIniAria": "รวมการตั้งค่าเซิร์ฟเวอร์",
+    "includeSandboxTitle": "การตั้งค่าแซนด์บ็อกซ์",
+    "includeSandboxDesc": "โลก, ซอมบี้, ของขวัญ, การตั้งค่าการเอาตัวรอด",
+    "includeSandboxAria": "รวมการตั้งค่าแซนด์บ็อกซ์",
+    "cancel": "ยกเลิก",
+    "save": "บันทึกการกำหนดค่า"
+  },
+  "deleteTemplateConfirm": {
+    "title": "ลบการกำหนดค่าที่บันทึกไว้?",
+    "description": "Delete saved config \"{{name}}\"? This cannot be undone.",
+    "confirmLabel": "ลบ"
+  },
+  "applyTemplateConfirm": {
+    "title": "Apply saved config \"{{name}}\"?",
+    "description": "แทนที่การตั้งค่าเซิร์ฟเวอร์ปัจจุบันของคุณด้วยการกำหนดค่าที่บันทึกไว้นี้หรือไม่ แผงจะสำรองข้อมูลที่มีอยู่ก่อน ดังนั้นการคืนค่าสามารถยกเลิกได้หากจำเป็น",
+    "secretsKept": "Saved configs don't store passwords or tokens, so applying this one keeps your server's current RCON password, server password and tokens.",
+    "confirmLabel": "นำไปใช้"
+  },
+  "restoreBackupConfirm": {
+    "title": "กู้คืนข้อมูลสำรองนี้?",
+    "description": "Replace the current file with \"{{filename}}\"? Unsaved changes to the live config will be lost.",
+    "confirmLabel": "กู้คืน"
+  },
+  "switchEditorConfirm": {
+    "rawTitle": "ยกเลิกการแก้ไขดิบที่ยังไม่ได้บันทึกของคุณ?",
+    "rawDescription": "ตัวแก้ไข RAW มีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก ทิ้งพวกเขาต่อไปและโหลดไฟล์จากดิสก์",
+    "rawConfirm": "ยกเลิกการแก้ไข",
+    "formTitle": "เปิดโปรแกรมแก้ไข RAW โดยไม่มีการเปลี่ยนแปลงแบบฟอร์มของคุณ?",
+    "formDescription": "ตัวแก้ไข RAW จะแสดงไฟล์เมื่ออยู่ในดิสก์ โดยไม่มีการเปลี่ยนแปลงแบบฟอร์มที่คุณไม่ได้บันทึกไว้ การบันทึกจากตัวแก้ไข RAW จะแทนที่พวกเขา",
+    "formConfirm": "เปิดแก้ไข RAW"
+  },
+  "fileBrowserDialog": {
+    "title": "เลือกไฟล์ภาพ",
+    "description": "เรียกดูเพื่อค้นหาไฟล์ภาพ PNG สำหรับเซิร์ฟเวอร์ของคุณ",
+    "loadingPath": "กำลังโหลด...",
+    "browseAria": "เรียกดูไฟล์",
+    "browseTooltip": "เรียกดูไฟล์",
+    "clearImageAria": "ภาพคมชัด",
+    "clearImageTooltip": "ภาพคมชัด",
+    "noImageSelected": "ไม่ได้เลือกภาพ",
+    "emptyNoParent": "No image files found in this directory",
+    "emptyWithParent": "No image files here — try a different folder",
+    "cancel": "ยกเลิก",
+    "selectFile": "Select File"
+  },
+  "row": {
+    "reset": "รีเซ็ต",
+    "resetToLoadedValue": "Reset to loaded value",
+    "resetAria": "Reset {{label}} to loaded value",
+    "modifiedBadge": "modified",
+    "legacyBadge": "Build 41 only",
+    "on": "เปิด",
+    "off": "ปิด",
+    "defaultValue": "Default: {{value}}",
+    "rangeMinMax": "{{min}} – {{max}}",
+    "rangeMin": "min: {{min}}",
+    "rangeMax": "max: {{max}}"
+  },
+  "toasts": {
+    "error": "ข้อผิดพลาด",
+    "loadConfigFailed": "Failed to load server config.",
+    "serverChangedSinceLoad": "The active server changed since this page loaded. Reload before saving to avoid overwriting the wrong server.",
+    "invalidIniTitle": "Invalid server settings",
+    "invalidSandboxTitle": "Invalid Sandbox values",
+    "fixSettings": "Fix: {{settings}}",
+    "settingInvalid": "{{label}} is invalid",
+    "savedAndReloadedTitle": "Saved & Reloaded",
+    "savedIniReloadedDesc": "Server settings saved and reloaded.",
+    "savedSandboxReloadedDesc": "Sandbox settings saved and reloaded.",
+    "savedTitle": "Saved",
+    "savedRestartToApply": "Settings saved. Restart server to apply changes.",
+    "saveSettingsFailed": "Failed to save settings.",
+    "spawnPointsSavedDesc": "Spawn points saved",
+    "saveSpawnPointsFailed": "Failed to save spawn points.",
+    "spawnRegionsSavedDesc": "Spawn regions saved",
+    "saveSpawnRegionsFailed": "ไม่สามารถบันทึกพื้นที่วางไข่",
+    "loadRawFailed": "โหลดเนื้อหาดิบไม่สำเร็จ",
+    "downloadedTitle": "ดาวน์โหลด",
+    "backupSavedDesc": "สำรองข้อมูล: {{filename}}",
+    "downloadBackupFailed": "ไม่สามารถดาวน์โหลดข้อมูลสำรองได้",
+    "copiedTitle": "คัดลอกแล้ว",
+    "copiedDesc": "คัดลอกเนื้อหาไปยังคลิปบอร์ด",
+    "copyFailed": "ไม่สามารถคัดลอกเนื้อหาไปยังคลิปบอร์ดได้",
+    "optionUpdatedTitle": "อัปเดตตัวเลือกแล้ว",
+    "optionUpdatedDesc": "{{option}}ตั้งค่าเรียบร้อยแล้ว",
+    "optionKeptInWorldDesc": "{{option}} set, and kept in the world's saved settings (map_sand.bin), which the game loads on every start.",
+    "enumLastChoiceRefusedTitle": "Update PanelBridge ก่อน",
+    "enumLastChoiceRefusedDesc": "{{option}} wasn't changed. The older PanelBridge this server runs would save the last choice ({{max}}) as the one before it.",
+    "bridgeUnverifiedDesc": "{{action}} was sent, but the mod could not confirm it took effect.",
+    "bridgeOldBridgeDesc": "{{action}} may have worked, but this PanelBridge mod version doesn't report back whether it did. Update the mod to confirm results.",
+    "appliedNotSavedTitle": "ใช้แล้วแต่ไม่บันทึก",
+    "worldSaveFailedDesc": "{{option}} was applied, but the server's world save failed ({{reason}}), so it may not survive the next restart.",
+    "notPersistedDesc": "{{option}} is not in SandboxVars.lua, so it will reset when the server restarts.",
+    "willResetFallback": "{{option}}จะรีเซ็ตเมื่อเซิร์ฟเวอร์รีสตาร์ต",
+    "worldSandboxNotKeptDesc": "{{option}} was applied, but the world's saved settings (map_sand.bin), which the game loads over SandboxVars.lua on every start, were not updated, so the next start undoes it. Stop the server and choose \"Use SandboxVars.lua\" to have the game use SandboxVars.lua.",
+    "worldSandboxSnapshotRetiredTitle": "map_sand.bin ย้ายแล้ว",
+    "worldSandboxSnapshotRetiredDesc": "Moved to {{path}}. The next start uses SandboxVars.lua.",
+    "worldSandboxSnapshotRetireFailed": "ไม่สามารถย้าย map_sand.bin",
+    "someSandboxKeysNotSavedTitle": "การตั้งค่าบางอย่างไม่ได้บันทึกไว้",
+    "someSandboxKeysNotSavedDesc": "ส่วนที่เหลือถูกบันทึกไว้ แต่ไม่สามารถเขียนได้และจะรีเซ็ตเมื่อเซิร์ฟเวอร์รีสตาร์ต: {{keys}}",
+    "failedToUpdateTitle": "ไม่สามารถอัปเดต",
+    "unknownError": "ข้อผิดพลาดที่ไม่รู้จัก",
+    "setOptionFailed": "ล้มเหลวในการตั้งค่าตัวเลือก",
+    "browseFilesFailed": "ไม่สามารถเรียกดูไฟล์",
+    "navigateFailed": "ล้มเหลวในการนำทาง",
+    "templateNameRequired": "ต้องระบุชื่อ",
+    "loadBackupsFailed": "ไม่สามารถโหลดข้อมูลสำรองได้",
+    "restoredTitle": "ซึ่งได้ฟื้นฟู",
+    "restoredDesc": "ได้รับการบูรณะจาก {{filename}}",
+    "restoreBackupFailed": "ล้มเหลวในการกู้คืนข้อมูลสำรอง",
+    "loadTemplatesFailed": "ไม่สามารถโหลดการกำหนดค่าที่บันทึกไว้",
+    "appliedTitle": "ประยุกต์",
+    "applyTemplateFailed": "ไม่สามารถใช้การกำหนดค่าที่บันทึกไว้",
+    "applyTemplatePartialTitle": "ใช้บางส่วน",
+    "applyTemplatePartialDesc": "{{applied}} settings were written to disk before this failed: {{error}} The rest of the saved config was not applied.",
+    "applyTemplateBackupWarningTitle": "สมัครแล้วแต่ไม่สำรอง",
+    "applyTemplateBackupWarningDesc": "{{warnings}}",
+    "saveTemplateFailed": "บันทึกการกำหนดค่าล้มเหลว",
+    "deletedTitle": "ลบ",
+    "templateDeletedDesc": "กำหนดค่าที่บันทึกไว้ \"{{name}}\" ถูกลบ",
+    "deleteTemplateFailed": "ไม่สามารถลบการกำหนดค่าที่บันทึกไว้"
+  },
+  "iniSettings": {
+    "general": {
+      "PublicName": {
+        "label": "ชื่อเซิร์ฟเวอร์",
+        "description": "ชื่อเซิร์ฟเวอร์ของคุณตามที่แสดงต่อสาธารณะ"
+      },
+      "PublicDescription": {
+        "label": "คำอธิบายเซิร์ฟเวอร์",
+        "description": "คำอธิบายที่ผู้คนสามารถเห็นขณะเรียกดูเซิร์ฟเวอร์ของคุณ"
+      },
+      "Public": {
+        "label": "เซิร์ฟเวอร์สาธารณะ",
+        "description": "แสดงเซิร์ฟเวอร์ในเบราว์เซอร์เซิร์ฟเวอร์ในเกม เซิร์ฟเวอร์ที่เปิดใช้งาน Steam จะแสดงในเบราว์เซอร์เซิร์ฟเวอร์ Steam เสมอ ไม่ว่าสิ่งนี้จะตั้งค่าเป็นอะไรก็ตาม"
+      },
+      "Open": {
+        "label": "เปิด (ไม่มีรายการที่อนุญาต)",
+        "description": "เปิดให้ผู้เล่นทุกคนโดยไม่ต้องขออนุญาตพิเศษ"
+      },
+      "Password": {
+        "label": "รหัสผ่านเซิร์ฟเวอร์",
+        "description": "รหัสผ่านที่จำเป็นในการเข้าร่วมเซิร์ฟเวอร์ เว้นว่างไว้โดยไม่มีรหัสผ่าน"
+      },
+      "MaxPlayers": {
+        "label": "ผู้เล่นสูงสุด",
+        "description": "จำนวนผู้เล่นสูงสุดที่อนุญาต"
+      },
+      "PauseEmpty": {
+        "label": "หยุดเมื่อว่าง",
+        "description": "เซิร์ฟเวอร์จะหยุดชั่วคราวเมื่อไม่มีผู้เล่นเข้าสู่ระบบ"
+      },
+      "ServerWelcomeMessage": {
+        "label": "ข้อความต้อนรับ",
+        "description": "ข้อความต้อนรับที่แสดงต่อผู้เล่นหลังจากเชื่อมต่อ ใช้ <LINE> สำหรับสายใหม่"
+      },
+      "Map": {
+        "label": "แผนที่",
+        "description": "แผนที่ที่คุณกำลังเล่นอยู่ ค่าเริ่มต้นคือ Muldraugh, KY"
+      },
+      "SaveWorldEveryMinutes": {
+        "label": "ช่วงบันทึกอัตโนมัติ",
+        "description": "บันทึกโลกอัตโนมัติทุก ๆ x นาที 0 = ไม่เคย"
+      },
+      "AnnounceDeath": {
+        "label": "ประกาศการเสียชีวิต",
+        "description": "ประกาศทั่วทั้งเซิร์ฟเวอร์เมื่อตัวละครตาย"
+      },
+      "AnnounceAnimalDeath": {
+        "label": "ประกาศการตายของสัตว์",
+        "description": "แสดงข้อความแชทส่วนกลางเมื่อสัตว์ตาย"
+      },
+      "Seed": {
+        "label": "เมล็ดพันธุ์โลก",
+        "description": "เมล็ดพันธุ์ WorldGen ใช้สร้างโลก การเปลี่ยนต้องลบ map_worldgen.bin"
+      }
+    },
+    "network": {
+      "DefaultPort": {
+        "label": "พอร์ตเกม",
+        "description": "ผู้เล่นพอร์ตจะใช้เพื่อเชื่อมต่อกับเซิร์ฟเวอร์ของคุณ ต้องเปิดบนเราเตอร์ของคุณ"
+      },
+      "UPnP": {
+        "label": "เปิดใช้งาน UPnP",
+        "description": "เปิดใช้งาน UPnP สำหรับการส่งต่อพอร์ตอัตโนมัติ"
+      },
+      "PingFrequency": {
+        "label": "ความถี่ปิง",
+        "description": "ความถี่ที่เซิร์ฟเวอร์ตรวจสอบการเชื่อมต่อกับผู้เล่น (วินาที)"
+      },
+      "PingLimit": {
+        "label": "ปิง จำกัด",
+        "description": "ปิง จำกัด ก่อนถูกเตะ (มิลลิวินาที) 0 เพื่อปิดการใช้งาน"
+      },
+      "DenyLoginOnOverloadedServer": {
+        "label": "ปฏิเสธการเข้าสู่ระบบเมื่อโอเวอร์โหลด",
+        "description": "ป้องกันการเชื่อมต่อใหม่เมื่อเซิร์ฟเวอร์โอเวอร์โหลด"
+      },
+      "SpeedLimit": {
+        "label": "จำกัดความเร็ว",
+        "description": "ความเร็วในการเคลื่อนที่สูงสุดที่อนุญาต"
+      },
+      "UseTCPForMapDownloads": {
+        "label": "ใช้TCPสำหรับการดาวน์โหลดแผนที่",
+        "description": "ใช้TCPแทน UDPสำหรับการดาวน์โหลดแผนที่"
+      },
+      "MaxPacketsPerSecond": {
+        "label": "แม็กซ์แพ็กเก็ตต่อวินาที",
+        "description": "ฝาบนแพ็กเก็ตต่อวินาที ส่งไปยังไคลเอนต์ที่เชื่อมต่อ ค่าที่สูงขึ้นจะเพิ่มการใช้แบนด์วิดท์ ค่าที่ต่ำกว่าอาจทำให้เกิดการพูดติดอ่างภายใต้ภาระ"
+      },
+      "UDPPort": {
+        "label": "UDPพอร์ต",
+        "description": "พอร์ตที่สองใช้สำหรับการเชื่อมต่อUDP"
+      },
+      "LoginQueueEnabled": {
+        "label": "คิวล็อกอิน",
+        "description": "เปิดใช้งานคิวการเข้าสู่ระบบเมื่อเซิร์ฟเวอร์เต็ม"
+      },
+      "LoginQueueConnectTimeout": {
+        "label": "หมดเวลาคิวการเข้าสู่ระบบ",
+        "description": "วินาทีก่อนหมดเวลาการเชื่อมต่อที่เข้าคิว"
+      },
+      "server_browser_announced_ip": {
+        "label": "ประกาศ IP",
+        "description": "IP address broadcast to the server browser. For multi-IP setups like server farms."
+      },
+      "MultiplayerStatisticsPeriod": {
+        "label": "สถิติ",
+        "description": "0 = พิการ"
+      }
+    },
+    "pvp": {
+      "PVP": {
+        "label": "Enable PvP",
+        "description": "อนุญาตให้ผู้เล่นและผู้เล่นต่อสู้ (ผู้เล่นแต่ละคนยังสามารถสลับ PvP ของตนเองได้)"
+      },
+      "SafetySystem": {
+        "label": "ระบบความปลอดภัย",
+        "description": "หากเปิดใช้งาน PvP อนุญาตให้ผู้เล่นเปิด/ปิด PvP ของตนเองได้"
+      },
+      "ShowSafety": {
+        "label": "แสดงสถานะความปลอดภัย",
+        "description": "แสดงไอคอนหัวกะโหลกสำหรับผู้เล่นด้วยความปลอดภัย"
+      },
+      "SafetyToggleTimer": {
+        "label": "ตัวจับเวลาสลับความปลอดภัย",
+        "description": "Time in seconds to switch between PvP on and off."
+      },
+      "SafetyCooldownTimer": {
+        "label": "ตัวจับเวลาคูลดาวน์เพื่อความปลอดภัย",
+        "description": "เวลาเป็นวินาทีก่อนที่คุณจะสามารถสลับความปลอดภัยได้อีกครั้ง"
+      },
+      "PVPMeleeWhileHitReaction": {
+        "label": "ระยะประชิดขณะตีปฏิกิริยา",
+        "description": "อนุญาตให้โจมตีระยะประชิดระหว่างปฏิกิริยาโจมตีใน PvP"
+      },
+      "PVPMeleeDamageModifier": {
+        "label": "PvP Melee Damage %",
+        "description": "Melee damage modifier for PvP (percentage)."
+      },
+      "PVPFirearmDamageModifier": {
+        "label": "PvP Firearm Damage %",
+        "description": "Firearm damage modifier for PvP (percentage)."
+      },
+      "PlayerBumpPlayer": {
+        "label": "การชนกันของผู้เล่น",
+        "description": "ผู้เล่นสามารถชนกันได้"
+      },
+      "PVPLogToolChat": {
+        "label": "Log PvP to Chat",
+        "description": "PvP events are logged to admin chat."
+      },
+      "PVPLogToolFile": {
+        "label": "Log PvP to File",
+        "description": "PvP events are logged to a file."
+      },
+      "SafetyDisconnectDelay": {
+        "label": "ความล่าช้าในการตัดการเชื่อมต่อความปลอดภัย",
+        "description": "Seconds before PvP safety mode resets on disconnect."
+      }
+    },
+    "chat": {
+      "GlobalChat": {
+        "label": "เปิดใช้งานการแชททั่วโลก",
+        "description": "เปิดใช้งาน / คำสั่งทั้งหมดสำหรับการแชททั่วทั้งเซิร์ฟเวอร์"
+      },
+      "ChatStreams": {
+        "label": "แชทสตรีม",
+        "description": "เปิดใช้งานสตรีมแชท: s=say, r=radio, a=admin, w=whisper, y=yell, sh=safehouse, f=faction, all=global"
+      },
+      "DisplayUserName": {
+        "label": "แสดงชื่อผู้ใช้",
+        "description": "แสดงชื่อผู้ใช้ของผู้เล่นเหนือหัวและในการแชท"
+      },
+      "ShowFirstAndLastName": {
+        "label": "แสดงชื่อตัวละคร",
+        "description": "แสดงชื่อและนามสกุลแทนชื่อผู้ใช้"
+      },
+      "MouseOverToSeeDisplayName": {
+        "label": "วางเมาส์เหนือสำหรับชื่อ",
+        "description": "ต้องการเมาส์โฮเวอร์เพื่อดูชื่อผู้เล่น"
+      },
+      "HidePlayersBehindYou": {
+        "label": "ซ่อนผู้เล่นไว้ข้างหลังคุณ",
+        "description": "ซ่อนชื่อผู้เล่นสำหรับผู้เล่นที่อยู่เบื้องหลังตัวละครของคุณ"
+      },
+      "AllowNonAsciiUsername": {
+        "label": "อนุญาตชื่อผู้ใช้ที่ไม่ใช่ ASCII",
+        "description": "อนุญาตชื่อผู้ใช้ที่มีอักขระที่ไม่ใช่ ASCII"
+      },
+      "BanKickGlobalSound": {
+        "label": "ห้าม/เตะเสียง",
+        "description": "เล่น Global Sound เมื่อผู้เล่นถูกแบนหรือเตะ"
+      },
+      "UsernameDisguises": {
+        "label": "ชื่อผู้ใช้ปลอม",
+        "description": "อนุญาตให้ผู้เล่นปลอมตัวชื่อผู้ใช้"
+      },
+      "HideDisguisedUserName": {
+        "label": "ซ่อนชื่อปลอม",
+        "description": "ซ่อนชื่อผู้ใช้จริงของผู้เล่นที่ปลอมตัว"
+      },
+      "ChatMessageCharacterLimit": {
+        "label": "ขีดจำกัดตัวอักษรแชท",
+        "description": "อักขระสูงสุดต่อข้อความแชท"
+      },
+      "ChatMessageSlowModeTime": {
+        "label": "โหมดแชทช้า",
+        "description": "วินาทีระหว่างข้อความแชทที่อนุญาตต่อผู้เล่น"
+      }
+    },
+    "players": {
+      "MaxAccountsPerUser": {
+        "label": "บัญชีสูงสุดต่อผู้ใช้",
+        "description": "จำกัดบัญชีต่อผู้ใช้ Steam 0 = ไม่จำกัด"
+      },
+      "DropOffWhiteListAfterDeath": {
+        "label": "ลบออกจากรายการที่อนุญาต",
+        "description": "ลบผู้เล่นออกจากรายการที่อนุญาตพิเศษหากตัวละครของพวกเขาตาย"
+      },
+      "KickFastPlayers": {
+        "label": "แฮกเกอร์ความเร็วเตะ",
+        "description": "เตะผู้เล่นที่เคลื่อนที่เร็วกว่าที่เป็นไปได้ อาจจะบั๊กกี้"
+      },
+      "SpawnPoint": {
+        "label": "จุดวางไข่",
+        "description": "พิกัดจุดวางไข่แบบกำหนดเอง (X,Y,Z) 0,0,0 สำหรับค่าเริ่มต้น"
+      },
+      "SpawnItems": {
+        "label": "รายการวางไข่",
+        "description": "Items new characters spawn with (comma-separated, e.g., Base.BaseballBat,Base.WaterBottleFull)."
+      },
+      "SleepAllowed": {
+        "label": "ให้หลับ",
+        "description": "อนุญาตให้นอนได้"
+      },
+      "SleepNeeded": {
+        "label": "ต้องนอน",
+        "description": "ผู้เล่นจำเป็นต้องนอนเมื่อหมดแรงหรือไม่"
+      },
+      "PlayerRespawnWithSelf": {
+        "label": "เกิดใหม่ ณ สถานที่ตาย",
+        "description": "อนุญาตให้เกิดใหม่ ณ สถานที่ตาย"
+      },
+      "PlayerRespawnWithOther": {
+        "label": "เกิดใหม่กับพันธมิตร",
+        "description": "เปิดใช้งานการวางไข่ที่ตำแหน่งพันธมิตร SplitScreen"
+      },
+      "ShowCoordinates": {
+        "label": "แสดงพิกัด",
+        "description": "แสดงพิกัดตัวละครของผู้เล่นที่มุมล่างขวา"
+      },
+      "PlayerSaveOnDamage": {
+        "label": "บันทึกความเสียหาย",
+        "description": "บันทึกสถานะผู้เล่นเมื่อพวกเขาได้รับความเสียหาย"
+      },
+      "Faction": {
+        "label": "เปิดใช้งานฝ่ายต่างๆ",
+        "description": "อนุญาตให้สร้างและใช้กลุ่ม"
+      },
+      "FactionDaySurvivedToCreate": {
+        "label": "วันสร้างฝ่าย",
+        "description": "วันที่ผู้เล่นต้องเอาชีวิตรอดเพื่อสร้างฝ่าย"
+      },
+      "FactionPlayersRequiredForTag": {
+        "label": "ผู้เล่นสำหรับแท็กฝ่าย",
+        "description": "ผู้เล่นที่จำเป็นในการแสดงแท็ก"
+      },
+      "AllowTradeUI": {
+        "label": "อนุญาตให้ซื้อขาย",
+        "description": "อนุญาตให้ผู้เล่นซื้อขายกันโดยตรง"
+      },
+      "AllowCoop": {
+        "label": "อนุญาตให้ co-op",
+        "description": "Allow co-op/splitscreen players to join."
+      },
+      "KnockedDownAllowed": {
+        "label": "Knocked Down",
+        "description": "Allow players to be knocked down. WIP: may cause visual desync."
+      },
+      "SneakModeHideFromOtherPlayers": {
+        "label": "Sneak Hides From Players",
+        "description": "Players in sneak mode are hidden from other players."
+      },
+      "MapRemotePlayerVisibility": {
+        "label": "Map Player Visibility",
+        "description": "Who can see other players on the in-game map.",
+        "options": {
+          "1": {
+            "label": "ซ่อน"
+          },
+          "2": {
+            "label": "Friends Only"
+          },
+          "3": {
+            "label": "Friends and Nearby Players"
+          },
+          "4": {
+            "label": "ทุกคน"
+          }
+        }
+      },
+      "DisableScoreboard": {
+        "label": "Disable Scoreboard",
+        "description": "Disable the in-game scoreboard."
+      },
+      "HideAdminsInPlayerList": {
+        "label": "Hide Admins in Player List",
+        "description": "Hide admin accounts from the player list."
+      }
+    },
+    "safehouse": {
+      "PlayerSafehouse": {
+        "label": "Enable Safehouses",
+        "description": "Allow players to claim safehouses."
+      },
+      "AdminSafehouse": {
+        "label": "Admin Safehouses",
+        "description": "Allow admins to have safehouses."
+      },
+      "SafehouseAllowTrepass": {
+        "label": "Allow Trespass",
+        "description": "Allow non-members to enter safehouses without invite."
+      },
+      "SafehouseAllowFire": {
+        "label": "Allow Fire Damage",
+        "description": "Allow fire to damage safehouses."
+      },
+      "SafehouseAllowLoot": {
+        "label": "Allow Looting",
+        "description": "Allow non-members to take items from safehouses."
+      },
+      "SafehouseAllowRespawn": {
+        "label": "Allow Safehouse Respawn",
+        "description": "ผู้เล่นสามารถเกิดใหม่ในเซฟเฮาส์ของพวกเขา"
+      },
+      "SafehouseDaySurvivedToClaim": {
+        "label": "วันที่จะเรียกร้องเซฟเฮาส์",
+        "description": "วันที่ผู้เล่นต้องเอาชีวิตรอดก่อนที่จะอ้างสิทธิ์ในเซฟเฮาส์"
+      },
+      "SafeHouseRemovalTime": {
+        "label": "เวลากำจัดเซฟเฮาส์",
+        "description": "ชั่วโมงการไม่ใช้งานแบบเรียลไทม์ก่อนนำออกจากเซฟเฮาส์"
+      },
+      "DisableSafehouseWhenOwnerConnected": {
+        "label": "ปิดการใช้งานเมื่อเจ้าของออนไลน์",
+        "description": "Disable safehouse protection when the owner is connected. (Renamed from DisableSafehouseWhenPlayerConnected in the Dec 2025 MP patch.)"
+      },
+      "SafehouseAllowNonResidential": {
+        "label": "อนุญาตให้ไม่มีที่อยู่อาศัย",
+        "description": "อนุญาตให้ผู้เล่นอ้างสิทธิ์อาคารที่ไม่ใช่ที่อยู่อาศัยเป็นเซฟเฮาส์"
+      },
+      "SafehouseDisableDisguises": {
+        "label": "ปิดการใช้งานการปลอมตัวในเซฟเฮาส์",
+        "description": "ปิดการใช้งานชื่อผู้ใช้ปลอมตัวภายในเซฟเฮาส์"
+      },
+      "MaxSafezoneSize": {
+        "label": "ขนาดเซฟโซนสูงสุด",
+        "description": "ขนาดกระเบื้องสูงสุดสำหรับเซฟโซน"
+      }
+    },
+    "loot": {
+      "ItemNumbersLimitPerContainer": {
+        "label": "จำกัดรายการคอนเทนเนอร์",
+        "description": "รายการสูงสุดต่อภาชนะ 0 = ไม่จำกัด"
+      },
+      "TrashDeleteAll": {
+        "label": "ลบถังขยะทั้งหมด",
+        "description": "ลบรายการทั้งหมดเมื่อใส่ลงในถังขยะ"
+      },
+      "RemovePlayerCorpsesOnCorpseRemoval": {
+        "label": "ลบศพผู้เล่น",
+        "description": "ลบศพของผู้เล่นเมื่อการกำจัดศพทำงาน"
+      },
+      "AllowDestructionBySledgehammer": {
+        "label": "การทำลายค้อนขนาดใหญ่",
+        "description": "อนุญาตให้ผู้เล่นทำลายวัตถุโลกด้วยค้อนขนาดใหญ่"
+      },
+      "NoFire": {
+        "label": "ปิดไฟ",
+        "description": "ปิดไฟทั้งหมดยกเว้นแคมป์ไฟ"
+      },
+      "SafehousePreventsLootRespawn": {
+        "label": "เซฟเฮาส์บล็อกการปล้นสะดม",
+        "description": "รายการจะไม่เกิดใหม่ในอาคารที่อ้างว่าเป็นเซฟเฮาส์"
+      },
+      "SledgehammerOnlyInSafehouse": {
+        "label": "Sledgehammer เฉพาะในเซฟเฮาส์",
+        "description": "จำกัดการทำลายค้อนขนาดใหญ่เฉพาะในเซฟเฮาส์เท่านั้น ต้องเปิดใช้งานการทำลายค้อนขนาดใหญ่"
+      }
+    },
+    "mods": {
+      "Mods": {
+        "label": "ม็อด",
+        "description": "รายชื่อ mod id ที่ติดตั้ง (แยกกึ่งโคลอน)"
+      },
+      "WorkshopItems": {
+        "label": "รายการการประชุมเชิงปฏิบัติการ",
+        "description": "Steam Workshop item IDs to download (semicolon-separated)."
+      },
+      "DoLuaChecksum": {
+        "label": "ลัวะเช็คซัม",
+        "description": "เตะผู้เล่นที่มีไฟล์ lua, script หรือ animation ไม่ตรงกับเซิร์ฟเวอร์ ต้องปิดด้วยการติดตั้งแผง PanelBridge; สามารถอยู่กับการจัดส่ง Steam Workshop"
+      }
+    },
+    "steam": {
+      "SteamPort1": {
+        "label": "พอร์ตไอน้ำ 1",
+        "description": "พอร์ตอบไอน้ำแรก"
+      },
+      "SteamPort2": {
+        "label": "พอร์ตไอน้ำ2",
+        "description": "พอร์ตไอน้ำที่สอง"
+      },
+      "SteamScoreboard": {
+        "label": "สกอร์บอร์ด Steam",
+        "description": "Show Steam usernames and avatars in the Players list. Build 42 has no admin-only value; in-game roles with the GetSteamScoreboard capability always see them."
+      },
+      "SteamVAC": {
+        "label": "เช็คแบน",
+        "description": "ตรวจสอบว่าผู้เล่นที่เชื่อมต่อมีการแบน VAC หรือไม่"
+      }
+    },
+    "voice": {
+      "VoiceEnable": {
+        "label": "เปิดใช้งานการแชทด้วยเสียง",
+        "description": "เปิดใช้งานการแชทด้วยเสียงในเกม"
+      },
+      "Voice3D": {
+        "label": "เสียง 3 มิติ",
+        "description": "เปิดใช้งานการแชทด้วยเสียงในตำแหน่ง 3 มิติ"
+      },
+      "VoiceMinDistance": {
+        "label": "เสียง min ระยะทาง",
+        "description": "ระยะเสียงต่ำสุด"
+      },
+      "VoiceMaxDistance": {
+        "label": "เสียงสูงสุด ระยะทาง",
+        "description": "ระยะเสียงสูงสุด."
+      }
+    },
+    "discord": {
+      "DiscordEnable": {
+        "label": "เปิดใช้งาน Discord",
+        "description": "เปิดใช้งานการรวมในตัว Discord"
+      },
+      "DiscordToken": {
+        "label": "Discordโทเค็น",
+        "description": "Discord bot token."
+      },
+      "DiscordChannel": {
+        "label": "Discordช่อง",
+        "description": "Discordชื่อช่อง."
+      },
+      "DiscordChannelID": {
+        "label": "Discord ID ช่อง",
+        "description": "Discord รหัสช่อง."
+      },
+      "DiscordChatChannel": {
+        "label": "Discordช่องแชท",
+        "description": "ชื่อช่อง Discord สำหรับการแชทของเกม"
+      },
+      "DiscordLogChannel": {
+        "label": "Discordบันทึกช่อง",
+        "description": "ชื่อช่อง Discordสำหรับบันทึกของเซิร์ฟเวอร์"
+      },
+      "DiscordCommandChannel": {
+        "label": "Discordช่องคำสั่ง",
+        "description": "ชื่อช่อง Discordสำหรับคำสั่ง"
+      },
+      "WebhookAddress": {
+        "label": "Webhook URL",
+        "description": "Slack/Discord Webhook ขาเข้า URLสำหรับการแจ้งเตือน"
+      }
+    },
+    "rcon": {
+      "RCONPort": {
+        "label": "RCONพอร์ต",
+        "description": "พอร์ตสำหรับการเชื่อมต่อRCON"
+      },
+      "RCONPassword": {
+        "label": "RCON รหัสผ่าน",
+        "description": "รหัสผ่านสำหรับการเชื่อมต่อ RCON"
+      }
+    },
+    "advanced": {
+      "ResetID": {
+        "label": "รีเซ็ตรหัส",
+        "description": "การลบสิ่งนี้จะรีเซ็ตซอมบี้และปล้นสะดม (ไม่ใช่เวลา)"
+      },
+      "ServerPlayerID": {
+        "label": "รหัสผู้เล่นเซิร์ฟเวอร์",
+        "description": "ระบุว่าตัวละครมาจากเซิร์ฟเวอร์อื่นหรือไม่"
+      },
+      "PhysicsDelay": {
+        "label": "ความล่าช้าทางฟิสิกส์",
+        "description": "ความล่าช้าในการอัปเดตฟิสิกส์ในหน่วยมิลลิวินาที"
+      },
+      "FastForwardMultiplier": {
+        "label": "ตัวคูณไปข้างหน้าอย่างรวดเร็ว",
+        "description": "ตัวคูณความเร็วเมื่อกรอไปข้างหน้า"
+      },
+      "CarEngineAttractionModifier": {
+        "label": "แรงดึงดูดของเครื่องยนต์รถ",
+        "description": "ตัวดัดแปลงสำหรับแรงดึงดูดของซอมบี้ในเครื่องยนต์รถยนต์"
+      },
+      "ZombieUpdateMaxHighPriority": {
+        "label": "การอัปเดตลำดับความสำคัญสูงของซอมบี้",
+        "description": "การอัปเดตซอมบี้ที่มีลำดับความสำคัญสูงสูงสุดต่อขีด"
+      },
+      "ZombieUpdateDelta": {
+        "label": "ซอมบี้อัพเดทเดลต้า",
+        "description": "ซอมบี้อัพเดทเดลต้า"
+      },
+      "SwitchZombiesOwnershipEachUpdate": {
+        "label": "สลับการเป็นเจ้าของซอมบี้",
+        "description": "สลับการเป็นเจ้าของซอมบี้ระหว่างผู้เล่นในการอัปเดตแต่ละขีด"
+      },
+      "UltraSpeedDoesnotAffectToAnimals": {
+        "label": "ความเร็วพิเศษละเลยสัตว์",
+        "description": "โหมด Ultra Speed ไม่ส่งผลต่อการจำลองสัตว์"
+      },
+      "UsePhysicsHitReaction": {
+        "label": "ปฏิกิริยาการตีฟิสิกส์",
+        "description": "ใช้ปฏิกิริยาตีตามฟิสิกส์"
+      }
+    },
+    "war": {
+      "War": {
+        "label": "เปิดใช้งาน Faction War",
+        "description": "เปิดใช้งานระบบสงครามฝ่าย (ปิดใช้งานโดยค่าเริ่มต้นตั้งแต่แพตช์ MP ธ.ค. 2568)"
+      },
+      "WarStartDelay": {
+        "label": "ความล่าช้าในการเริ่มสงคราม",
+        "description": "วินาทีก่อนสงครามจะเริ่มขึ้นหลังจากประกาศ"
+      },
+      "WarDuration": {
+        "label": "ระยะเวลาสงคราม",
+        "description": "ระยะเวลาสงครามในไม่กี่วินาที"
+      },
+      "WarSafehouseHitPoints": {
+        "label": "สงครามเซฟเฮาส์",
+        "description": "จุดโจมตีเซฟเฮาส์ในช่วงสงครามฝ่าย"
+      }
+    },
+    "radio": {
+      "DisableRadioStaff": {
+        "label": "ปิดการใช้งานวิทยุสำหรับพนักงาน",
+        "description": "ปิดใช้งานการส่งสัญญาณวิทยุจากระดับการเข้าถึงของพนักงาน"
+      },
+      "DisableRadioAdmin": {
+        "label": "ปิดการใช้งานวิทยุสำหรับผู้ดูแลระบบ",
+        "description": "ปิดใช้งานการส่งสัญญาณวิทยุจากระดับการเข้าถึงของผู้ดูแลระบบ"
+      },
+      "DisableRadioGM": {
+        "label": "ปิดการใช้งานวิทยุสำหรับ GMS",
+        "description": "ปิดใช้งานการส่งสัญญาณวิทยุจากระดับการเข้าถึง GM"
+      },
+      "DisableRadioOverseer": {
+        "label": "ปิดการใช้งานวิทยุสำหรับผู้ดูแล",
+        "description": "ปิดใช้งานการส่งสัญญาณวิทยุจากระดับการเข้าถึงผู้ดูแล"
+      },
+      "DisableRadioModerator": {
+        "label": "ปิดการใช้งานวิทยุสำหรับผู้ดูแล",
+        "description": "ปิดใช้งานการส่งสัญญาณวิทยุจากระดับการเข้าถึงของผู้ดูแล"
+      },
+      "DisableRadioInvisible": {
+        "label": "ปิดการใช้งานวิทยุที่มองไม่เห็น",
+        "description": "ปิดใช้งานการส่งสัญญาณวิทยุจากเครื่องเล่นที่มองไม่เห็น"
+      }
+    },
+    "backups": {
+      "BackupsCount": {
+        "label": "จำนวนสำรอง",
+        "description": "จำนวนสำเนาสำรอง"
+      },
+      "BackupsOnStart": {
+        "label": "สำรองข้อมูลเมื่อเริ่มต้น",
+        "description": "สร้างการสำรองข้อมูลเมื่อเซิร์ฟเวอร์เริ่มทำงาน"
+      },
+      "BackupsOnVersionChange": {
+        "label": "สำรองข้อมูลในการเปลี่ยนแปลงเวอร์ชัน",
+        "description": "สร้างการสำรองข้อมูลเมื่อเวอร์ชันเกมเปลี่ยนแปลง"
+      },
+      "BackupsPeriod": {
+        "label": "ระยะเวลาสำรอง",
+        "description": "นาทีระหว่างการสำรองข้อมูลอัตโนมัติ 0 = พิการ"
+      }
+    },
+    "vehicles": {
+      "DisableVehicleTowing": {
+        "label": "ปิดการใช้งานการลากจูงรถ",
+        "description": "ปิดการใช้งานการลากจูงรถ"
+      },
+      "DisableTrailerTowing": {
+        "label": "ปิดการใช้งานพ่วงลากจูง",
+        "description": "ปิดการใช้งานการลากจูงรถพ่วง"
+      },
+      "DisableBurntTowing": {
+        "label": "ปิดการใช้งานการลากรถที่ถูกไฟไหม้",
+        "description": "ปิดการใช้งานการลากจูงของยานพาหนะที่ถูกไฟไหม้"
+      }
+    },
+    "moderation": {
+      "BadWordListFile": {
+        "label": "ไฟล์รายการคำไม่ดี",
+        "description": "เส้นทางไปยังไฟล์ที่มีคำต้องห้าม หนึ่งคำต่อบรรทัด"
+      },
+      "GoodWordListFile": {
+        "label": "ไฟล์รายการคำศัพท์ที่ดี",
+        "description": "เส้นทางไปยังไฟล์ด้วยคำที่อนุญาตซึ่งอาจมีคำไม่ดี หนึ่งคำต่อบรรทัด"
+      },
+      "BadWordPolicy": {
+        "label": "นโยบายคำไม่ดี",
+        "description": "การดำเนินการเมื่อตรวจพบคำที่ไม่ดีในแชท",
+        "options": {
+          "1": {
+            "label": "แบน"
+          },
+          "2": {
+            "label": "เตะ"
+          },
+          "3": {
+            "label": "การละเมิดบันทึก"
+          }
+        }
+      },
+      "BadWordReplacement": {
+        "label": "แทนที่คำไม่ดี",
+        "description": "ข้อความที่แทนที่คำหยาบในการแชท"
+      }
+    },
+    "anticheat": {
+      "AntiCheatSafety": {
+        "label": "ความปลอดภัย",
+        "description": "การป้องกันการโกงสำหรับระบบความปลอดภัย",
+        "options": {
+          "1": {
+            "label": "1 - แบน"
+          },
+          "2": {
+            "label": "2 - เตะ"
+          },
+          "3": {
+            "label": "3 - บันทึก"
+          },
+          "4": {
+            "label": "4 - ปิดการใช้งาน"
+          }
+        }
+      },
+      "AntiCheatSpeed": {
+        "label": "ความเร็ว",
+        "description": "การป้องกันการโกงสำหรับความเร็วของผู้เล่น",
+        "options": {
+          "1": {
+            "label": "1 - แบน"
+          },
+          "2": {
+            "label": "2 - เตะ"
+          },
+          "3": {
+            "label": "3 - บันทึก"
+          },
+          "4": {
+            "label": "4 - ปิดการใช้งาน"
+          }
+        }
+      },
+      "AntiCheatNoClip": {
+        "label": "ไม่มีคลิป",
+        "description": "การป้องกันการโกงจากการเคลื่อนที่ผ่านวัตถุที่เป็นของแข็ง",
+        "options": {
+          "1": {
+            "label": "1 - แบน"
+          },
+          "2": {
+            "label": "2 - เตะ"
+          },
+          "3": {
+            "label": "3 - บันทึก"
+          },
+          "4": {
+            "label": "4 - ปิดการใช้งาน"
+          }
+        }
+      },
+      "AntiCheatHit": {
+        "label": "การตรวจจับการตี",
+        "description": "ป้องกันการโกง",
+        "options": {
+          "1": {
+            "label": "1 - แบน"
+          },
+          "2": {
+            "label": "2 - เตะ"
+          },
+          "3": {
+            "label": "3 - บันทึก"
+          },
+          "4": {
+            "label": "4 - ปิดการใช้งาน"
+          }
+        }
+      },
+      "AntiCheatPacketException": {
+        "label": "ข้อยกเว้นแพ็กเก็ต",
+        "description": "การป้องกันการโกงสำหรับแพ็กเก็ตเครือข่ายที่ไม่ถูกต้อง",
+        "options": {
+          "1": {
+            "label": "1 - แบน"
+          },
+          "2": {
+            "label": "2 - เตะ"
+          },
+          "3": {
+            "label": "3 - บันทึก"
+          },
+          "4": {
+            "label": "4 - ปิดการใช้งาน"
+          }
+        }
+      },
+      "AntiCheatPermission": {
+        "label": "สิทธิ์",
+        "description": "การป้องกันการโกงสำหรับการอนุญาตของผู้เล่น",
+        "options": {
+          "1": {
+            "label": "1 - แบน"
+          },
+          "2": {
+            "label": "2 - เตะ"
+          },
+          "3": {
+            "label": "3 - บันทึก"
+          },
+          "4": {
+            "label": "4 - ปิดการใช้งาน"
+          }
+        }
+      },
+      "AntiCheatXP": {
+        "label": "การตรวจสอบ XP",
+        "description": "การป้องกันการโกงสำหรับผู้เล่น XP",
+        "options": {
+          "1": {
+            "label": "1 - แบน"
+          },
+          "2": {
+            "label": "2 - เตะ"
+          },
+          "3": {
+            "label": "3 - บันทึก"
+          },
+          "4": {
+            "label": "4 - ปิดการใช้งาน"
+          }
+        }
+      },
+      "AntiCheatSafeHouse": {
+        "label": "การป้องกันบ้าน",
+        "description": "การป้องกันการโกงสำหรับเซฟเฮาส์",
+        "options": {
+          "1": {
+            "label": "1 - แบน"
+          },
+          "2": {
+            "label": "2 - เตะ"
+          },
+          "3": {
+            "label": "3 - บันทึก"
+          },
+          "4": {
+            "label": "4 - ปิดการใช้งาน"
+          }
+        }
+      },
+      "AntiCheatPlayer": {
+        "label": "การตรวจสอบผู้เล่น",
+        "description": "การป้องกันการโกงสำหรับการกระทำของผู้เล่น",
+        "options": {
+          "1": {
+            "label": "1 - แบน"
+          },
+          "2": {
+            "label": "2 - เตะ"
+          },
+          "3": {
+            "label": "3 - บันทึก"
+          },
+          "4": {
+            "label": "4 - ปิดการใช้งาน"
+          }
+        }
+      },
+      "AntiCheatChecksum": {
+        "label": "การตรวจสอบความถูกต้องของเช็คซัม",
+        "description": "การป้องกันการโกงสำหรับการตรวจสอบไฟล์",
+        "options": {
+          "1": {
+            "label": "1 - แบน"
+          },
+          "2": {
+            "label": "2 - เตะ"
+          },
+          "3": {
+            "label": "3 - บันทึก"
+          },
+          "4": {
+            "label": "4 - ปิดการใช้งาน"
+          }
+        }
+      }
+    },
+    "logging": {
+      "ClientCommandFilter": {
+        "label": "ตัวกรองบันทึกคำสั่ง",
+        "description": "Semicolon-separated list of commands to exclude from cmd.txt log. Use -vehicle.* to exclude all vehicle, +vehicle.installPart to include specific."
+      },
+      "ClientActionLogs": {
+        "label": "บันทึกการดำเนินการของลูกค้า",
+        "description": "รายการการกระทำที่แยกจากเครื่องหมายอัฒภาคที่เขียนถึง ClientActionLogs.txt"
+      },
+      "PerkLogs": {
+        "label": "การบันทึกระดับสิทธิพิเศษ",
+        "description": "ติดตามการเปลี่ยนแปลงของผู้เล่นระดับความสามารถใน PerkLog.txt"
+      }
+    }
+  },
+  "sandboxSettings": {
+    "time": {
+      "DayLength": {
+        "label": "ความยาวของวัน",
+        "description": "นานแค่ไหนในหนึ่งวัน",
+        "options": {
+          "1": {
+            "label": "15 นาที"
+          },
+          "2": {
+            "label": "30 นาที"
+          },
+          "3": {
+            "label": "1 ชั่วโมง"
+          },
+          "4": {
+            "label": "1 ชั่วโมง 30 นาที"
+          },
+          "5": {
+            "label": "2 ชั่วโมง"
+          },
+          "6": {
+            "label": "3 ชั่วโมง"
+          },
+          "7": {
+            "label": "4 ชั่วโมง"
+          },
+          "8": {
+            "label": "5 ชั่วโมง"
+          },
+          "9": {
+            "label": "6 ชั่วโมง"
+          },
+          "10": {
+            "label": "7 ชั่วโมง"
+          },
+          "11": {
+            "label": "8 ชั่วโมง"
+          },
+          "12": {
+            "label": "9 ชั่วโมง"
+          },
+          "13": {
+            "label": "10 ชั่วโมง"
+          },
+          "14": {
+            "label": "11 ชั่วโมง"
+          },
+          "15": {
+            "label": "12 ชั่วโมง"
+          },
+          "16": {
+            "label": "13 ชั่วโมง"
+          },
+          "17": {
+            "label": "14 ชั่วโมง"
+          },
+          "18": {
+            "label": "15 ชั่วโมง"
+          },
+          "19": {
+            "label": "16 ชั่วโมง"
+          },
+          "20": {
+            "label": "17 ชั่วโมง"
+          },
+          "21": {
+            "label": "18 ชั่วโมง"
+          },
+          "22": {
+            "label": "19 ชั่วโมง"
+          },
+          "23": {
+            "label": "20 ชั่วโมง"
+          },
+          "24": {
+            "label": "21 ชั่วโมง"
+          },
+          "25": {
+            "label": "22 ชั่วโมง"
+          },
+          "26": {
+            "label": "23 ชั่วโมง"
+          },
+          "27": {
+            "label": "เรียลไทม์"
+          }
+        }
+      },
+      "StartYear": {
+        "label": "เริ่มปี",
+        "description": "เกมเริ่มในปีใด"
+      },
+      "StartMonth": {
+        "label": "เริ่มเดือน",
+        "description": "เดือนที่เกมเริ่ม (1=ม.ค. 12=ธ.ค.)",
+        "options": {
+          "1": {
+            "label": "มกราคม"
+          },
+          "2": {
+            "label": "กุมภาพันธ์"
+          },
+          "3": {
+            "label": "มีนาคม"
+          },
+          "4": {
+            "label": "เมษายน"
+          },
+          "5": {
+            "label": "พฤษภาคม"
+          },
+          "6": {
+            "label": "มิถุนายน"
+          },
+          "7": {
+            "label": "กรกฎาคม"
+          },
+          "8": {
+            "label": "สิงหาคม"
+          },
+          "9": {
+            "label": "กันยายน"
+          },
+          "10": {
+            "label": "ตุลาคม"
+          },
+          "11": {
+            "label": "พฤศจิกายน"
+          },
+          "12": {
+            "label": "ธันวาคม"
+          }
+        }
+      },
+      "StartDay": {
+        "label": "วันเริ่มต้น",
+        "description": "วันไหนของเดือนที่เกมเริ่ม"
+      },
+      "StartTime": {
+        "label": "เวลาเริ่มต้น",
+        "description": "เริ่มเกมกี่โมง",
+        "options": {
+          "1": {
+            "label": "7 น."
+          },
+          "2": {
+            "label": "9 โมงเช้า"
+          },
+          "3": {
+            "label": "12 PM"
+          },
+          "4": {
+            "label": "14.00 น"
+          },
+          "5": {
+            "label": "5 โมงเย็น"
+          },
+          "6": {
+            "label": "9 โมงเย็น"
+          },
+          "7": {
+            "label": "12.00 น"
+          },
+          "8": {
+            "label": "2 น"
+          },
+          "9": {
+            "label": "5 โมงเช้า"
+          }
+        }
+      }
+    },
+    "population": {
+      "Zombies": {
+        "label": "นับซอมบี้",
+        "description": "ระดับประชากรซอมบี้เริ่มต้น ยังตั้งค่าตัวคูณประชากรในตัวเลือกซอมบี้ขั้นสูง",
+        "options": {
+          "1": {
+            "label": "บ้า"
+          },
+          "2": {
+            "label": "สูงมาก"
+          },
+          "3": {
+            "label": "สูง"
+          },
+          "4": {
+            "label": "ปกติ"
+          },
+          "5": {
+            "label": "ต่ำ"
+          },
+          "6": {
+            "label": "ไม่มี"
+          }
+        }
+      },
+      "Distribution": {
+        "label": "กระจาย",
+        "description": "วิธีกระจายซอมบี้ไปทั่วแผนที่",
+        "options": {
+          "1": {
+            "label": "เมืองเน้น"
+          },
+          "2": {
+            "label": "เครื่องแบบ"
+          }
+        }
+      },
+      "ZombieVoronoiNoise": {
+        "label": "สุ่มแจก",
+        "description": "ใช้การสุ่มเพื่อแจกจ่ายซอมบี้"
+      },
+      "ZombieRespawn": {
+        "label": "ซอมบี้",
+        "description": "How frequently new zombies are added to the world.",
+        "options": {
+          "1": {
+            "label": "สูง"
+          },
+          "2": {
+            "label": "ปกติ"
+          },
+          "3": {
+            "label": "ต่ำ"
+          },
+          "4": {
+            "label": "ไม่มี"
+          }
+        }
+      },
+      "ZombieMigrate": {
+        "label": "ซอมบี้อพยพ",
+        "description": "Zombies can migrate to empty cells."
+      }
+    },
+    "loot": {
+      "LootItemRemovalList": {
+        "label": "รายการลบรายการของขวัญ",
+        "description": "Comma-separated item types removed from the world by the loot cleanup system."
+      },
+      "FoodLootNew": {
+        "label": "ของกินของใช้",
+        "description": "Any food that can rot or spoil."
+      },
+      "CannedFoodLootNew": {
+        "label": "ของกินกระป๋อง",
+        "description": "Canned and dried food, beverages."
+      },
+      "LiteratureLootNew": {
+        "label": "วรรณกรรม ของขวัญ",
+        "description": "All readable items including books, fliers, and newspapers."
+      },
+      "SkillBookLoot": {
+        "label": "หนังสือทักษะ",
+        "description": "Books that provide skill XP multipliers."
+      },
+      "RecipeResourceLoot": {
+        "label": "สูตรอาหาร",
+        "description": "Items that teach recipes."
+      },
+      "MedicalLootNew": {
+        "label": "ของขวัญทางการแพทย์",
+        "description": "Medicine, bandages, and first aid tools."
+      },
+      "SurvivalGearsLootNew": {
+        "label": "อุปกรณ์เอาตัวรอด",
+        "description": "Fishing rods, tents, camping gear."
+      },
+      "WeaponLootNew": {
+        "label": "อาวุธระยะประชิด",
+        "description": "Weapons that are not tools in other categories."
+      },
+      "RangedWeaponLootNew": {
+        "label": "ปล้นอาวุธ",
+        "description": "Ranged weapons and weapon attachments."
+      },
+      "AmmoLootNew": {
+        "label": "ของรางวัลกระสุน",
+        "description": "Loose ammo, boxes, and magazines."
+      },
+      "MechanicsLootNew": {
+        "label": "โล่ช่าง",
+        "description": "Vehicle parts and installation tools."
+      },
+      "ClothingLootNew": {
+        "label": "ของรางวัลเสื้อผ้า",
+        "description": "All wearable items that are not containers."
+      },
+      "ContainerLootNew": {
+        "label": "ของที่ปล้นภาชนะ",
+        "description": "Backpacks and wearable/equippable containers."
+      },
+      "KeyLootNew": {
+        "label": "กุญแจล๊อต",
+        "description": "Keys for buildings/cars, key rings, and locks."
+      },
+      "MediaLootNew": {
+        "label": "ของขวัญสื่อ",
+        "description": "VHS tapes and CDs."
+      },
+      "MementoLootNew": {
+        "label": "ของที่ระลึก",
+        "description": "Spiffo items, plushies, and collectible keepsakes."
+      },
+      "CookwareLootNew": {
+        "label": "เครื่องครัว ของขวัญ",
+        "description": "Cooking items including those that can be weapons. Does not include food."
+      },
+      "MaterialLootNew": {
+        "label": "ของที่ระลึก",
+        "description": "Crafting and building materials."
+      },
+      "FarmingLootNew": {
+        "label": "ยกเค้าฟาร์ม",
+        "description": "Seeds, trowels, shovels, and agriculture tools."
+      },
+      "ToolLootNew": {
+        "label": "เครื่องมือ loot",
+        "description": "Tools not in other categories like Mechanics or Farming."
+      },
+      "OtherLootNew": {
+        "label": "ของขวัญอื่นๆ",
+        "description": "Everything else. Also affects foraging in Town/Road zones."
+      },
+      "RollsMultiplier": {
+        "label": "ตัวคูณโรล",
+        "description": "ตัวคูณสำหรับม้วนโต๊ะของขวัญ ค่าที่สูงขึ้นอาจส่งผลต่อประสิทธิภาพการทำงาน ไม่แนะนำให้เปลี่ยน"
+      },
+      "RemoveStoryLoot": {
+        "label": "ลบเรื่องราว",
+        "description": "รายการในรายการลบจะไม่เกิดในเรื่องราวของโลก"
+      },
+      "RemoveZombieLoot": {
+        "label": "ลบ Loot ซอมบี้",
+        "description": "ไอเท็มในรายการกำจัดจะไม่เกิดกับซอมบี้"
+      },
+      "ZombiePopLootEffect": {
+        "label": "เอฟเฟกต์การปล้นสะดมของซอมบี้",
+        "description": "ถ้า > 0 ของรางวัลจะเพิ่มขึ้นเมื่อเทียบกับซอมบี้ที่อยู่ใกล้เคียง คูณด้วยค่านี้"
+      },
+      "HoursForLootRespawn": {
+        "label": "Loot Respawn Hours",
+        "description": "ชั่วโมงหลังจากที่ภาชนะบรรจุของที่ปล้นสะดม 0 = ไม่เคย"
+      },
+      "MaxItemsForLootRespawn": {
+        "label": "max รายการสำหรับการเกิดใหม่",
+        "description": "ภาชนะที่มีสิ่งของจำนวนมากหรือมากกว่านี้จะไม่เกิดการปล้นสะดม"
+      },
+      "ConstructionPreventsLootRespawn": {
+        "label": "บล็อกก่อสร้าง",
+        "description": "โครงสร้างผู้เล่นใกล้ตู้คอนเทนเนอร์ป้องกันการปล้นสะดม"
+      },
+      "SeenHoursPreventLootRespawn": {
+        "label": "เห็นชั่วโมงป้องกันการเกิดใหม่",
+        "description": "ชั่วโมง โซนจะต้องไม่เข้าเยี่ยมชมก่อนที่จะเกิดการปล้นสะดม 0 = พิการ"
+      }
+    },
+    "lootRarity": {
+      "InsaneLootFactor": {
+        "label": "ปัจจัยหายากบ้า",
+        "description": "อัตราการวางไข่สำหรับสินค้าหายากบ้า"
+      },
+      "ExtremeLootFactor": {
+        "label": "ปัจจัยความหายากสุดขีด",
+        "description": "อัตราการวางไข่สำหรับรายการที่หายากมาก"
+      },
+      "RareLootFactor": {
+        "label": "หายากปัจจัยหายาก",
+        "description": "อัตราการวางไข่สำหรับสินค้าหายากหายาก"
+      },
+      "NormalLootFactor": {
+        "label": "ปัจจัยหายากปกติ",
+        "description": "อัตราการวางไข่สำหรับรายการหายากปกติ"
+      },
+      "CommonLootFactor": {
+        "label": "ปัจจัยหายากทั่วไป",
+        "description": "อัตราการวางไข่สำหรับสินค้าหายากทั่วไป"
+      },
+      "AbundantLootFactor": {
+        "label": "ปัจจัยหายากมากมาย",
+        "description": "อัตราการวางไข่สำหรับสินค้าหายากมากมาย"
+      },
+      "MaximumLooted": {
+        "label": "แม็กซ์ ลอบสร้างโอกาสสร้าง",
+        "description": "โอกาสที่อาคารใด ๆ จะถูกปล้นเมื่อพบ"
+      },
+      "DaysUntilMaximumLooted": {
+        "label": "วันที่แม็กซ์ปล้น",
+        "description": "วันก่อนถึงโอกาสในการสร้างสูงสุดที่ปล้นมาได้"
+      },
+      "RuralLooted": {
+        "label": "โอกาสถูกปล้นในชนบท",
+        "description": "โอกาสที่อาคารชนบทใด ๆ จะถูกปล้นไปแล้ว"
+      },
+      "MaximumDiminishedLoot": {
+        "label": "สูงสุดลด %",
+        "description": "ของขวัญสูงสุดที่จะไม่เกิดเมื่อถึงวันที่ลดลง"
+      },
+      "DaysUntilMaximumDiminishedLoot": {
+        "label": "วันจนกว่าแม็กซ์จะลดลง",
+        "description": "วันก่อนที่จะถึงของขวัญที่ลดลงสูงสุด"
+      },
+      "MaximumLootedBuildingRooms": {
+        "label": "Max ปล้นห้องอาคาร",
+        "description": "อาคารที่มีมากกว่านี้หลายห้องจะไม่ถูกปล้นอัตโนมัติ"
+      }
+    },
+    "environment": {
+      "DayNightCycle": {
+        "label": "รอบกลางวัน/กลางคืน",
+        "description": "ไม่ว่าเวลาของวันจะเปลี่ยนไปตามธรรมชาติ",
+        "options": {
+          "1": {
+            "label": "ปกติ"
+          },
+          "2": {
+            "label": "วันที่ไม่มีที่สิ้นสุด"
+          },
+          "3": {
+            "label": "คืนไม่มีที่สิ้นสุด"
+          }
+        }
+      },
+      "ClimateCycle": {
+        "label": "รอบสภาพอากาศ",
+        "description": "ไม่ว่าสภาพอากาศจะเปลี่ยนแปลงหรือยังคงคงที่",
+        "options": {
+          "1": {
+            "label": "ปกติ"
+          },
+          "2": {
+            "label": "ไม่มีสภาพอากาศ"
+          },
+          "3": {
+            "label": "ฝนไม่มีที่สิ้นสุด"
+          },
+          "4": {
+            "label": "พายุไม่มีที่สิ้นสุด"
+          },
+          "5": {
+            "label": "หิมะไม่รู้จบ"
+          },
+          "6": {
+            "label": "ไม่มีที่สิ้นสุด พายุหิมะ"
+          }
+        }
+      },
+      "FogCycle": {
+        "label": "หมอก",
+        "description": "ไม่ว่าหมอกจะเกิดขึ้นตามธรรมชาติ",
+        "options": {
+          "1": {
+            "label": "ปกติ"
+          },
+          "2": {
+            "label": "ไม่มีหมอก"
+          },
+          "3": {
+            "label": "หมอกไม่มีที่สิ้นสุด"
+          }
+        }
+      },
+      "WaterShut": {
+        "label": "ปิดน้ำ",
+        "description": "เมื่ออุปกรณ์ประปาหยุดเป็นแหล่งน้ำที่ไม่มีที่สิ้นสุด",
+        "options": {
+          "1": {
+            "label": "ด่วน"
+          },
+          "2": {
+            "label": "0 - 30 วัน"
+          },
+          "3": {
+            "label": "0 - 2 เดือน"
+          },
+          "4": {
+            "label": "0 - 6 เดือน"
+          },
+          "5": {
+            "label": "0 - 1 ปี"
+          },
+          "6": {
+            "label": "0 - 5 ปี"
+          },
+          "7": {
+            "label": "2 - 6 เดือน"
+          },
+          "8": {
+            "label": "6 - 12 เดือน"
+          },
+          "9": {
+            "label": "ปิดใช้งาน"
+          }
+        }
+      },
+      "ElecShut": {
+        "label": "ไฟฟ้าดับ",
+        "description": "เมื่อไฟฟ้าดับ",
+        "options": {
+          "1": {
+            "label": "ด่วน"
+          },
+          "2": {
+            "label": "14 - 30 วัน"
+          },
+          "3": {
+            "label": "14 Days - 2 Months"
+          },
+          "4": {
+            "label": "14 Days - 6 Months"
+          },
+          "5": {
+            "label": "14 Days - 1 Year"
+          },
+          "6": {
+            "label": "14 Days - 5 Years"
+          },
+          "7": {
+            "label": "2 - 6 เดือน"
+          },
+          "8": {
+            "label": "6 - 12 เดือน"
+          },
+          "9": {
+            "label": "ปิดใช้งาน"
+          }
+        }
+      },
+      "AlarmDecay": {
+        "label": "Alarm Battery Decay",
+        "description": "แบตเตอรี่ปลุกนานแค่ไหนหลังจากปิดเครื่อง",
+        "options": {
+          "1": {
+            "label": "ด่วน"
+          },
+          "2": {
+            "label": "0 - 30 วัน"
+          },
+          "3": {
+            "label": "0 - 2 เดือน"
+          },
+          "4": {
+            "label": "0 - 6 เดือน"
+          },
+          "5": {
+            "label": "0 - 1 ปี"
+          },
+          "6": {
+            "label": "0 - 5 ปี"
+          },
+          "7": {
+            "label": "2 - 6 เดือน"
+          },
+          "8": {
+            "label": "6 - 12 เดือน"
+          },
+          "9": {
+            "label": "ปิดใช้งาน"
+          }
+        }
+      },
+      "WaterShutModifier": {
+        "label": "Water Shutoff Modifier",
+        "description": "ปรับเวลาปิดน้ำละเอียดในไม่กี่วัน"
+      },
+      "ElecShutModifier": {
+        "label": "Electricity Shutoff Modifier",
+        "description": "ปรับเวลาการปิดไฟในไม่กี่วัน"
+      },
+      "AlarmDecayModifier": {
+        "label": "Alarm Decay Modifier",
+        "description": "ปรับตั้งเวลาการสลายตัวของแบตเตอรี่"
+      },
+      "Temperature": {
+        "label": "อุณหภูมิ",
+        "description": "การตั้งค่าอุณหภูมิทั่วโลก",
+        "options": {
+          "1": {
+            "label": "Very Cold"
+          },
+          "2": {
+            "label": "Cold"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "Hot"
+          },
+          "5": {
+            "label": "Very Hot"
+          }
+        }
+      },
+      "Rain": {
+        "label": "Rainfall",
+        "description": "ฝนตกบ่อยแค่ไหน",
+        "options": {
+          "1": {
+            "label": "Very Dry"
+          },
+          "2": {
+            "label": "Dry"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "Rainy"
+          },
+          "5": {
+            "label": "Very Rainy"
+          }
+        }
+      },
+      "ErosionSpeed": {
+        "label": "Erosion Speed",
+        "description": "ธรรมชาติกลับคืนสู่โลกได้เร็วเพียงใด",
+        "options": {
+          "1": {
+            "label": "Very Fast (20 Days)"
+          },
+          "2": {
+            "label": "Fast (50 Days)"
+          },
+          "3": {
+            "label": "Normal (100 Days)"
+          },
+          "4": {
+            "label": "Slow (200 Days)"
+          },
+          "5": {
+            "label": "Very Slow (500 Days)"
+          }
+        }
+      },
+      "ErosionDays": {
+        "label": "Custom Erosion Days",
+        "description": "วันกัดเซาะที่กำหนดเอง 0 = ใช้ตัวเลือกความเร็วการกัดเซาะ"
+      },
+      "MaxFogIntensity": {
+        "label": "ความเข้มหมอกสูงสุด",
+        "description": "ความเข้มสูงสุดของหมอก",
+        "options": {
+          "1": {
+            "label": "ปกติ"
+          },
+          "2": {
+            "label": "ปานกลาง"
+          },
+          "3": {
+            "label": "ต่ำ"
+          },
+          "4": {
+            "label": "ไม่มี"
+          }
+        }
+      },
+      "MaxRainFxIntensity": {
+        "label": "Max Rain FX ความเข้ม",
+        "description": "ความเข้มสูงสุดของผลกระทบจากฝน",
+        "options": {
+          "1": {
+            "label": "ปกติ"
+          },
+          "2": {
+            "label": "ปานกลาง"
+          },
+          "3": {
+            "label": "ต่ำ"
+          }
+        }
+      },
+      "EnableSnowOnGround": {
+        "label": "หิมะตกบนพื้น",
+        "description": "หิมะสะสมอยู่บนพื้นหรือไม่"
+      },
+      "NightDarkness": {
+        "label": "ความมืดยามค่ำคืน",
+        "description": "ระดับแสงโดยรอบในเวลากลางคืน",
+        "options": {
+          "1": {
+            "label": "ดำมืด"
+          },
+          "2": {
+            "label": "มืด"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "สดใส"
+          }
+        }
+      },
+      "NightLength": {
+        "label": "ความยาวกลางคืน",
+        "description": "ระยะเวลาตั้งแต่พลบค่ำถึงรุ่งสาง",
+        "options": {
+          "1": {
+            "label": "กลางคืนเสมอ"
+          },
+          "2": {
+            "label": "ยาว"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "สั้น"
+          },
+          "5": {
+            "label": "ทุกวัน"
+          }
+        }
+      },
+      "TimeSinceApo": {
+        "label": "เวลาตั้งแต่คัมภีร์ของศาสนาคริสต์",
+        "description": "นานแค่ไหนหลังจากการเปิดเผยเกมเริ่มต้นขึ้น ส่งผลต่อการกัดเซาะและการเน่าเสียของอาหาร",
+        "options": {
+          "1": {
+            "label": "0"
+          },
+          "2": {
+            "label": "1"
+          },
+          "3": {
+            "label": "2"
+          },
+          "4": {
+            "label": "3"
+          },
+          "5": {
+            "label": "4"
+          },
+          "6": {
+            "label": "5"
+          },
+          "7": {
+            "label": "6"
+          },
+          "8": {
+            "label": "7"
+          },
+          "9": {
+            "label": "8"
+          },
+          "10": {
+            "label": "9"
+          },
+          "11": {
+            "label": "10"
+          },
+          "12": {
+            "label": "11"
+          },
+          "13": {
+            "label": "12"
+          }
+        }
+      },
+      "FireSpread": {
+        "label": "ไฟแพร่กระจาย",
+        "description": "ไม่ว่าไฟจะลุกลามเมื่อเริ่มต้น"
+      }
+    },
+    "survival": {
+      "StatsDecrease": {
+        "label": "สถิติลดลง",
+        "description": "ความหิว ความกระหาย และความเหนื่อยล้าลดลงอย่างรวดเร็วเพียงใด",
+        "options": {
+          "1": {
+            "label": "เร็วมาก"
+          },
+          "2": {
+            "label": "เร็ว"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "ช้า"
+          },
+          "5": {
+            "label": "ช้ามาก"
+          }
+        }
+      },
+      "Nutrition": {
+        "label": "โภชนาการ",
+        "description": "โภชนาการอาหารมีผลต่อน้ำหนักและสภาพของผู้เล่น"
+      },
+      "FoodRotSpeed": {
+        "label": "อาหารเน่าความเร็ว",
+        "description": "อาหารจานด่วนเสียอย่างไร",
+        "options": {
+          "1": {
+            "label": "เร็วมาก"
+          },
+          "2": {
+            "label": "เร็ว"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "ช้า"
+          },
+          "5": {
+            "label": "ช้ามาก"
+          }
+        }
+      },
+      "FridgeFactor": {
+        "label": "มีประสิทธิภาพตู้เย็น",
+        "description": "ตู้เย็นมีประสิทธิภาพเพียงใดในการถนอมอาหาร",
+        "options": {
+          "1": {
+            "label": "ต่ำมาก"
+          },
+          "2": {
+            "label": "ต่ำ"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "สูง"
+          },
+          "5": {
+            "label": "สูงมาก"
+          },
+          "6": {
+            "label": "ไม่มีการสลายตัว"
+          }
+        }
+      },
+      "StarterKit": {
+        "label": "ชุดสตาร์ท",
+        "description": "วางไข่ด้วยชิป ขวดน้ำ กระเป๋าเป้ ค้างคาว และค้อน"
+      },
+      "CharacterFreePoints": {
+        "label": "ฟรีตัวละคร",
+        "description": "คะแนนฟรีพิเศษระหว่างการสร้างตัวละคร"
+      },
+      "BoneFracture": {
+        "label": "กระดูกหัก",
+        "description": "ผู้รอดชีวิตอาจได้รับแขนขาหักจากการกระแทก การหกล้ม ฯลฯ"
+      },
+      "InjurySeverity": {
+        "label": "ความรุนแรงของการบาดเจ็บ",
+        "description": "ผลกระทบของการบาดเจ็บและเวลาในการรักษา",
+        "options": {
+          "1": {
+            "label": "ต่ำ"
+          },
+          "2": {
+            "label": "ปกติ"
+          },
+          "3": {
+            "label": "สูง"
+          }
+        }
+      },
+      "EndRegen": {
+        "label": "การกู้คืนความอดทน",
+        "description": "ฟื้นตัวจากความเหนื่อยล้าหลังการกระทำ",
+        "options": {
+          "1": {
+            "label": "เร็วมาก"
+          },
+          "2": {
+            "label": "เร็ว"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "ช้า"
+          },
+          "5": {
+            "label": "ช้ามาก"
+          }
+        }
+      },
+      "HoursForCorpseRemoval": {
+        "label": "ชั่วโมงการกำจัดศพ",
+        "description": "ชั่วโมงก่อนที่ศพซอมบี้จะหายไป 0 = ไม่มีการวางตัวหนอน"
+      },
+      "DecayingCorpseHealthImpact": {
+        "label": "ผลกระทบต่อสุขภาพศพ",
+        "description": "ผลกระทบของร่างกายที่เน่าเปื่อยในบริเวณใกล้เคียงต่อสุขภาพ/อารมณ์",
+        "options": {
+          "1": {
+            "label": "ไม่มี"
+          },
+          "2": {
+            "label": "ต่ำ"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "สูง"
+          },
+          "5": {
+            "label": "บ้า"
+          }
+        }
+      },
+      "ZombieHealthImpact": {
+        "label": "ผลกระทบด้านสุขภาพของซอมบี้",
+        "description": "ไม่ว่าซอมบี้ที่มีชีวิตจะส่งผลต่อสุขภาพ/อารมณ์ของผู้เล่นหรือไม่"
+      },
+      "BloodLevel": {
+        "label": "ระดับเลือด",
+        "description": "เลือดฉีดพ่นบนพื้นผิวมากน้อยเพียงใด",
+        "options": {
+          "1": {
+            "label": "ไม่มี"
+          },
+          "2": {
+            "label": "ต่ำ"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "สูง"
+          },
+          "5": {
+            "label": "อุลตร้ากอร์"
+          }
+        }
+      },
+      "ClothingDegradation": {
+        "label": "เสื้อผ้าเสื่อมสภาพ",
+        "description": "เสื้อผ้าเสื่อมสภาพและสกปรกได้เร็วแค่ไหน",
+        "options": {
+          "1": {
+            "label": "ปิดใช้งาน"
+          },
+          "2": {
+            "label": "ช้า"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "เร็ว"
+          }
+        }
+      },
+      "DaysForRottenFoodRemoval": {
+        "label": "วันกำจัดอาหารเน่าเสีย",
+        "description": "วันก่อนเอาอาหารเน่าเสีย -1 = ไม่เคย"
+      },
+      "AllClothesUnlocked": {
+        "label": "ปลดล็อคเสื้อผ้าทั้งหมด",
+        "description": "เลือกจากเสื้อผ้าทุกชิ้นในระหว่างการสร้างตัวละคร"
+      },
+      "EnableTaintedWaterText": {
+        "label": "คำเตือนน้ำเสีย",
+        "description": "แสดงการเตือนเครื่องหมายน้ำเสีย"
+      },
+      "EnablePoisoning": {
+        "label": "เปิดใช้พิษ",
+        "description": "สามารถเพิ่มพิษลงในอาหารได้หรือไม่",
+        "options": {
+          "1": {
+            "label": "จริง"
+          },
+          "2": {
+            "label": "เท็จ"
+          },
+          "3": {
+            "label": "เฉพาะพิษของสารฟอกขาวเท่านั้นที่ปิดใช้งาน"
+          }
+        }
+      },
+      "MaggotSpawn": {
+        "label": "ตัวหนอน",
+        "description": "เมื่อหนอนวางไข่ในซากศพ",
+        "options": {
+          "1": {
+            "label": "ในและรอบ ๆ ร่างกาย"
+          },
+          "2": {
+            "label": "ในร่างกายเท่านั้น"
+          },
+          "3": {
+            "label": "อย่า"
+          }
+        }
+      },
+      "MuscleStrainFactor": {
+        "label": "ปัจจัยความเครียดของกล้ามเนื้อ",
+        "description": "ตัวคูณสำหรับความเครียดของกล้ามเนื้อจากการแกว่งอาวุธหรือบรรทุกของหนัก"
+      },
+      "DiscomfortFactor": {
+        "label": "ปัจจัยที่ทำให้ไม่สบาย",
+        "description": "ตัวคูณสำหรับความรู้สึกไม่สบายจากสินค้าที่สึกหรอ"
+      },
+      "WoundInfectionFactor": {
+        "label": "แผลติดเชื้อ",
+        "description": "ความเสียหายจากการติดเชื้อที่บาดแผลร้ายแรง 0 = พิการ"
+      },
+      "NoBlackClothes": {
+        "label": "ไม่มีเสื้อผ้าสีดำ",
+        "description": "ป้องกันไม่ให้เสื้อผ้าแบบสุ่มกลายเป็นสีดำสนิท"
+      },
+      "EasyClimbing": {
+        "label": "ปีนง่าย",
+        "description": "ปิดใช้งานความล้มเหลวเมื่อปีนเชือกหรือผนัง"
+      },
+      "NegativeTraitsPenalty": {
+        "label": "บทลงโทษลักษณะเชิงลบ",
+        "description": "ผลตอบแทนที่ลดลงจากคะแนนโบนัสจากลักษณะเชิงลบ",
+        "options": {
+          "1": {
+            "label": "ไม่มี"
+          },
+          "2": {
+            "label": "โทษ 1 คะแนนสำหรับทุก 3 ลักษณะเชิงลบที่เลือก"
+          },
+          "3": {
+            "label": "โทษ 1 คะแนนสำหรับทุก 2 ลักษณะเชิงลบที่เลือก"
+          },
+          "4": {
+            "label": "บทลงโทษ 1 คะแนนสำหรับทุกลักษณะเชิงลบที่เลือกหลังจาก"
+          }
+        }
+      },
+      "MinutesPerPage": {
+        "label": "นาทีต่อหน้า",
+        "description": "นาทีในเกมเพื่ออ่านหนึ่งหน้าของหนังสือทักษะ"
+      },
+      "LiteratureCooldown": {
+        "label": "คูลดาวน์วรรณกรรม",
+        "description": "วันก่อนวรรณกรรมที่อ่านก่อนหน้านี้จะได้รับประโยชน์อีกครั้ง"
+      },
+      "LevelForMediaXPCutoff": {
+        "label": "Media XP Cutoff Level",
+        "description": "ระดับทักษะที่ TV/VHS/Media ไม่ได้ให้ XP อีกต่อไป"
+      },
+      "LevelForDismantleXPCutoff": {
+        "label": "ถอดระดับตัด XP",
+        "description": "ระดับทักษะที่เศษเฟอร์นิเจอร์ไม่มี XP"
+      },
+      "BloodSplatLifespanDays": {
+        "label": "อายุขัยของเลือด",
+        "description": "วันก่อนที่เลือดจะหายไป 0 = ไม่เคย"
+      },
+      "MetaKnowledge": {
+        "label": "Meta Knowledge",
+        "description": "วิธีแสดงสื่อ unseen/unread",
+        "options": {
+          "1": {
+            "label": "เปิดเผยอย่างเต็มที่"
+          },
+          "2": {
+            "label": "แสดงเป็น ???"
+          },
+          "3": {
+            "label": "ซ่อนไว้อย่างสมบูรณ์"
+          }
+        }
+      },
+      "SeeNotLearntRecipe": {
+        "label": "ดูสูตรอาหาร",
+        "description": "ดูสูตรสถานีแม้ว่าจะยังไม่ได้เรียนรู้"
+      },
+      "LightBulbLifespan": {
+        "label": "อายุการใช้งานหลอดไฟ",
+        "description": "สูงกว่า = หลอดไฟมีอายุการใช้งานยาวนานขึ้น 0 = ไม่เคยแตก"
+      },
+      "MaximumFireFuelHours": {
+        "label": "ชั่วโมงเชื้อเพลิงสูงสุด",
+        "description": "ชั่วโมงสูงสุดของเชื้อเพลิงสำหรับแคมป์ไฟ เตาไม้ ฯลฯ"
+      },
+      "Alarm": {
+        "label": "สัญญาณเตือนภัยบ้าน",
+        "description": "ความถี่ของสัญญาณเตือนภัยที่อยู่อาศัย",
+        "options": {
+          "1": {
+            "label": "อย่า"
+          },
+          "2": {
+            "label": "หายากมาก"
+          },
+          "3": {
+            "label": "หายาก"
+          },
+          "4": {
+            "label": "บางครั้ง"
+          },
+          "5": {
+            "label": "บ่อยๆ"
+          },
+          "6": {
+            "label": "บ่อยมาก"
+          }
+        }
+      },
+      "LockedHouses": {
+        "label": "บ้านที่ถูกล็อค",
+        "description": "ความถี่ของบ้านล็อค.",
+        "options": {
+          "1": {
+            "label": "อย่า"
+          },
+          "2": {
+            "label": "หายากมาก"
+          },
+          "3": {
+            "label": "หายาก"
+          },
+          "4": {
+            "label": "บางครั้ง"
+          },
+          "5": {
+            "label": "บ่อยๆ"
+          },
+          "6": {
+            "label": "บ่อยมาก"
+          }
+        }
+      },
+      "Helicopter": {
+        "label": "Helicopter Events",
+        "description": "ความถี่เฮลิคอปเตอร์.",
+        "options": {
+          "1": {
+            "label": "อย่า"
+          },
+          "2": {
+            "label": "ครั้งเดียว"
+          },
+          "3": {
+            "label": "บางครั้ง"
+          },
+          "4": {
+            "label": "บ่อยๆ"
+          }
+        }
+      },
+      "MetaEvent": {
+        "label": "เหตุการณ์เมตา",
+        "description": "เสียงปืนไกล เสียงกรีดร้อง ฯลฯ",
+        "options": {
+          "1": {
+            "label": "อย่า"
+          },
+          "2": {
+            "label": "บางครั้ง"
+          },
+          "3": {
+            "label": "บ่อยๆ"
+          }
+        }
+      },
+      "SleepingEvent": {
+        "label": "เหตุการณ์การนอน",
+        "description": "เหตุการณ์ที่เกิดขึ้นขณะนอนหลับ",
+        "options": {
+          "1": {
+            "label": "อย่า"
+          },
+          "2": {
+            "label": "บางครั้ง"
+          },
+          "3": {
+            "label": "บ่อยๆ"
+          }
+        }
+      },
+      "NatureAbundance": {
+        "label": "ธรรมชาติอุดมสมบูรณ์",
+        "description": "ควบคุมความอุดมสมบูรณ์ของอาหารป่า พืชสมุนไพร ฯลฯ",
+        "options": {
+          "1": {
+            "label": "ยากจนมาก"
+          },
+          "2": {
+            "label": "ยากจน"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "อุดมสมบูรณ์"
+          },
+          "5": {
+            "label": "อุดมสมบูรณ์มาก"
+          }
+        }
+      },
+      "FishAbundance": {
+        "label": "ปลาอุดมสมบูรณ์",
+        "description": "ควบคุมความอุดมสมบูรณ์ของปลา",
+        "options": {
+          "1": {
+            "label": "ยากจนมาก"
+          },
+          "2": {
+            "label": "ยากจน"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "อุดมสมบูรณ์"
+          },
+          "5": {
+            "label": "อุดมสมบูรณ์มาก"
+          }
+        }
+      },
+      "AnnotatedMapChance": {
+        "label": "โอกาสของแผนที่ที่มีคำอธิบายประกอบ",
+        "description": "โอกาสในการค้นหาแผนที่ที่มีคำอธิบายประกอบด้วยคุณสมบัติท้องถิ่น",
+        "options": {
+          "1": {
+            "label": "อย่า"
+          },
+          "2": {
+            "label": "หายากมาก"
+          },
+          "3": {
+            "label": "หายาก"
+          },
+          "4": {
+            "label": "บางครั้ง"
+          },
+          "5": {
+            "label": "บ่อยๆ"
+          },
+          "6": {
+            "label": "บ่อยมาก"
+          }
+        }
+      },
+      "ConstructionBonusPoints": {
+        "label": "คะแนนโบนัสการก่อสร้าง",
+        "description": "จุดพิเศษสำหรับงานช่างไม้/งานโลหะ"
+      },
+      "GeneratorSpawning": {
+        "label": "เครื่องกำเนิดไฟฟ้า",
+        "description": "มีเครื่องกำเนิดไฟฟ้ากี่เครื่องในโลก",
+        "options": {
+          "1": {
+            "label": "ไม่มี (ไม่แนะนำ)"
+          },
+          "2": {
+            "label": "หายากมาก"
+          },
+          "3": {
+            "label": "หายากมาก"
+          },
+          "4": {
+            "label": "หายาก"
+          },
+          "5": {
+            "label": "ปกติ"
+          },
+          "6": {
+            "label": "สามัญ"
+          },
+          "7": {
+            "label": "อุดมสมบูรณ์"
+          }
+        }
+      },
+      "GeneratorFuelConsumption": {
+        "label": "เครื่องกำเนิดไฟฟ้าใช้เชื้อเพลิง",
+        "description": "เครื่องกำเนิดไฟฟ้าใช้เชื้อเพลิงเร็วแค่ไหน"
+      },
+      "AllowExteriorGenerator": {
+        "label": "อนุญาตภายนอก",
+        "description": "สามารถวางเครื่องกำเนิดไฟฟ้ากลางแจ้งและภายในเต็นท์ได้"
+      },
+      "GeneratorTileRange": {
+        "label": "ช่วงกระเบื้องเครื่องกำเนิดไฟฟ้า",
+        "description": "เครื่องกำเนิดไฟฟ้าในแนวนอนในกระเบื้อง"
+      },
+      "GeneratorVerticalPowerRange": {
+        "label": "เครื่องกำเนิดไฟฟ้า",
+        "description": "เครื่องกำเนิดไฟฟ้าแนวตั้งในพื้น"
+      },
+      "CompostTime": {
+        "label": "เวลาปุ๋ยหมัก",
+        "description": "การทำปุ๋ยหมักใช้เวลานานเท่าใด",
+        "options": {
+          "1": {
+            "label": "1 สัปดาห์"
+          },
+          "2": {
+            "label": "2 สัปดาห์"
+          },
+          "3": {
+            "label": "3 สัปดาห์"
+          },
+          "4": {
+            "label": "4 สัปดาห์"
+          },
+          "5": {
+            "label": "6 สัปดาห์"
+          },
+          "6": {
+            "label": "8 สัปดาห์"
+          },
+          "7": {
+            "label": "10 สัปดาห์"
+          },
+          "8": {
+            "label": "12 สัปดาห์"
+          }
+        }
+      },
+      "AttackBlockMovements": {
+        "label": "การเคลื่อนไหวของบล็อกโจมตี",
+        "description": "ผู้เล่นไม่สามารถเคลื่อนไหวได้ในขณะที่ทำการโจมตีระยะประชิด"
+      },
+      "WorldItemRemovalList": {
+        "label": "รายการลบรายการโลก",
+        "description": "Types of items removed from world (comma separated, e.g. Base.Vest)."
+      },
+      "HoursForWorldItemRemoval": {
+        "label": "ชั่วโมงลบรายการโลก",
+        "description": "ชั่วโมงก่อนรายการที่ระบุไว้จะหายไปจากโลก 0 = พิการ"
+      },
+      "ItemRemovalListBlacklistToggle": {
+        "label": "รายการลบบัญชีดำ",
+        "description": "หากเป็นจริง รายการลบจะทำหน้าที่เป็นบัญชีดำ (ลบทุกอย่างยกเว้นรายการ) ค่าเริ่มต้นคือรายการที่อนุญาตพิเศษ"
+      }
+    },
+    "combat": {
+      "MultiHitZombies": {
+        "label": "ซอมบี้ตีหลาย",
+        "description": "อาวุธระยะประชิดสามารถโจมตีซอมบี้ได้หลายตัวในครั้งเดียว"
+      },
+      "RearVulnerability": {
+        "label": "ช่องโหว่ด้านหลัง",
+        "description": "ซอมบี้ได้รับความเสียหายมากขึ้นเมื่อถูกโจมตีจากด้านหลัง",
+        "options": {
+          "1": {
+            "label": "ต่ำ"
+          },
+          "2": {
+            "label": "ขนาดกลาง"
+          },
+          "3": {
+            "label": "สูง"
+          }
+        }
+      },
+      "FirearmUseDamageChance": {
+        "label": "อาวุธปืนใช้ความเสียหาย",
+        "description": "โอกาสของการสูญเสียสภาพอาวุธต่อการใช้งาน 0 = ไม่เคย"
+      },
+      "FirearmNoiseMultiplier": {
+        "label": "ตัวคูณเสียงอาวุธปืน",
+        "description": "ตัวคูณสำหรับเสียงปืนดึงดูดซอมบี้"
+      },
+      "FirearmJamMultiplier": {
+        "label": "อาวุธปืนแยม",
+        "description": "ตัวคูณเพื่อโอกาสในการติดขัด"
+      },
+      "FirearmMoodleMultiplier": {
+        "label": "ตัวคูณ Moodle Moodle",
+        "description": "ตัวคูณสำหรับความตื่นตระหนก/ความเครียดจากการใช้ปืน"
+      },
+      "FirearmWeatherMultiplier": {
+        "label": "ตัวคูณสภาพอากาศ",
+        "description": "ตัวคูณสำหรับฝนที่ส่งผลต่อสภาพปืน"
+      },
+      "FirearmHeadGearEffect": {
+        "label": "เอฟเฟ็กต์เกียร์หัวปืน",
+        "description": "เกียร์คลุมศีรษะเช่นหมวกกันน็อคส่งผลต่อการเล็ง/ไหล่ของอาวุธปืนมากน้อยเพียงใด"
+      }
+    },
+    "vehicles": {
+      "EnableVehicles": {
+        "label": "เปิดใช้งานยานพาหนะ",
+        "description": "ไม่ว่าจะเป็นยานพาหนะที่วางไข่และสามารถใช้ได้"
+      },
+      "CarSpawnRate": {
+        "label": "อัตราการวางไข่ของรถ",
+        "description": "วางไข่กี่คัน.",
+        "options": {
+          "1": {
+            "label": "ไม่มี"
+          },
+          "2": {
+            "label": "ต่ำมาก"
+          },
+          "3": {
+            "label": "ต่ำ"
+          },
+          "4": {
+            "label": "ปกติ"
+          },
+          "5": {
+            "label": "สูง"
+          }
+        }
+      },
+      "VehicleEasyUse": {
+        "label": "รถใช้ง่าย",
+        "description": "รถทุกคันเป็นแบบอัตโนมัติและสตาร์ทง่าย"
+      },
+      "InitialGas": {
+        "label": "แก๊สรถยนต์",
+        "description": "ถังแก๊สของยานพาหนะที่ค้นพบจะเต็มแค่ไหน",
+        "options": {
+          "1": {
+            "label": "ต่ำมาก"
+          },
+          "2": {
+            "label": "ต่ำ"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "สูง"
+          },
+          "5": {
+            "label": "สูงมาก"
+          },
+          "6": {
+            "label": "เต็ม"
+          }
+        }
+      },
+      "FuelStationGasInfinite": {
+        "label": "น้ำมันสถานีเติมน้ำมัน",
+        "description": "หากเปิดใช้งาน ปั๊มแก๊สจะไม่มีวันหมดเชื้อเพลิง"
+      },
+      "FuelStationGasMin": {
+        "label": "สถานีเติมน้ำมันแก๊ส",
+        "description": "ปริมาณน้ำมันเบนซินขั้นต่ำที่สามารถวางไข่ในปั๊มแก๊สได้"
+      },
+      "FuelStationGasMax": {
+        "label": "สถานีเติมน้ำมัน น้ำมันสูงสุด",
+        "description": "ปริมาณน้ำมันเบนซินสูงสุดที่สามารถวางไข่ในปั๊มแก๊สได้"
+      },
+      "FuelStationGasEmptyChance": {
+        "label": "สถานีเติมน้ำมัน",
+        "description": "โอกาสเป็นเปอร์เซ็นต์ที่ปั๊มแก๊สแต่ละตัวจะไม่มีเชื้อเพลิงในขั้นต้น"
+      },
+      "LockedCar": {
+        "label": "ล็อครถโอกาส",
+        "description": "โอกาสที่ประตูรถจะถูกล็อค",
+        "options": {
+          "1": {
+            "label": "อย่า"
+          },
+          "2": {
+            "label": "หายากมาก"
+          },
+          "3": {
+            "label": "หายาก"
+          },
+          "4": {
+            "label": "บางครั้ง"
+          },
+          "5": {
+            "label": "บ่อยๆ"
+          },
+          "6": {
+            "label": "บ่อยมาก"
+          }
+        }
+      },
+      "CarGasConsumption": {
+        "label": "การบริโภคก๊าซ",
+        "description": "อัตราการสิ้นเปลืองเชื้อเพลิงในรถยนต์"
+      },
+      "CarGeneralCondition": {
+        "label": "รถสภาพทั่วไป",
+        "description": "สภาพเริ่มต้นของยานพาหนะที่ค้นพบ",
+        "options": {
+          "1": {
+            "label": "ต่ำมาก"
+          },
+          "2": {
+            "label": "ต่ำ"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "สูง"
+          },
+          "5": {
+            "label": "สูงมาก"
+          }
+        }
+      },
+      "CarDamageOnImpact": {
+        "label": "รถเสียหายต่อแรงกระแทก",
+        "description": "รถเสียหายจากการชน",
+        "options": {
+          "1": {
+            "label": "ต่ำมาก"
+          },
+          "2": {
+            "label": "ต่ำ"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "สูง"
+          },
+          "5": {
+            "label": "สูงมาก"
+          }
+        }
+      },
+      "DamageToPlayerFromHitByACar": {
+        "label": "รถเสียหายต่อผู้เล่น",
+        "description": "ความเสียหายที่ผู้เล่นได้รับจากการกระแทกของรถ",
+        "options": {
+          "1": {
+            "label": "ไม่มี"
+          },
+          "2": {
+            "label": "ต่ำ"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "สูง"
+          },
+          "5": {
+            "label": "สูงมาก"
+          }
+        }
+      },
+      "TrafficJam": {
+        "label": "รถติด",
+        "description": "ไม่ว่าจะเป็นการจราจรติดขัดบนถนน"
+      },
+      "CarAlarm": {
+        "label": "รถปลุก",
+        "description": "โอกาสที่ยานพาหนะจะมีสัญญาณเตือนภัย",
+        "options": {
+          "1": {
+            "label": "อย่า"
+          },
+          "2": {
+            "label": "หายากมาก"
+          },
+          "3": {
+            "label": "หายาก"
+          },
+          "4": {
+            "label": "บางครั้ง"
+          },
+          "5": {
+            "label": "บ่อยๆ"
+          },
+          "6": {
+            "label": "บ่อยมาก"
+          }
+        }
+      },
+      "PlayerDamageFromCrash": {
+        "label": "เสียหายต่อผู้เล่น",
+        "description": "หากผู้เล่นได้รับบาดเจ็บจากการประสบอุบัติเหตุทางรถยนต์"
+      },
+      "SirenShutoffHours": {
+        "label": "ไซเรนชั่วโมงปิด",
+        "description": "ชั่วโมงก่อนที่แบตเตอรี่ไซเรนของรถจะหมด 0 = ทันที"
+      },
+      "ChanceHasGas": {
+        "label": "มีโอกาสติดแก๊ส",
+        "description": "โอกาสที่จะหารถที่มีก๊าซอยู่ในถัง",
+        "options": {
+          "1": {
+            "label": "ต่ำ"
+          },
+          "2": {
+            "label": "ปกติ"
+          },
+          "3": {
+            "label": "สูง"
+          }
+        }
+      },
+      "RecentlySurvivorVehicles": {
+        "label": "ยานพาหนะผู้รอดชีวิตล่าสุด",
+        "description": "ผู้เล่นสามารถค้นพบรถที่ได้รับการดูแลหลังจากเกิดการติดเชื้อน็อกซ์หรือไม่",
+        "options": {
+          "1": {
+            "label": "ไม่มี"
+          },
+          "2": {
+            "label": "ต่ำ"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "สูง"
+          }
+        }
+      },
+      "ZombieAttractionMultiplier": {
+        "label": "รถซอมบี้ดึงดูด",
+        "description": "ตัวคูณสำหรับเสียงรถดึงดูดซอมบี้"
+      },
+      "SirenEffectsZombies": {
+        "label": "ผลไซเรน",
+        "description": "หากซอมบี้จะมุ่งหน้าไปยังเสียงไซเรนของยานพาหนะ"
+      }
+    },
+    "animals": {
+      "AnimalStatsModifier": {
+        "label": "ความเร็วสถิติสัตว์",
+        "description": "ความเร็วที่สถิติสัตว์ (ความหิว ความกระหาย ฯลฯ) ลดลง",
+        "options": {
+          "1": {
+            "label": "เร็วมาก"
+          },
+          "2": {
+            "label": "เร็วมาก"
+          },
+          "3": {
+            "label": "เร็ว"
+          },
+          "4": {
+            "label": "ปกติ"
+          },
+          "5": {
+            "label": "ช้า"
+          },
+          "6": {
+            "label": "ช้ามาก"
+          }
+        }
+      },
+      "AnimalMetaStatsModifier": {
+        "label": "สถิติเมตาดาต้าของสัตว์",
+        "description": "ความเร็วที่สถิติสัตว์ลดลงในขณะที่อยู่ใน meta (overworld)",
+        "options": {
+          "1": {
+            "label": "เร็วมาก"
+          },
+          "2": {
+            "label": "เร็วมาก"
+          },
+          "3": {
+            "label": "เร็ว"
+          },
+          "4": {
+            "label": "ปกติ"
+          },
+          "5": {
+            "label": "ช้า"
+          },
+          "6": {
+            "label": "ช้ามาก"
+          }
+        }
+      },
+      "AnimalPregnancyTime": {
+        "label": "ระยะเวลาการตั้งครรภ์ของสัตว์",
+        "description": "นานแค่ไหนที่สัตว์จะตั้งครรภ์ก่อนคลอด",
+        "options": {
+          "1": {
+            "label": "เร็วมาก"
+          },
+          "2": {
+            "label": "เร็วมาก"
+          },
+          "3": {
+            "label": "เร็ว"
+          },
+          "4": {
+            "label": "ปกติ"
+          },
+          "5": {
+            "label": "ช้า"
+          },
+          "6": {
+            "label": "ช้ามาก"
+          }
+        }
+      },
+      "AnimalAgeModifier": {
+        "label": "ความเร็วของสัตว์",
+        "description": "ความเร็วที่สัตว์อายุ",
+        "options": {
+          "1": {
+            "label": "เร็วมาก"
+          },
+          "2": {
+            "label": "เร็วมาก"
+          },
+          "3": {
+            "label": "เร็ว"
+          },
+          "4": {
+            "label": "ปกติ"
+          },
+          "5": {
+            "label": "ช้า"
+          },
+          "6": {
+            "label": "ช้ามาก"
+          }
+        }
+      },
+      "AnimalMilkIncModifier": {
+        "label": "ความเร็วในการผลิตนม",
+        "description": "ความเร็วในการผลิตน้ำนม",
+        "options": {
+          "1": {
+            "label": "เร็วมาก"
+          },
+          "2": {
+            "label": "เร็วมาก"
+          },
+          "3": {
+            "label": "เร็ว"
+          },
+          "4": {
+            "label": "ปกติ"
+          },
+          "5": {
+            "label": "ช้า"
+          },
+          "6": {
+            "label": "ช้ามาก"
+          }
+        }
+      },
+      "AnimalWoolIncModifier": {
+        "label": "ความเร็วในการผลิตขนสัตว์",
+        "description": "ความเร็วในการผลิตผ้าขนสัตว์",
+        "options": {
+          "1": {
+            "label": "เร็วมาก"
+          },
+          "2": {
+            "label": "เร็วมาก"
+          },
+          "3": {
+            "label": "เร็ว"
+          },
+          "4": {
+            "label": "ปกติ"
+          },
+          "5": {
+            "label": "ช้า"
+          },
+          "6": {
+            "label": "ช้ามาก"
+          }
+        }
+      },
+      "AnimalRanchChance": {
+        "label": "โอกาสฟาร์มสัตว์",
+        "description": "โอกาสที่จะพบสัตว์ในฟาร์ม",
+        "options": {
+          "1": {
+            "label": "อย่า"
+          },
+          "2": {
+            "label": "หายากมาก"
+          },
+          "3": {
+            "label": "หายาก"
+          },
+          "4": {
+            "label": "บางครั้ง"
+          },
+          "5": {
+            "label": "บ่อยๆ"
+          },
+          "6": {
+            "label": "บ่อยมาก"
+          },
+          "7": {
+            "label": "เสมอ"
+          }
+        }
+      },
+      "AnimalGrassRegrowTime": {
+        "label": "เวลาปลูกหญ้า",
+        "description": "จำนวนชั่วโมงหญ้าจะงอกใหม่หลังจากถูกสัตว์กินหรือตัดโดยผู้เล่น"
+      },
+      "AnimalMetaPredator": {
+        "label": "นักล่าเมตา",
+        "description": "หากสุนัขจิ้งจอกเมตาอาจโจมตีไก่ของคุณหากเปิดประตูฮัทช์ทิ้งไว้ตอนกลางคืน"
+      },
+      "AnimalMatingSeason": {
+        "label": "ฤดูผสมพันธุ์",
+        "description": "จำกัดการผสมพันธุ์เป็นฤดูใบไม้ผลิ/ต้นฤดูร้อนหรืออนุญาตตลอดทั้งปี"
+      },
+      "AnimalEggHatch": {
+        "label": "เวลาฟักไข่",
+        "description": "นานแค่ไหนก่อนที่ลูกสัตว์จะฟักออกจากไข่",
+        "options": {
+          "1": {
+            "label": "เร็วมาก"
+          },
+          "2": {
+            "label": "เร็วมาก"
+          },
+          "3": {
+            "label": "เร็ว"
+          },
+          "4": {
+            "label": "ปกติ"
+          },
+          "5": {
+            "label": "ช้า"
+          },
+          "6": {
+            "label": "ช้ามาก"
+          }
+        }
+      },
+      "AnimalSoundAttractZombies": {
+        "label": "เสียงสัตว์ดึงดูดซอมบี้",
+        "description": "ถ้าจริง การโทรของสัตว์จะดึงดูดซอมบี้ที่อยู่ใกล้เคียง"
+      },
+      "AnimalTrackChance": {
+        "label": "โอกาสติดตามสัตว์",
+        "description": "โอกาสที่สัตว์จะออกจากราง",
+        "options": {
+          "1": {
+            "label": "อย่า"
+          },
+          "2": {
+            "label": "หายากมาก"
+          },
+          "3": {
+            "label": "หายาก"
+          },
+          "4": {
+            "label": "บางครั้ง"
+          },
+          "5": {
+            "label": "บ่อยๆ"
+          },
+          "6": {
+            "label": "บ่อยมาก"
+          }
+        }
+      },
+      "AnimalPathChance": {
+        "label": "โอกาสทางสัตว์",
+        "description": "โอกาสในการสร้างเส้นทางให้สัตว์ถูกล่า",
+        "options": {
+          "1": {
+            "label": "อย่า"
+          },
+          "2": {
+            "label": "หายากมาก"
+          },
+          "3": {
+            "label": "หายาก"
+          },
+          "4": {
+            "label": "บางครั้ง"
+          },
+          "5": {
+            "label": "บ่อยๆ"
+          },
+          "6": {
+            "label": "บ่อยมาก"
+          }
+        }
+      },
+      "MaximumRatIndex": {
+        "label": "ดัชนีหนูสูงสุด",
+        "description": "ระดับการระบาดของหนูสูงสุด 0 = ไม่มีหนู"
+      },
+      "DaysUntilMaximumRatIndex": {
+        "label": "วันจนถึงดัชนีหนูสูงสุด",
+        "description": "กี่วันจนกว่าประชากรหนูจะสูงสุด"
+      },
+      "Farming": {
+        "label": "ความเร็วในการทำฟาร์ม (Legacy)",
+        "description": "ความเร็วการเจริญเติบโตของพืชเก่า. Build 42ซ่อนมันในเกมและปลูกพืชด้วยความเร็วในการทำฟาร์ม (FarmingSpeedNew) แทน",
+        "options": {
+          "1": {
+            "label": "เร็วมาก"
+          },
+          "2": {
+            "label": "เร็ว"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "ช้า"
+          },
+          "5": {
+            "label": "ช้ามาก"
+          }
+        }
+      },
+      "PlantResilience": {
+        "label": "ความยืดหยุ่นของพืช",
+        "description": "พืชผลยากเพียงใด",
+        "options": {
+          "1": {
+            "label": "สูงมาก"
+          },
+          "2": {
+            "label": "สูง"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "ต่ำ"
+          },
+          "5": {
+            "label": "ต่ำมาก"
+          }
+        }
+      },
+      "PlantAbundance": {
+        "label": "ความอุดมสมบูรณ์ของพืช",
+        "description": "พืชอาหารผลิตได้มากน้อยเพียงใด",
+        "options": {
+          "1": {
+            "label": "ยากจนมาก"
+          },
+          "2": {
+            "label": "ยากจน"
+          },
+          "3": {
+            "label": "ปกติ"
+          },
+          "4": {
+            "label": "อุดมสมบูรณ์"
+          },
+          "5": {
+            "label": "อุดมสมบูรณ์มาก"
+          }
+        }
+      },
+      "KillInsideCrops": {
+        "label": "ฆ่าพืชผลในร่ม",
+        "description": "ไม่ว่าการเหยียบพืชในร่มจะทำลายพวกเขา"
+      },
+      "PlantGrowingSeasons": {
+        "label": "ฤดูปลูกพืช",
+        "description": "จำกัดการเจริญเติบโตของพืชให้อยู่ในฤดูกาลที่เหมาะสม"
+      },
+      "PlaceDirtAboveground": {
+        "label": "วางสิ่งสกปรกเหนือพื้นดิน",
+        "description": "อนุญาตให้วางสิ่งสกปรกบนพื้นที่สร้างขึ้นเหนือพื้นดิน"
+      },
+      "FarmingSpeedNew": {
+        "label": "ความเร็วในการทำนา",
+        "description": "ตัวคูณความเร็วการเจริญเติบโตของพืช สูงกว่า = เร็วกว่า (2 = เร็วเป็นสองเท่า)"
+      },
+      "FarmingAmountNew": {
+        "label": "ปริมาณการทำฟาร์ม",
+        "description": "ตัวคูณสำหรับจำนวนพืชผลที่เก็บเกี่ยว"
+      },
+      "ClayLakeChance": {
+        "label": "Clay Lake Chance",
+        "description": "โอกาสที่จะพบดินเหนียวเมื่อขุดใกล้ทะเลสาบ"
+      },
+      "ClayRiverChance": {
+        "label": "Clay River Chance",
+        "description": "โอกาสที่จะพบดินเหนียวเมื่อขุดใกล้แม่น้ำ"
+      }
+    },
+    "world": {
+      "SurvivorHouseChance": {
+        "label": "Survivor House Chance",
+        "description": "โอกาสในการหาบ้านดัดแปลงผู้รอดชีวิต",
+        "options": {
+          "1": {
+            "label": "อย่า"
+          },
+          "2": {
+            "label": "หายากมาก"
+          },
+          "3": {
+            "label": "หายาก"
+          },
+          "4": {
+            "label": "บางครั้ง"
+          },
+          "5": {
+            "label": "บ่อยๆ"
+          },
+          "6": {
+            "label": "บ่อยมาก"
+          },
+          "7": {
+            "label": "พยายามเสมอ"
+          }
+        }
+      },
+      "VehicleStoryChance": {
+        "label": "โอกาสเรื่องรถ",
+        "description": "โอกาสในการค้นหายานพาหนะที่ตกแต่งเรื่องราว",
+        "options": {
+          "1": {
+            "label": "อย่า"
+          },
+          "2": {
+            "label": "หายากมาก"
+          },
+          "3": {
+            "label": "หายาก"
+          },
+          "4": {
+            "label": "บางครั้ง"
+          },
+          "5": {
+            "label": "บ่อยๆ"
+          },
+          "6": {
+            "label": "บ่อยมาก"
+          },
+          "7": {
+            "label": "พยายามเสมอ"
+          }
+        }
+      },
+      "ZoneStoryChance": {
+        "label": "Zone Story Chance",
+        "description": "โอกาสที่จะพบกับการตั้งค่าเรื่องราวตามโซน",
+        "options": {
+          "1": {
+            "label": "อย่า"
+          },
+          "2": {
+            "label": "หายากมาก"
+          },
+          "3": {
+            "label": "หายาก"
+          },
+          "4": {
+            "label": "บางครั้ง"
+          },
+          "5": {
+            "label": "บ่อยๆ"
+          },
+          "6": {
+            "label": "บ่อยมาก"
+          },
+          "7": {
+            "label": "พยายามเสมอ"
+          }
+        }
+      }
+    },
+    "zombieLore": {
+      "Speed": {
+        "label": "Zombie Speed",
+        "description": "ซอมบี้เคลื่อนที่เร็วแค่ไหน",
+        "options": {
+          "1": {
+            "label": "Sprinters"
+          },
+          "2": {
+            "label": "Fast Shamblers"
+          },
+          "3": {
+            "label": "Shamblers"
+          },
+          "4": {
+            "label": "Random"
+          }
+        }
+      },
+      "Strength": {
+        "label": "ความแข็งแรง",
+        "description": "ซอมบี้แข็งแกร่งแค่ไหน",
+        "options": {
+          "1": {
+            "label": "Superhuman"
+          },
+          "2": {
+            "label": "ปกติ"
+          },
+          "3": {
+            "label": "อ่อนแอ"
+          },
+          "4": {
+            "label": "Random"
+          }
+        }
+      },
+      "Toughness": {
+        "label": "Toughness",
+        "description": "ซอมบี้ยากแค่ไหนที่จะฆ่า",
+        "options": {
+          "1": {
+            "label": "Tough"
+          },
+          "2": {
+            "label": "ปกติ"
+          },
+          "3": {
+            "label": "Fragile"
+          },
+          "4": {
+            "label": "Random"
+          }
+        }
+      },
+      "Transmission": {
+        "label": "Transmission",
+        "description": "การติดเชื้อซอมบี้แพร่กระจายอย่างไร",
+        "options": {
+          "1": {
+            "label": "Blood and Saliva"
+          },
+          "2": {
+            "label": "Saliva Only"
+          },
+          "3": {
+            "label": "Everyone's Infected"
+          },
+          "4": {
+            "label": "ไม่มี"
+          }
+        }
+      },
+      "Mortality": {
+        "label": "Infection Mortality",
+        "description": "การติดเชื้อนั้นร้ายแรงเพียงใด",
+        "options": {
+          "1": {
+            "label": "ด่วน"
+          },
+          "2": {
+            "label": "0-30 Seconds"
+          },
+          "3": {
+            "label": "0-1 Minutes"
+          },
+          "4": {
+            "label": "0-12 Hours"
+          },
+          "5": {
+            "label": "2-3 Days"
+          },
+          "6": {
+            "label": "1-2 Weeks"
+          },
+          "7": {
+            "label": "อย่า"
+          }
+        }
+      },
+      "Cognition": {
+        "label": "Cognition",
+        "description": "สิ่งที่ซอมบี้สามารถโต้ตอบด้วยได้",
+        "options": {
+          "1": {
+            "label": "Navigate and Use Doors"
+          },
+          "2": {
+            "label": "นำทาง"
+          },
+          "3": {
+            "label": "Basic Navigation"
+          },
+          "4": {
+            "label": "Random"
+          }
+        }
+      },
+      "Memory": {
+        "label": "หน่วยความจำ",
+        "description": "นานแค่ไหนที่ซอมบี้จำได้ว่าพวกเขาเห็นเป้าหมายครั้งสุดท้ายที่ไหน",
+        "options": {
+          "1": {
+            "label": "ยาว"
+          },
+          "2": {
+            "label": "ปกติ"
+          },
+          "3": {
+            "label": "สั้น"
+          },
+          "4": {
+            "label": "ไม่มี"
+          },
+          "5": {
+            "label": "Random"
+          },
+          "6": {
+            "label": "Random between Normal and None"
+          }
+        }
+      },
+      "Sight": {
+        "label": "สายตา",
+        "description": "ซอมบี้สามารถมองเห็นเป้าหมายได้ไกลแค่ไหน",
+        "options": {
+          "1": {
+            "label": "นกอินทรี"
+          },
+          "2": {
+            "label": "ปกติ"
+          },
+          "3": {
+            "label": "ยากจน"
+          },
+          "4": {
+            "label": "Random"
+          },
+          "5": {
+            "label": "สุ่มระหว่างปกติและคนจน"
+          }
+        }
+      },
+      "Hearing": {
+        "label": "ได้ยิน",
+        "description": "ซอมบี้สามารถได้ยินเสียงได้ดีเพียงใด",
+        "options": {
+          "1": {
+            "label": "Pinpoint"
+          },
+          "2": {
+            "label": "ปกติ"
+          },
+          "3": {
+            "label": "ยากจน"
+          },
+          "4": {
+            "label": "Random"
+          },
+          "5": {
+            "label": "สุ่มระหว่างปกติและคนจน"
+          }
+        }
+      },
+      "SpottedLogic": {
+        "label": "ระบบชิงทรัพย์ใหม่",
+        "description": "ซอมบี้ตัดสินใจไล่ตามเป้าหมายอย่างไร"
+      },
+      "ThumpNoChasing": {
+        "label": "โจมตีสิ่งแวดล้อม",
+        "description": "ซอมบี้ที่ไม่ได้ไล่ตามผู้เล่นจะไม่กระหน่ำโครงสร้าง"
+      },
+      "ThumpOnConstruction": {
+        "label": "สร้างความเสียหาย",
+        "description": "โครงสร้างที่สร้างโดยผู้เล่นซอมบี้"
+      },
+      "ActiveOnly": {
+        "label": "ผลความเร็วซอมบี้กลางวัน/กลางคืน",
+        "description": "ซอมบี้ที่ทำงานในช่วงเวลาที่กำหนด",
+        "options": {
+          "1": {
+            "label": "ทั้ง"
+          },
+          "2": {
+            "label": "คืน"
+          },
+          "3": {
+            "label": "วัน"
+          }
+        }
+      },
+      "TriggerHouseAlarm": {
+        "label": "สัญญาณเตือนภัยบ้านผีดิบ",
+        "description": "ซอมบี้สามารถสุ่มกระตุ้นสัญญาณเตือนภัยในบ้านได้หรือไม่"
+      },
+      "ZombiesDragDown": {
+        "label": "ซอมบี้ลากลงมา",
+        "description": "ซอมบี้หลายตัวสามารถดึงผู้เล่นลงไปที่พื้นได้"
+      },
+      "ZombiesCrawlersDragDown": {
+        "label": "โปรแกรมรวบรวมข้อมูลลากลง",
+        "description": "โปรแกรมรวบรวมข้อมูลสามารถลากผู้เล่นลงได้"
+      },
+      "ZombiesFenceLunge": {
+        "label": "รั้ว",
+        "description": "ซอมบี้สามารถพุ่งเข้าหาคุณเหนือรั้ว"
+      },
+      "ZombiesArmorFactor": {
+        "label": "Zombies Armor Factor",
+        "description": "Multiplier for zombie armor from clothing. Higher = harder to kill."
+      },
+      "ZombiesMaxDefense": {
+        "label": "ป้องกันเกราะซอมบี้สูงสุด",
+        "description": "Maximum defense value zombies can have."
+      },
+      "ChanceOfAttachedWeapon": {
+        "label": "โอกาสติดอาวุธ",
+        "description": "Chance a zombie has a weapon stuck in them."
+      },
+      "ZombiesFallDamage": {
+        "label": "ตัวคูณความเสียหายของซอมบี้ตก",
+        "description": "Whether zombies can die from falling."
+      },
+      "DisableFakeDead": {
+        "label": "การฟื้นฟูซอมบี้ตายปลอม",
+        "description": "No zombies will pretend to be dead.",
+        "options": {
+          "1": {
+            "label": "ซอมบี้โลก"
+          },
+          "2": {
+            "label": "โลกและการต่อสู้ซอมบี้"
+          },
+          "3": {
+            "label": "อย่า"
+          }
+        }
+      },
+      "PlayerSpawnZombieRemoval": {
+        "label": "โซนวางไข่ชัดเจน",
+        "description": "Distance around spawn points cleared of zombies.",
+        "options": {
+          "1": {
+            "label": "ภายในอาคารและรอบ ๆ"
+          },
+          "2": {
+            "label": "ภายในอาคาร"
+          },
+          "3": {
+            "label": "ภายในห้อง"
+          },
+          "4": {
+            "label": "ซอมบี้สามารถวางไข่ได้ทุกที่"
+          },
+          "5": {
+            "label": "Very Large"
+          }
+        }
+      },
+      "FenceThumpersRequired": {
+        "label": "ซอมบี้สร้างความเสียหายรั้ว",
+        "description": "Minimum zombies needed to damage a fence."
+      },
+      "FenceDamageMultiplier": {
+        "label": "ตัวคูณความเสียหายรั้ว",
+        "description": "Multiplier for damage zombies do to fences."
+      },
+      "DoorOpeningPercentage": {
+        "label": "สุ่มเปิดประตู",
+        "description": "Percentage of zombies that can open doors when cognition allows it."
+      },
+      "CrawlUnderVehicle": {
+        "label": "คลานใต้รถ",
+        "description": "Crawler zombies can crawl under vehicles.",
+        "options": {
+          "1": {
+            "label": "โปรแกรมรวบรวมข้อมูลเท่านั้น"
+          },
+          "2": {
+            "label": "หายากมาก"
+          },
+          "3": {
+            "label": "หายาก"
+          },
+          "4": {
+            "label": "บางครั้ง"
+          },
+          "5": {
+            "label": "บ่อยๆ"
+          },
+          "6": {
+            "label": "บ่อยมาก"
+          },
+          "7": {
+            "label": "เสมอ"
+          }
+        }
+      },
+      "SprinterPercentage": {
+        "label": "สุ่มสปรินเตอร์",
+        "description": "Percentage of sprinter zombies when Speed is set to Random."
+      },
+      "Reanimate": {
+        "label": "ฟื้นฟูเวลา",
+        "description": "Dead zombies can get back up after being killed.",
+        "options": {
+          "1": {
+            "label": "ด่วน"
+          },
+          "2": {
+            "label": "0-30 Seconds"
+          },
+          "3": {
+            "label": "0-1 Minutes"
+          },
+          "4": {
+            "label": "0-12 Hours"
+          },
+          "5": {
+            "label": "2-3 Days"
+          },
+          "6": {
+            "label": "1-2 Weeks"
+          }
+        }
+      }
+    },
+    "zombiePopulation": {
+      "PopulationMultiplier": {
+        "label": "ตัวคูณประชากร",
+        "description": "Overall zombie population multiplier."
+      },
+      "PopulationStartMultiplier": {
+        "label": "เริ่มคูณ",
+        "description": "Zombie population at game start."
+      },
+      "PopulationPeakMultiplier": {
+        "label": "ตัวคูณพีค",
+        "description": "Zombie population at peak day."
+      },
+      "PopulationPeakDay": {
+        "label": "วันพีค",
+        "description": "Day when zombie population peaks."
+      },
+      "RespawnHours": {
+        "label": "ชั่วโมงเกิดใหม่",
+        "description": "Hours before zombies respawn. 0 = disabled."
+      },
+      "RespawnUnseenHours": {
+        "label": "ชั่วโมงที่มองไม่เห็น",
+        "description": "Hours a chunk must be unseen before respawn."
+      },
+      "RespawnMultiplier": {
+        "label": "ตัวคูณการเกิดใหม่",
+        "description": "Fraction of population that respawns."
+      },
+      "RedistributeHours": {
+        "label": "แจกชั่วโมง",
+        "description": "Hours between zombie redistribution across the map."
+      },
+      "FollowSoundDistance": {
+        "label": "ติดตามระยะเสียง",
+        "description": "How far zombies will follow sounds in cells."
+      },
+      "RallyGroupSize": {
+        "label": "ขนาดกลุ่มแรลลี่",
+        "description": "Base number of zombies in rally groups."
+      },
+      "RallyGroupSizeVariance": {
+        "label": "ความแปรปรวนของกลุ่มขนาดกลุ่มแรลลี่",
+        "description": "The amount, as a percentage, that zombie groups can vary in size from the default (both larger and smaller)."
+      },
+      "RallyTravelDistance": {
+        "label": "ระยะการเดินทางแรลลี่",
+        "description": "กลุ่มแรลลี่เดินทางไกลในเซลล์"
+      },
+      "RallyGroupSeparation": {
+        "label": "การแยกกลุ่มแรลลี่",
+        "description": "ระยะห่างขั้นต่ำระหว่างกลุ่มแรลลี่"
+      },
+      "RallyGroupRadius": {
+        "label": "รัศมีกลุ่มแรลลี่",
+        "description": "รัศมีของพื้นที่กลุ่มแรลลี่กระจายไปทั่ว"
+      },
+      "ZombiesCountBeforeDelete": {
+        "label": "นับซอมบี้ก่อนลบ",
+        "description": "การนับซอมบี้ขั้นต่ำในเซลล์ก่อนที่จะเกิดการลบ"
+      }
+    },
+    "xpMultipliers": {
+      "Global": {
+        "label": "ตัวคูณ XP ทั่วโลก",
+        "description": "อัตราที่ทักษะทั้งหมดยกระดับขึ้น"
+      },
+      "GlobalToggle": {
+        "label": "ใช้ Global Multiplier สำหรับทุกทักษะ",
+        "description": "เมื่อเปิดใช้งาน ทักษะทั้งหมดจะใช้ตัวคูณส่วนกลางแทนค่าส่วนบุคคล"
+      },
+      "Sprinting": {
+        "label": "การวิ่ง XP",
+        "description": "ตัวคูณ XP สำหรับทักษะการวิ่ง"
+      },
+      "Lightfoot": {
+        "label": "Lightfoot XP",
+        "description": "ตัวคูณ XP สำหรับทักษะ Lightfoot"
+      },
+      "Nimble": {
+        "label": "Nimble XP",
+        "description": "ตัวคูณ XP สำหรับทักษะที่ว่องไว"
+      },
+      "Sneak": {
+        "label": "Sneaking XP",
+        "description": "ตัวคูณ XP สำหรับทักษะการด้อม"
+      },
+      "Axe": {
+        "label": "ขวาน XP",
+        "description": "ตัวคูณ XP สำหรับทักษะ AX"
+      },
+      "Blunt": {
+        "label": "ทื่อ XP",
+        "description": "ตัวคูณ XP สำหรับทักษะทู่"
+      },
+      "SmallBlade": {
+        "label": "ใบมีดขนาดเล็ก XP",
+        "description": "ตัวคูณ XP สำหรับทักษะใบมีดขนาดเล็ก"
+      },
+      "LongBlade": {
+        "label": "ใบมีดยาว XP",
+        "description": "ตัวคูณ XP สำหรับทักษะใบมีดยาว"
+      },
+      "SmallBlunt": {
+        "label": "xp ทื่อๆ เล็กๆ",
+        "description": "ตัวคูณ XP สำหรับทักษะทู่ขนาดเล็ก"
+      },
+      "Aiming": {
+        "label": "เล็ง XP",
+        "description": "ตัวคูณ XP สำหรับทักษะการเล็ง"
+      },
+      "Reloading": {
+        "label": "กำลังโหลด XP",
+        "description": "ตัวคูณ XP สำหรับทักษะการโหลดซ้ำ"
+      },
+      "Fishing": {
+        "label": "ตกปลา XP",
+        "description": "ตัวคูณ XP สำหรับทักษะการตกปลา"
+      },
+      "Trapping": {
+        "label": "การดักจับ XP",
+        "description": "ตัวคูณ XP สำหรับทักษะการดักจับ"
+      },
+      "Woodwork": {
+        "label": "ช่างไม้ XP",
+        "description": "ตัวคูณ XP สำหรับทักษะช่างไม้"
+      },
+      "Cooking": {
+        "label": "ทำอาหาร XP",
+        "description": "ตัวคูณ XP สำหรับทักษะการทำอาหาร"
+      },
+      "Farming": {
+        "label": "การทำฟาร์ม XP",
+        "description": "ตัวคูณ XP สำหรับทักษะการทำฟาร์ม"
+      },
+      "Doctor": {
+        "label": "ปฐมพยาบาล XP",
+        "description": "ตัวคูณ XP สำหรับทักษะการปฐมพยาบาล"
+      },
+      "Electricity": {
+        "label": "ไฟฟ้า XP",
+        "description": "ตัวคูณ XP สำหรับทักษะไฟฟ้า"
+      },
+      "MetalWelding": {
+        "label": "XP งานโลหะ",
+        "description": "ตัวคูณ XP สำหรับทักษะการทำงานโลหะ"
+      },
+      "Mechanics": {
+        "label": "กลศาสตร์ XP",
+        "description": "ตัวคูณ XP สำหรับทักษะช่าง"
+      },
+      "Tailoring": {
+        "label": "ตัดเย็บเสื้อผ้า XP",
+        "description": "ตัวคูณ XP สำหรับทักษะการตัดเย็บเสื้อผ้า"
+      },
+      "Maintenance": {
+        "label": "การบำรุงรักษา XP",
+        "description": "ตัวคูณ XP สำหรับทักษะการบำรุงรักษา"
+      },
+      "PlantScavenging": {
+        "label": "การหาอาหาร XP",
+        "description": "ตัวคูณ XP สำหรับทักษะการหาอาหาร"
+      },
+      "Fitness": {
+        "label": "ฟิตเนส XP",
+        "description": "ตัวคูณ XP สำหรับทักษะการออกกำลังกาย"
+      },
+      "Strength": {
+        "label": "ความแข็งแรง XP",
+        "description": "ตัวคูณ XP สำหรับทักษะความแข็งแกร่ง"
+      },
+      "FlintKnapping": {
+        "label": "knapping xp",
+        "description": "ตัวคูณ XP สำหรับทักษะการ Knapping"
+      },
+      "Carving": {
+        "label": "แกะสลัก xp",
+        "description": "ตัวคูณ XP สำหรับทักษะการแกะสลัก"
+      },
+      "Tracking": {
+        "label": "ติดตาม XP",
+        "description": "ตัวคูณ XP สำหรับทักษะการติดตาม"
+      },
+      "Butchering": {
+        "label": "การฆ่าสัตว์ XP",
+        "description": "ตัวคูณ XP สำหรับทักษะการฆ่าสัตว์"
+      },
+      "Glassmaking": {
+        "label": "แก้ว XP",
+        "description": "ตัวคูณ XP สำหรับทักษะการทำแก้ว"
+      },
+      "Husbandry": {
+        "label": "การเลี้ยงสัตว์ XP",
+        "description": "ตัวคูณ XP สำหรับทักษะการเลี้ยงสัตว์"
+      },
+      "Spear": {
+        "label": "หอก XP",
+        "description": "ตัวคูณ XP สำหรับทักษะหอก"
+      },
+      "Masonry": {
+        "label": "Masonry XP",
+        "description": "ตัวคูณ XP สำหรับทักษะการก่ออิฐ"
+      },
+      "Pottery": {
+        "label": "เครื่องปั้นดินเผา XP",
+        "description": "ตัวคูณ XP สำหรับทักษะเครื่องปั้นดินเผา"
+      },
+      "Blacksmith": {
+        "label": "ช่างตีเหล็ก XP",
+        "description": "ตัวคูณ XP สำหรับทักษะช่างตีเหล็ก"
+      }
+    },
+    "map": {
+      "AllowMiniMap": {
+        "label": "อนุญาตมินิแผนที่",
+        "description": "ไม่ว่าจะมีแผนที่ขนาดเล็กในเกมหรือไม่"
+      },
+      "AllowWorldMap": {
+        "label": "อนุญาตแผนที่โลก",
+        "description": "ไม่ว่าจะมีแผนที่โลกในเกมหรือไม่"
+      },
+      "MapAllKnown": {
+        "label": "แผนที่ที่รู้จักทั้งหมด",
+        "description": "แผนที่ทั้งหมดถูกเปิดเผยตั้งแต่เริ่มต้น"
+      },
+      "MapNeedsLight": {
+        "label": "แผนที่ต้องการแสง",
+        "description": "แผนที่จะใช้ได้ก็ต่อเมื่อมีแสงเพียงพอเท่านั้น"
+      }
+    },
+    "basement": {
+      "SpawnFrequency": {
+        "label": "ความถี่วางไข่ชั้นใต้ดิน",
+        "description": "ความถี่ของห้องใต้ดินปรากฏในอาคาร",
+        "options": {
+          "1": {
+            "label": "อย่า"
+          },
+          "2": {
+            "label": "หายากมาก"
+          },
+          "3": {
+            "label": "หายาก"
+          },
+          "4": {
+            "label": "บางครั้ง"
+          },
+          "5": {
+            "label": "บ่อยๆ"
+          },
+          "6": {
+            "label": "บ่อยมาก"
+          },
+          "7": {
+            "label": "เสมอ"
+          }
+        }
+      }
+    }
+  },
+  "iniCategories": {
+    "general": {
+      "label": "ทั่วไป"
+    },
+    "network": {
+      "label": "เครือข่ายและพอร์ต"
+    },
+    "steam": {
+      "label": "การรวมไอน้ำ"
+    },
+    "discord": {
+      "label": "Discord"
+    },
+    "rcon": {
+      "label": "RCON"
+    },
+    "voice": {
+      "label": "แชทด้วยเสียง"
+    },
+    "players": {
+      "label": "ผู้เล่น & บัญชี"
+    },
+    "safehouse": {
+      "label": "เซฟเฮาส์"
+    },
+    "chat": {
+      "label": "แชทและการสื่อสาร"
+    },
+    "pvp": {
+      "label": "PvP & Safety"
+    },
+    "moderation": {
+      "label": "ความพอเหมาะ"
+    },
+    "anticheat": {
+      "label": "ป้องกันการโกง"
+    },
+    "loot": {
+      "label": "ของขวัญ & รายการ"
+    },
+    "vehicles": {
+      "label": "รถ"
+    },
+    "mods": {
+      "label": "mods & workshop"
+    },
+    "radio": {
+      "label": "วิทยุ"
+    },
+    "war": {
+      "label": "สงครามฝ่าย"
+    },
+    "backups": {
+      "label": "ข้อมูลสำรอง"
+    },
+    "logging": {
+      "label": "การบันทึก"
+    },
+    "advanced": {
+      "label": "ขั้นสูง"
+    }
+  },
+  "iniCategoryGroups": {
+    "identity": {
+      "label": "เอกลักษณ์"
+    },
+    "connectivity": {
+      "label": "การเชื่อมต่อ"
+    },
+    "players": {
+      "label": "ผู้เล่น"
+    },
+    "gameplay": {
+      "label": "การเล่นเกม"
+    },
+    "ops": {
+      "label": "OPS"
+    }
+  },
+  "sandboxCategories": {
+    "time": {
+      "label": "เวลาและฤดูกาล"
+    },
+    "environment": {
+      "label": "สิ่งแวดล้อมและสภาพอากาศ"
+    },
+    "world": {
+      "label": "โลก & เรื่องราว"
+    },
+    "map": {
+      "label": "แผนที่ & การนำทาง"
+    },
+    "zombieLore": {
+      "label": "พฤติกรรมซอมบี้"
+    },
+    "zombiePopulation": {
+      "label": "ประชากรซอมบี้"
+    },
+    "population": {
+      "label": "ประชากรและการกระจาย"
+    },
+    "survival": {
+      "label": "การอยู่รอดและสุขภาพ"
+    },
+    "combat": {
+      "label": "การต่อสู้และอาวุธปืน"
+    },
+    "loot": {
+      "label": "ของขวัญและทรัพยากร"
+    },
+    "lootRarity": {
+      "label": "ปล้นทรัพย์หายาก"
+    },
+    "vehicles": {
+      "label": "รถ"
+    },
+    "animals": {
+      "label": "สัตว์ & การทำฟาร์ม"
+    },
+    "xpMultipliers": {
+      "label": "ตัวคูณ XP"
+    },
+    "basement": {
+      "label": "ห้องใต้ดิน"
+    }
+  },
+  "sandboxCategoryGroups": {
+    "world": {
+      "label": "โลก"
+    },
+    "zombies": {
+      "label": "ซอมบี้"
+    },
+    "survival": {
+      "label": "รอด"
+    },
+    "resources": {
+      "label": "ทรัพยากร"
+    },
+    "advanced": {
+      "label": "ขั้นสูง"
+    }
+  },
+  "unrecognizedSandboxOptionWarning": "เซิร์ฟเวอร์นี้ถูกตั้งค่าเป็น {{value}} ซึ่งแผงนี้ไม่รู้จัก ค่าจะถูกเก็บรักษาไว้และจะไม่เปลี่ยนแปลงเว้นแต่คุณจะเลือกตัวเลือกอื่นที่นี่",
+  "unrecognizedIniBooleanWarning": {
+    "defaultOff": "เซิร์ฟเวอร์นี้ถูกตั้งค่าเป็น {{value}} ซึ่งเกมนี้ไม่ยอมรับ ดังนั้นมันจึงใช้ปิด (ค่าเริ่มต้น) จนกว่าคุณจะเปลี่ยน",
+    "defaultOn": "This server is currently set to {{value}}, which the game does not accept, so it uses On (its default) until you change it."
+  },
+  "iniMisnamedKeyWarning": "The game ignores this line in the file: it reads the setting name as {{name}}, so it uses the default shown here. Changing this setting rewrites the line so the game reads it.",
+  "iniNumberStraySpaceError": "เกมอ่านไม่ออก {{value}}เป็นตัวเลข จึงใช้ค่าเริ่มต้น พิมพ์หมายเลขใหม่โดยไม่มีช่องว่าง",
+  "iniTextCutAtEqualsWarning": "เกมอ่านค่านี้ได้เฉพาะ \"=\" ตัวแรกเท่านั้นจึงใช้: {{value}}",
+  "iniFatalLinesBanner": {
+    "title": "เกมจะละเว้นไฟล์ทั้งหมดนี้และทำงานตามค่าเริ่มต้นของทุกการตั้งค่า",
+    "desc_one": "LINE {{lines}} เริ่มต้นด้วย \"=\" (หรือคือ \"version=\" version โดยไม่มีตัวเลข) และเกมปฏิเสธไฟล์เพราะเหตุนั้น ลบหรือแก้ไขบรรทัดนั้นในโหมดดิบ",
+    "desc_other": "บรรทัด {{lines}} เริ่มต้นด้วย \"=\" (หรือเป็น \"version=\" โดยไม่มีตัวเลข) และเกมปฏิเสธไฟล์เนื่องจากไฟล์เหล่านั้น ลบหรือแก้ไขบรรทัดเหล่านั้นในโหมดดิบ"
+  },
+  "sandboxParseErrorBanner": {
+    "title": "SandboxVars.luaมีข้อผิดพลาด LUA ดังนั้นแบบฟอร์มนี้ไม่สามารถแสดงได้",
+    "desc": "แก้ไขในโหมดดิบ เรียกใช้การซ่อมแซมภายใต้การตรวจสอบและแก้ไข หรือกู้คืนข้อมูลสำรอง การบันทึกจากแบบฟอร์มนี้จะถูกบล็อกจนกว่าจะถึงตอนนั้น"
+  },
+  "worldSandboxSnapshotBanner": {
+    "title": "โลกนี้เก็บสำเนาการตั้งค่าแซนด์บ็อกซ์ของตัวเองไว้",
+    "desc": "The world save holds a map_sand.bin, last written {{date}}. The game loads it after SandboxVars.lua on every start, so changes saved to SandboxVars.lua, here or in the in-game admin panel, are undone. Live changes made through PanelBridge are written to it too. Stop the server and choose \"Use SandboxVars.lua\" to fix this.",
+    "action": "ใช้ SandboxVars.lua",
+    "stopFirst": "หยุดเซิร์ฟเวอร์ก่อน",
+    "confirmTitle": "Use SandboxVars.lua for this world?",
+    "confirmDesc": "จากการเริ่มต้นถัดไป ทุกการตั้งค่าแซนด์บ็อกซ์ ตัวเลือกม็อดรวมมาจาก SandboxVars.lua map_sand.bin ถูกย้ายไปยังโฟลเดอร์สำรองข้อมูล ถัดจาก SandboxVars.lua ไม่ถูกลบ",
+    "confirmLabel": "ใช้ SandboxVars.lua"
+  },
+  "iniSecretCutAtEqualsWarning": "เกมอ่านค่านี้ได้เฉพาะ \"=\" แรก และละเว้นส่วนที่เหลือ ใช้ค่าที่ไม่มี \"=\"",
+  "iniMisnamedKeyFileValue": "บรรทัดในไฟล์ระบุว่า: {{value}}"
+}

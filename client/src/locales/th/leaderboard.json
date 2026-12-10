@@ -1,0 +1,87 @@
+{
+  "page": {
+    "title": "ลีดเดอร์",
+    "description": "สกอร์บอร์ดเซิร์ฟเวอร์น้ำหนักเบาเพื่อการเอาตัวรอด การฆ่า การตาย และความเชี่ยวชาญด้านอาวุธ"
+  },
+  "bridge": {
+    "summary": "Reads the PanelBridge scoreboard kept on the server."
+  },
+  "actions": {
+    "refresh": "รีเฟรช",
+    "retry": "พยายามใหม่",
+    "openBridgeSettings": "PanelBridge การตั้งค่า",
+    "copyDiagnostics": "คัดลอกการวินิจฉัย",
+    "copyDiagnosticsTitle": "Copies a summary for a support request: usernames, read times, kills, days and deaths. No SteamIDs.",
+    "copied": "คัดลอกแล้ว",
+    "copyFailed": "สำเนาล้มเหลว"
+  },
+  "metrics": {
+    "ariaLabel": "Leaderboard metric",
+    "days": "Days survived",
+    "currentKills": "Current kills",
+    "allTimeKills": "All-time kills",
+    "deaths": "Deaths",
+    "weapon": "Weapon mastery"
+  },
+  "summary": {
+    "players": "ผู้เล่น",
+    "playersDetail": "{{online}} online now",
+    "allTimeKills": "Total kills",
+    "allTimeKillsDetail": "Across tracked survivors",
+    "deaths": "Total deaths",
+    "deathsDetail": "Lives lost on this server",
+    "leader": "Current leader",
+    "noLeader": "No ranked player"
+  },
+  "podium": {
+    "title": "The board",
+    "subtitle": "Ranked by {{metric}}"
+  },
+  "trackingSince": "Tracking since {{date}}",
+  "daysShort": "{{value}} d",
+  "table": {
+    "title": "All survivors",
+    "rank": "Rank",
+    "updated": "Updated {{date}}",
+    "waitingForUpdate": "Waiting for the first live read",
+    "search": "Search survivors...",
+    "searchAria": "Search leaderboard",
+    "player": "Survivor",
+    "days": "วันที่ดีที่สุด",
+    "currentKills": "Current kills",
+    "allTimeKills": "All-time kills",
+    "deaths": "Deaths",
+    "weapon": "อาวุธที่ชอบ",
+    "online": "ออนไลน์",
+    "offline": "ออฟไลน์",
+    "currentDaysTitle": "ชีวิตปัจจุบัน: {{value}}",
+    "noMatchesTitle": "ไม่มีการจับคู่ผู้รอดชีวิต",
+    "noMatchesDescription": "ลองชื่อหรืออาวุธอื่น",
+    "notReadYet": "ยังไม่ได้อ่าน",
+    "notReadYetTitle": "PanelBridge hasn't read this player's kills and days yet. It reads everyone online once a minute.",
+    "lastRead": "อ่านล่าสุด {{date}}",
+    "openPlayer": "เปิด{{name}}ในเครื่องเล่น"
+  },
+  "stale": {
+    "title": "แสดงกระดานที่รู้จักล่าสุด"
+  },
+  "footer": {
+    "refreshRate": "รีเฟรชทุกๆ 30 วินาทีในขณะที่หน้านี้มองเห็นได้",
+    "historyNote": "ผลรวมตลอดกาลเริ่มต้นจากการอ่านครั้งแรกของผู้เล่นแต่ละคน ชีวิตที่สิ้นสุดก่อนที่จะไม่นับ",
+    "bridgeVersion": "PanelBridge {{version}}",
+    "lastSweep": "กวาดครั้งสุดท้าย {{date}}",
+    "resets": "รีเซ็ต: {{total}}",
+    "resetsTitle": "Times a new leaderboard replaced the saved one, for example after a world wipe",
+    "oldBridge": "This PanelBridge reads kills only when asked, so the panel asks every 2 minutes while players are online. Update PanelBridge to have it read every player itself."
+  },
+  "errors": {
+    "title": "กระดานผู้นำไม่พร้อมใช้งาน",
+    "load": "The PanelBridge scoreboard could not be read.",
+    "unexpected": "กระดานคะแนนตอบกลับการตอบสนองที่ไม่คาดคิด"
+  },
+  "empty": {
+    "title": "ยังไม่มีผู้รอดชีวิต",
+    "description": "เชื่อมต่อผู้เล่นเพื่อเริ่มกระดานคะแนน PanelBridgeเก็บมันไว้บนเซิร์ฟเวอร์หนึ่งต่อโลก"
+  },
+  "loading": "กำลังโหลดลีดเดอร์บอร์ด"
+}

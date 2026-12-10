@@ -1,0 +1,217 @@
+{
+  "pageHeader": {
+    "title": "Konsole",
+    "description": "Das Protokoll des aktiven Servers verfolgen und RCON-Befehle darauf ausführen.",
+    "target": "Befehle laufen auf {{server}}"
+  },
+  "checkingServerTarget": "Aktiver Server wird ermittelt…",
+  "emptyState": {
+    "title": "Kein aktiver Server konfiguriert",
+    "description": "Füge einen Server hinzu oder wähle einen auf der Seite „Alle Server“ aus, um die Konsole zu nutzen.",
+    "action": "Server hinzufügen"
+  },
+  "tabs": {
+    "serverLog": "Serverprotokoll",
+    "rconConsole": "RCON-Konsole"
+  },
+  "actions": {
+    "editServer": "Server bearbeiten",
+    "openRcon": "RCON-Konsole öffnen"
+  },
+  "unavailable": {
+    "remoteTitle": "Serverprotokoll für Remoteserver nicht verfügbar",
+    "remoteDesc": "Remoteserver stellen nur RCON bereit. Verwende den RCON-Tab für Live-Befehle.",
+    "notConfiguredTitle": "Serverprotokollpfad nicht konfiguriert",
+    "notConfiguredDesc": "Lege zuerst auf der Seite „Alle Server“ den Installationspfad des Servers oder den Zomboid-Datenpfad fest.",
+    "noPermissionTitle": "Serverprotokoll für diese Rolle nicht verfügbar",
+    "noPermissionDesc": "Zum Lesen des Serverprotokolls ist die Berechtigung server.world_events erforderlich, die diese Rolle nicht hat. Bitte einen Administrator um Zugriff."
+  },
+  "serverLog": {
+    "pathLabel": "Protokolldatei",
+    "loadingPath": "Wird geladen…",
+    "resumeAria": "Automatische Aktualisierung fortsetzen",
+    "pauseAria": "Automatische Aktualisierung pausieren",
+    "resume": "Fortsetzen",
+    "pause": "Pausieren",
+    "showAllAria": "Alle Nachrichten anzeigen (inklusive Rauschen)",
+    "filterAria": "Wiederkehrende Nachrichten herausfiltern",
+    "hidingTooltip_one": "{{count}} wiederkehrende Zeile ausgeblendet — klicke, um alle anzuzeigen",
+    "hidingTooltip_other": "{{count}} wiederkehrende Zeilen ausgeblendet — klicke, um alle anzuzeigen",
+    "filterOffTooltip": "Wiederkehrende Nachrichten herausfiltern (Beitritte, Leerlauf-Ticks usw.)",
+    "filterWithCount": "Filter −{{count}}",
+    "filter": "Filter",
+    "all": "Alle Zeilen",
+    "disableAutoScrollAria": "Automatisches Scrollen deaktivieren",
+    "enableAutoScrollAria": "Automatisches Scrollen aktivieren",
+    "autoScrollOnTooltip": "Automatisches Scrollen ist EIN — folgt der neuesten Zeile",
+    "autoScrollOffTooltip": "Automatisches Scrollen ist AUS — klicke, um der neuesten Zeile zu folgen",
+    "followOn": "Folgen an",
+    "followOff": "Folgen aus",
+    "refreshAria": "Protokoll aktualisieren",
+    "download": "Herunterladen",
+    "downloadAria": "server-console.txt herunterladen",
+    "clear": "Protokoll leeren",
+    "clearTooltip": "Löscht die Server-Konsolenprotokolldatei — kann nicht rückgängig gemacht werden",
+    "clearConfirmTitle": "Konsolenprotokoll für {{server}} löschen?",
+    "clearConfirmDesc": "Dies löscht server-console.txt dauerhaft von der Festplatte, nicht nur diese Anzeige. Es gibt kein Rückgängigmachen.",
+    "clearConfirmButton": "Protokolldatei löschen",
+    "clearNoPermission": "Das Löschen des Konsolenprotokolls erfordert die Berechtigung server.configure, die diese Rolle nicht hat.",
+    "streamUnavailable": "Protokoll-Stream nicht verfügbar — Server ist möglicherweise offline",
+    "retry": "Erneut versuchen",
+    "notFoundTitle": "Serverkonsolenprotokoll nicht gefunden",
+    "unavailableTitle": "Serverkonsolenprotokoll nicht verfügbar",
+    "notFoundDesc": "Stelle sicher, dass der Server läuft.",
+    "streamLabel": "Stream",
+    "paused": "Pausiert",
+    "live": "Live",
+    "streaming": "streamt",
+    "serverOutputAria": "Serverkonsolenausgabe",
+    "linesHidden_one": "{{count}} Zeile durch Filter ausgeblendet · ",
+    "linesHidden_other": "{{count}} Zeilen durch Filter ausgeblendet · ",
+    "showAll": "Alle anzeigen",
+    "noStreamOutput": "Noch keine Protokollausgabe — der Server hat seit dem Öffnen dieser Ansicht nichts geschrieben.",
+    "noOutputStreamDown": "Protokollausgabe unbekannt — der Stream ist ausgefallen, siehe Fehler oben.",
+    "shown": "Angezeigt",
+    "hidden": "Ausgeblendet",
+    "loaded": "Geladen",
+    "updatesSuspended": "Aktualisierungen ausgesetzt",
+    "pollInterval": "alle 2 s"
+  },
+  "rcon": {
+    "linkLabel": "Verbindung",
+    "checking": "RCON wird geprüft…",
+    "notConfigured": "RCON nicht konfiguriert",
+    "unknown": "RCON-Status unbekannt",
+    "online": "RCON online",
+    "offline": "RCON offline",
+    "recheck": "RCON erneut prüfen",
+    "recheckAria": "RCON-Verbindung erneut prüfen",
+    "notConfiguredTitle": "RCON ist nicht konfiguriert",
+    "notConfiguredDesc": "Lege auf der Seite „Alle Server“ RCON-Host, -Port und -Passwort dieses Servers fest, um Befehle auszuführen.",
+    "hostUnreachableTitle": "RCON-Host nicht erreichbar",
+    "hostUnreachableDesc": "Starte den Server und prüfe dann RCON-Host, -Port und -Passwort auf der Seite „Alle Server“.",
+    "authFailedTitle": "RCON-Authentifizierung fehlgeschlagen",
+    "authFailedDesc": "Der Host antwortet, hat das RCON-Passwort aber abgelehnt. Prüfe es auf der Seite „Alle Server“.",
+    "droppedTitle": "RCON-Verbindung getrennt",
+    "droppedDesc": "RCON wurde während der Ausführung eines Befehls getrennt. Host, Port und Passwort wurden gerade als korrekt bestätigt -- wähle oben \"Erneut prüfen\", sobald du glaubst, dass die Verbindung wieder besteht.",
+    "outputLabel": "Ausgabe",
+    "entries_one": "{{count}} Eintrag",
+    "entries_other": "{{count}} Einträge",
+    "clear": "Ausgabe leeren",
+    "clearTooltip": "Sichtbare Ausgabe leeren (löscht nicht den Verlauf)",
+    "outputAria": "RCON-Befehlsausgabe",
+    "noCommandsTitle": "Noch keine Befehle",
+    "noCommandsDesc": "Führe einen RCON-Befehl aus, um die Antwort hier zu sehen.",
+    "quickLabel": "Schnellbefehle",
+    "quickTip": "Füllt das Befehlsfeld unten mit diesem Befehl -- er wird erst ausgeführt, wenn du auf \"ausführen\" klickst (oder Enter drückst).",
+    "commandLabel": "Befehl",
+    "commandTip": "Befehle werden hier sofort auf dem laufenden Server ausgeführt, ohne Bestätigungsschritt — selbst bei etwas, das den Server stoppt oder einen Spieler entfernt. Wenn Sie nicht sicher sind, was ein Befehl bewirkt, prüfen Sie ihn, bevor Sie ihn ausführen; die meisten lassen sich nicht rückgängig machen.",
+    "promptPrefix": "rcon $",
+    "placeholder": "Befehl eingeben…",
+    "inputAria": "RCON-Befehlseingabe",
+    "executeAria": "Befehl ausführen",
+    "run": "Ausführen",
+    "keyboardHint": "Enter führt den Befehl aus · ↑ ↓ blättert im Verlauf",
+    "noResponseFallback": "Keine Antwort",
+    "noPermission": "Ihre Rolle hat keine Berechtigung, RCON-Befehle auszuführen.",
+    "disconnectedUseRecheck": "RCON ist derzeit nicht erreichbar -- wähle oben \"Erneut prüfen\", bevor du es erneut versuchst.",
+    "recheckNoPermission": "Die RCON-Verbindung erneut zu prüfen erfordert die Berechtigung server.configure, die diese Rolle nicht hat.",
+    "destructiveConfirmTitle": "„{{command}}“ auf {{server}} ausführen?",
+    "destructiveConfirmDesc": "Dieser Rohbefehl geht sofort nach der Bestätigung an den laufenden Server. Er kann Spieler trennen, den Serverzugang ändern, Einstellungen umstellen oder den Server herunterfahren – die meisten dieser Auswirkungen lassen sich von dieser Konsole aus nicht rückgängig machen.",
+    "destructiveConfirmButton": "Befehl ausführen"
+  },
+  "quickCommands": {
+    "players": "Spieler",
+    "save": "Speichern",
+    "showOptions": "Optionen anzeigen",
+    "checkMods": "Mods überprüfen",
+    "help": "Hilfe"
+  },
+  "broadcast": {
+    "toggleLabel": "Broadcast",
+    "toggleSubtitle": "Eine Nachricht an alle Spieler senden, die online sind.",
+    "templates": {
+      "restart15": {
+        "label": "Neustart 15 Min",
+        "message": "SERVERNEUSTART in 15 Minuten - Suche dir einen sicheren Ort!"
+      },
+      "restart5": {
+        "label": "Neustart 5 Min",
+        "message": "SERVERNEUSTART in 5 Minuten - Speichere deinen Fortschritt!"
+      },
+      "restart1": {
+        "label": "Neustart 1 Min",
+        "message": "SERVERNEUSTART in 1 Minute - Trennung erfolgt in Kürze!"
+      },
+      "maintenance": {
+        "label": "Wartung",
+        "message": "Server wechselt in den WARTUNGSMODUS - Bitte trenne die Verbindung"
+      },
+      "backOnline": {
+        "label": "Wieder online",
+        "message": "Serverwartung abgeschlossen - Willkommen zurück!"
+      },
+      "saveWarning": {
+        "label": "Speicherwarnung",
+        "message": "Server speichert - Kurze Verzögerung möglich"
+      }
+    },
+    "channelTagAria": "Kanal-Tag",
+    "channels": {
+      "all": {
+        "label": "Alle Spieler",
+        "description": "Kein Tag — reiner Broadcast"
+      },
+      "admin": {
+        "label": "[ADMIN]-Tag",
+        "description": "Markiert die Nachricht als Admin"
+      },
+      "say": {
+        "label": "[SAY]-Tag",
+        "description": "Kosmetische Markierung für den Local-Chat"
+      },
+      "faction": {
+        "label": "[FACTION]-Tag",
+        "description": "Kosmetische Fraktionsmarkierung"
+      },
+      "safehouse": {
+        "label": "[SAFEHOUSE]-Tag",
+        "description": "Kosmetische Safehouse-Markierung"
+      }
+    },
+    "messageAria": "Broadcast-Nachricht",
+    "placeholderAll": "Nachricht eingeben, die Spieler sehen sollen…",
+    "placeholderTagged": "Markiert mit [{{tag}}] — Nachricht eingeben…",
+    "sendsVia": "Wird über <code>servermsg</code> gesendet. Tags sind kosmetisch — RCON kann nicht in echte Chatkanäle weiterleiten.",
+    "send": "Senden"
+  },
+  "history": {
+    "toggleLabel": "Befehlsverlauf",
+    "entries_one": "{{count}} Eintrag",
+    "entries_other": "{{count}} Einträge",
+    "truncatedHint": "(neueste -- ältere Befehle werden möglicherweise nicht angezeigt)",
+    "searchPlaceholder": "Befehlsverlauf durchsuchen…",
+    "searchAria": "Befehlsverlauf durchsuchen",
+    "emptyTitle": "Kein Befehlsverlauf",
+    "emptyDesc": "Ausgeführte Befehle werden hier protokolliert.",
+    "noMatchesTitle": "Keine passenden Befehle",
+    "noMatchesDesc": "Kein Verlaufseintrag stimmt mit \"{{query}}\" überein.",
+    "clearSearch": "Suche löschen"
+  },
+  "toasts": {
+    "historyUnavailableTitle": "Verlauf nicht verfügbar",
+    "historyUnavailableDesc": "Der aktuelle RCON-Befehlsverlauf konnte nicht geladen werden.",
+    "logClearedTitle": "Protokoll geleert",
+    "logClearedDesc": "Das Serverkonsolenprotokoll wurde geleert",
+    "errorTitle": "Fehler",
+    "clearLogFailed": "Serverprotokoll konnte nicht geleert werden",
+    "downloadLogFailed": "Serverprotokoll konnte nicht heruntergeladen werden",
+    "commandFailedFallback": "Befehl fehlgeschlagen",
+    "broadcastSentTitle": "Broadcast gesendet",
+    "broadcastSentAll": "Deine Nachricht wurde an alle Spieler gesendet",
+    "broadcastSentTagged": "Mit dem Tag [{{tag}}] gesendet",
+    "broadcastFailedFallback": "Broadcast konnte nicht gesendet werden",
+    "serverChangedSinceLoadTitle": "Aktiver Server geändert",
+    "serverChangedSinceLoadDesc": "Der aktive Server hat sich gerade geändert. Wird aktualisiert — versuche es erneut, sobald die Konsole neu geladen wurde, damit diese Aktion den richtigen Server betrifft."
+  }
+}
